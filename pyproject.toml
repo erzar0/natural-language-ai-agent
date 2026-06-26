@@ -1,0 +1,60 @@
+[project]
+name = "ai_agent"
+version = "0.1.0"
+description = "AI Agent Skeleton with Streamlit and PostgreSQL"
+readme = "README.md"
+authors = [
+    { name = "Eryk Zarębski", email = "erykzarebski0@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "streamlit",
+    "langchain",
+    "langchain-community",
+    "langchain-openai",
+    "langgraph",
+    "langsmith",
+    "pydantic-ai",
+    "litellm>=1.83.0",
+    "e2b-code-interpreter",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "psycopg[binary]",
+    "pgvector",
+    "geoalchemy2",
+    "alembic",
+    "pydantic-settings",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "testcontainers[postgres]",
+    "ruff",
+    "pyrefly",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "A", "C4", "T20", "RET", "SIM", "ARG", "PTH", "ERA", "PL", "RUF"]
+ignore = []
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.11,<0.10.0"]
+build-backend = "uv_build"
