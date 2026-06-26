@@ -1,0 +1,2294 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B28",
+  "table_title": "Types Of Computers In Household",
+  "table_universe": "Households",
+  "table_topics": "Telephone Computer and Internet Access",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B28001E1": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M1": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E2": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M2": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E3": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M3": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E4": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop > Desktop or laptop with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M4": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop > Desktop or laptop with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E5": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M5": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E6": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone > Smartphone with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M6": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone > Smartphone with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E7": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Tablet or other portable wireless computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M7": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Tablet or other portable wireless computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E8": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Tablet or other portable wireless computer > Tablet or other portable wireless computer with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M8": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Tablet or other portable wireless computer > Tablet or other portable wireless computer with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E9": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Other computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M9": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Other computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E10": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Other computer > Other computer with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M10": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Other computer > Other computer with no other type of computing device",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001E11": {
+      "title": "Types Of Computers In Household",
+      "description": "Estimate > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > No Computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28001M11": {
+      "title": "Types Of Computers In Household",
+      "description": "MarginOfError > TYPES OF COMPUTERS IN HOUSEHOLD > Households > Total > No Computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E1": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M1": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E2": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M2": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E3": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Dial-up with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M3": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Dial-up with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E4": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband of any type",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M4": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband of any type",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E5": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Cellular data plan",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M5": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Cellular data plan",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E6": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Cellular data plan > Cellular data plan with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M6": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Cellular data plan > Cellular data plan with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E7": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M7": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E8": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL > Broadband such as cable fiber optic or DSL with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M8": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL > Broadband such as cable fiber optic or DSL with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E9": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M9": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E10": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service > Satellite Internet service with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M10": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service > Satellite Internet service with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E11": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Other service with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M11": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Other service with no other type of Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E12": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > Internet access without a subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M12": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > Internet access without a subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002E13": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "Estimate > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > No Internet access",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28002M13": {
+      "title": "Presence And Types Of Internet Subscriptions In Household",
+      "description": "MarginOfError > PRESENCE AND TYPES OF INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > No Internet access",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Has a computer > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003E6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > No computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28003M6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > No computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28004E1": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M1": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E2": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M2": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E3": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M3": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E4": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M4": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E5": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M5": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > Less than $10 000 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E6": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M6": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E7": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M7": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E8": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M8": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E9": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M9": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $10 000 to $19 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E10": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M10": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E11": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M11": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E12": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M12": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E13": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M13": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $20 000 to $34 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E14": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M14": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E15": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M15": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E16": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M16": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E17": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M17": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $35 000 to $49 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E18": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M18": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E19": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M19": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E20": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M20": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E21": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M21": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $50 000 to $74 999 > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E22": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M22": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E23": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M23": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > With dial-up Internet subscription alone",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E24": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M24": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > With a broadband Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004E25": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "Estimate > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28004M25": {
+      "title": "Household Income In The Last 12 Months (In 2020 Inflation-Adjusted Dollars) By Presence And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > HOUSEHOLD INCOME IN THE LAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY PRESENCE AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Households > Total > $75 000 or more > Without an Internet subscription",
+      "universe": "Households",
+      "topics": "Income Households Families Individuals, Telephone Computer and Internet Access"
+    },
+    "B28005E1": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M1": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E2": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M2": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E3": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M3": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E4": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M4": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E5": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M5": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E6": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M6": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E7": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M7": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Under 18 years > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E8": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M8": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E9": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M9": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E10": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M10": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E11": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M11": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E12": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M12": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E13": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M13": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 18 to 64 years > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E14": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M14": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E15": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M15": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E16": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M16": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E17": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M17": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > With a broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E18": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M18": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > Has a computer > Without an Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005E19": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28005M19": {
+      "title": "Age By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > AGE BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > 65 years and over > No computer",
+      "universe": "Population in Households",
+      "topics": "Age and Sex, Telephone Computer and Internet Access"
+    },
+    "B28006E1": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M1": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E2": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M2": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E3": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M3": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E4": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M4": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E5": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M5": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E6": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M6": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E7": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M7": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Less than high school graduate or equivalency > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E8": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M8": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E9": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M9": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E10": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M10": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E11": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M11": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E12": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M12": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E13": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M13": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > High school graduate (includes equivalency) some college or associate's degree > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E14": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M14": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E15": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M15": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E16": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M16": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E17": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M17": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > With a broadband Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E18": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M18": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > Has a computer > Without an Internet subscription",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006E19": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28006M19": {
+      "title": "Educational Attainment By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Household population 25 years and over > Total > Bachelor's degree or higher > No computer",
+      "universe": "Household population 25 years and over",
+      "topics": "Educational Attainment, Telephone Computer and Internet Access"
+    },
+    "B28007E1": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M1": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E2": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M2": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E3": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M3": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E4": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M4": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E5": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M5": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E6": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M6": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E7": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M7": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E8": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M8": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Employed > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E9": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M9": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E10": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M10": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E11": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M11": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E12": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M12": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E13": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M13": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E14": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M14": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > In the civilian labor force > Unemployed > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E15": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M15": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E16": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M16": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E17": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M17": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E18": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M18": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > With a broadband Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E19": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M19": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > Has a computer > Without an Internet subscription",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007E20": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "Estimate > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28007M20": {
+      "title": "Labor Force Status By Presence Of A Computer And Types Of Internet Subscription In Household",
+      "description": "MarginOfError > LABOR FORCE STATUS BY PRESENCE OF A COMPUTER AND TYPES OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Civilian household population 16 years and over > Total > Not in labor force > No computer",
+      "universe": "Civilian household population 16 years and over",
+      "topics": "Employment and Labor Force Status, Telephone Computer and Internet Access"
+    },
+    "B28008E1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription > With a cellular data plan",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription > With a cellular data plan",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E7": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription > Without a cellular data plan",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M7": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > With a fixed broadband Internet subscription > Without a cellular data plan",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E8": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > Cellular data plan alone or with dial-up",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M8": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > With a broadband subscription > Cellular data plan alone or with dial-up",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E9": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > Without Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M9": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > Has a computer > Without Internet subscription",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008E10": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > No Computer",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28008M10": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD > Population in Households > Total > No Computer",
+      "universe": "Population in Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28009AE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > No Computer",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009AM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE) > White alone household population > Total > No Computer",
+      "universe": "White alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > No Computer",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009BM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Black Or African American Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone household population > Total > No Computer",
+      "universe": "Black or African American alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > No Computer",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009CM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > American Indian and Alaska Native alone household population > Total > No Computer",
+      "universe": "American Indian and Alaska Native alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > No Computer",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009DM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Asian Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (ASIAN ALONE) > Asian alone household population > Total > No Computer",
+      "universe": "Asian alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009EE1": {
+      "title": "B28009EE1",
+      "description": "No description available."
+    },
+    "B28009EM1": {
+      "title": "B28009EM1",
+      "description": "No description available."
+    },
+    "B28009EE2": {
+      "title": "B28009EE2",
+      "description": "No description available."
+    },
+    "B28009EM2": {
+      "title": "B28009EM2",
+      "description": "No description available."
+    },
+    "B28009EE3": {
+      "title": "B28009EE3",
+      "description": "No description available."
+    },
+    "B28009EM3": {
+      "title": "B28009EM3",
+      "description": "No description available."
+    },
+    "B28009EE4": {
+      "title": "B28009EE4",
+      "description": "No description available."
+    },
+    "B28009EM4": {
+      "title": "B28009EM4",
+      "description": "No description available."
+    },
+    "B28009EE5": {
+      "title": "B28009EE5",
+      "description": "No description available."
+    },
+    "B28009EM5": {
+      "title": "B28009EM5",
+      "description": "No description available."
+    },
+    "B28009EE6": {
+      "title": "B28009EE6",
+      "description": "No description available."
+    },
+    "B28009EM6": {
+      "title": "B28009EM6",
+      "description": "No description available."
+    },
+    "B28009FE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > No Computer",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009FM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Some Other Race Alone)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (SOME OTHER RACE ALONE) > Some other race alone household population > Total > No Computer",
+      "universe": "Some other race alone household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > No Computer",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009GM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Two Or More Races)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (TWO OR MORE RACES) > Two or more races household population > Total > No Computer",
+      "universe": "Two or more races household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > No Computer",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009HM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino household population > Total > No Computer",
+      "universe": "White alone, not Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM1": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM2": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM3": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > With dial-up Internet subscription alone",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM4": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > With a broadband Internet subscription",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM5": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > Has a computer > Without an Internet subscription",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IE6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "Estimate > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > No Computer",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28009IM6": {
+      "title": "Presence Of A Computer And Type Of Internet Subscription In Household (Hispanic Or Latino)",
+      "description": "MarginOfError > PRESENCE OF A COMPUTER AND TYPE OF INTERNET SUBSCRIPTION IN HOUSEHOLD (HISPANIC OR LATINO) > Hispanic or Latino household population > Total > No Computer",
+      "universe": "Hispanic or Latino household population",
+      "topics": "Race and Ethnicity, Telephone Computer and Internet Access"
+    },
+    "B28010E1": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M1": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E2": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M2": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E3": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M3": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E4": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop > Desktop or laptop alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M4": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Desktop or laptop > Desktop or laptop alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E5": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone tablet or other portable wireless computer or other computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M5": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone tablet or other portable wireless computer or other computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E6": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone tablet or other portable wireless computer or other computer > Smartphone tablet or other portable wireless computer or other computer no desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M6": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > Has one or more types of computing devices > Smartphone tablet or other portable wireless computer or other computer > Smartphone tablet or other portable wireless computer or other computer no desktop or laptop",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010E7": {
+      "title": "Computers In Household",
+      "description": "Estimate > COMPUTERS IN HOUSEHOLD > Households > Total > No Computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28010M7": {
+      "title": "Computers In Household",
+      "description": "MarginOfError > COMPUTERS IN HOUSEHOLD > Households > Total > No Computer",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E1": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M1": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E2": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M2": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E3": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Dial-up alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M3": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Dial-up alone",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E4": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M4": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Broadband such as cable fiber optic or DSL",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E5": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M5": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Satellite Internet service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E6": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Other service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M6": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > With an Internet subscription > Other service",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E7": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > Internet access without a subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M7": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > Internet access without a subscription",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011E8": {
+      "title": "Internet Subscriptions In Household",
+      "description": "Estimate > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > No Internet access",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    },
+    "B28011M8": {
+      "title": "Internet Subscriptions In Household",
+      "description": "MarginOfError > INTERNET SUBSCRIPTIONS IN HOUSEHOLD > Households > Total > No Internet access",
+      "universe": "Households",
+      "topics": "Telephone Computer and Internet Access"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_C02",
+  "table_title": "Detailed Race",
+  "table_universe": "Total population",
+  "table_topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "C02003E1": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M1": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E2": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M2": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E3": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > White",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M3": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > White",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E4": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > Black or African American",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M4": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > Black or African American",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E5": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M5": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E6": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > Asian",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M6": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > Asian",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E7": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M7": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E8": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of one race > Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M8": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of one race > Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E9": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M9": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E10": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Two races including Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M10": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Two races including Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E11": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Two races excluding Some other race and three or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M11": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Two races excluding Some other race and three or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E12": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M12": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E13": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; Black or African American",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M13": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; Black or African American",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E14": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M14": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E15": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; Asian",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M15": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > White; Asian",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E16": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M16": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E17": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > All other two race combinations",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M17": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of two races > All other two race combinations",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E18": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of three races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M18": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of three races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003E19": {
+      "title": "Detailed Race",
+      "description": "Estimate > DETAILED RACE > Total population > Total > Population of two or more races > Population of four or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "C02003M19": {
+      "title": "Detailed Race",
+      "description": "MarginOfError > DETAILED RACE > Total population > Total > Population of two or more races > Population of four or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    }
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B01",
+  "table_title": "Sex By Age",
+  "table_universe": "Total population",
+  "table_topics": "Age and Sex",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B01001E1": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M1": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E2": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M2": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E3": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > Under 5 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M3": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > Under 5 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E4": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 5 to 9 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M4": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 5 to 9 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E5": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 10 to 14 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M5": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 10 to 14 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E6": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 15 to 17 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M6": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 15 to 17 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E7": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 18 and 19 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M7": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 18 and 19 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E8": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 20 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M8": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 20 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E9": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 21 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M9": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 21 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E10": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 22 to 24 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M10": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 22 to 24 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E11": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 25 to 29 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M11": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 25 to 29 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E12": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 30 to 34 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M12": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 30 to 34 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E13": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 35 to 39 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M13": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 35 to 39 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E14": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 40 to 44 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M14": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 40 to 44 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E15": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 45 to 49 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M15": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 45 to 49 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E16": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 50 to 54 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M16": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 50 to 54 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E17": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 55 to 59 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M17": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 55 to 59 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E18": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 60 and 61 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M18": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 60 and 61 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E19": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 62 to 64 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M19": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 62 to 64 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E20": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 65 and 66 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M20": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 65 and 66 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E21": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 67 to 69 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M21": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 67 to 69 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E22": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 70 to 74 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M22": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 70 to 74 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E23": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 75 to 79 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M23": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 75 to 79 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E24": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 80 to 84 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M24": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 80 to 84 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E25": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Male > 85 years and over",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M25": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Male > 85 years and over",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E26": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M26": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E27": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > Under 5 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M27": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > Under 5 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E28": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 5 to 9 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M28": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 5 to 9 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E29": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 10 to 14 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M29": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 10 to 14 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E30": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 15 to 17 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M30": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 15 to 17 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E31": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 18 and 19 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M31": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 18 and 19 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E32": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 20 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M32": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 20 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E33": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 21 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M33": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 21 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E34": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 22 to 24 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M34": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 22 to 24 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E35": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 25 to 29 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M35": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 25 to 29 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E36": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 30 to 34 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M36": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 30 to 34 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E37": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 35 to 39 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M37": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 35 to 39 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E38": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 40 to 44 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M38": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 40 to 44 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E39": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 45 to 49 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M39": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 45 to 49 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E40": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 50 to 54 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M40": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 50 to 54 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E41": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 55 to 59 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M41": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 55 to 59 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E42": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 60 and 61 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M42": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 60 and 61 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E43": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 62 to 64 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M43": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 62 to 64 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E44": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 65 and 66 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M44": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 65 and 66 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E45": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 67 to 69 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M45": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 67 to 69 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E46": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 70 to 74 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M46": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 70 to 74 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E47": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 75 to 79 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M47": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 75 to 79 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E48": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 80 to 84 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M48": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 80 to 84 years",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001E49": {
+      "title": "Sex By Age",
+      "description": "Estimate > SEX BY AGE > Total population > Total > Female > 85 years and over",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01001M49": {
+      "title": "Sex By Age",
+      "description": "MarginOfError > SEX BY AGE > Total population > Total > Female > 85 years and over",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002E1": {
+      "title": "Median Age By Sex",
+      "description": "Estimate > MEDIAN AGE BY SEX > Total population > Median age > Total",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002M1": {
+      "title": "Median Age By Sex",
+      "description": "MarginOfError > MEDIAN AGE BY SEX > Total population > Median age > Total",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002E2": {
+      "title": "Median Age By Sex",
+      "description": "Estimate > MEDIAN AGE BY SEX > Total population > Median age > Male",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002M2": {
+      "title": "Median Age By Sex",
+      "description": "MarginOfError > MEDIAN AGE BY SEX > Total population > Median age > Male",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002E3": {
+      "title": "Median Age By Sex",
+      "description": "Estimate > MEDIAN AGE BY SEX > Total population > Median age > Female",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002M3": {
+      "title": "Median Age By Sex",
+      "description": "MarginOfError > MEDIAN AGE BY SEX > Total population > Median age > Female",
+      "universe": "Total population",
+      "topics": "Age and Sex"
+    },
+    "B01002AE1": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Total",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002AM1": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Total",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002AE2": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Male",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002AM2": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Male",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002AE3": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Female",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002AM3": {
+      "title": "Median Age By Sex (White Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE) > People who are White alone > Median age > Female",
+      "universe": "People who are White alone",
+      "topics": "Age and Sex, Race and Ethnicity, White"
+    },
+    "B01002BE1": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Total",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002BM1": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Total",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002BE2": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Male",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002BM2": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Male",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002BE3": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Female",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002BM3": {
+      "title": "Median Age By Sex (Black Or African American Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (BLACK OR AFRICAN AMERICAN ALONE) > Black or African American alone > Median age > Female",
+      "universe": "Black or African American alone",
+      "topics": "Age and Sex, Black or African American, Race and Ethnicity"
+    },
+    "B01002CE1": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Total",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002CM1": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Total",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002CE2": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Male",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002CM2": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Male",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002CE3": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Female",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002CM3": {
+      "title": "Median Age By Sex (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > People who are American Indian and Alaska Native alone > Median age > Female",
+      "universe": "People who are American Indian and Alaska Native alone",
+      "topics": "Age and Sex, American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B01002DE1": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Total",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002DM1": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Total",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002DE2": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Male",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002DM2": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Male",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002DE3": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Female",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002DM3": {
+      "title": "Median Age By Sex (Asian Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (ASIAN ALONE) > People who are Asian alone > Median age > Female",
+      "universe": "People who are Asian alone",
+      "topics": "Age and Sex, Asian, Race and Ethnicity"
+    },
+    "B01002EE1": {
+      "title": "B01002EE1",
+      "description": "No description available."
+    },
+    "B01002EM1": {
+      "title": "B01002EM1",
+      "description": "No description available."
+    },
+    "B01002EE2": {
+      "title": "B01002EE2",
+      "description": "No description available."
+    },
+    "B01002EM2": {
+      "title": "B01002EM2",
+      "description": "No description available."
+    },
+    "B01002EE3": {
+      "title": "B01002EE3",
+      "description": "No description available."
+    },
+    "B01002EM3": {
+      "title": "B01002EM3",
+      "description": "No description available."
+    },
+    "B01002FE1": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Total",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002FM1": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Total",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002FE2": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Male",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002FM2": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Male",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002FE3": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "Estimate > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Female",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002FM3": {
+      "title": "Median Age By Sex (Some Other Race Alone)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (SOME OTHER RACE ALONE) > People who are Some Other Race alone > Median age > Female",
+      "universe": "People who are Some Other Race alone",
+      "topics": "Age and Sex, Race and Ethnicity, Some Other Race"
+    },
+    "B01002GE1": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "Estimate > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Total",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002GM1": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Total",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002GE2": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "Estimate > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Male",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002GM2": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Male",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002GE3": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "Estimate > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Female",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002GM3": {
+      "title": "Median Age By Sex (Two Or More Races)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (TWO OR MORE RACES) > People who are Two or More Races > Median age > Female",
+      "universe": "People who are Two or More Races",
+      "topics": "Age and Sex, Race and Ethnicity, Two or More Races"
+    },
+    "B01002HE1": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Total",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002HM1": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Total",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002HE2": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Male",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002HM2": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Male",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002HE3": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Female",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002HM3": {
+      "title": "Median Age By Sex (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (WHITE ALONE, NOT HISPANIC OR LATINO) > White alone, not Hispanic or Latino population > Median age > Female",
+      "universe": "White alone, not Hispanic or Latino population",
+      "topics": "Age and Sex, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "B01002IE1": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Total",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01002IM1": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Total",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01002IE2": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Male",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01002IM2": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Male",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01002IE3": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "Estimate > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Female",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01002IM3": {
+      "title": "Median Age By Sex (Hispanic Or Latino)",
+      "description": "MarginOfError > MEDIAN AGE BY SEX (HISPANIC OR LATINO) > Hispanic or Latino population > Median age > Female",
+      "universe": "Hispanic or Latino population",
+      "topics": "Age and Sex, Hispanic or Latino, Race and Ethnicity"
+    },
+    "B01003E1": {
+      "title": "Total Population",
+      "description": "Estimate > TOTAL POPULATION > Total population > Total",
+      "universe": "Total population",
+      "topics": "Population Total"
+    },
+    "B01003M1": {
+      "title": "Total Population",
+      "description": "MarginOfError > TOTAL POPULATION > Total population > Total",
+      "universe": "Total population",
+      "topics": "Population Total"
+    }
+  }
+}

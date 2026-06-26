@@ -1,0 +1,1694 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_B17",
+  "table_title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+  "table_universe": "Families",
+  "table_topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B17010E1": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M1": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E2": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M2": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E3": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M3": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E4": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M4": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E5": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M5": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E6": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M6": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E7": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M7": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E8": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M8": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Married-couple family > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E9": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M9": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E10": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M10": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E11": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M11": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E12": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M12": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E13": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M13": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E14": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M14": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E15": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M15": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Male householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E16": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M16": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E17": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M17": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E18": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M18": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E19": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M19": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E20": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M20": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E21": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M21": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months below poverty level > Other family > Female householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E22": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M22": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E23": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M23": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E24": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M24": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E25": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M25": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E26": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M26": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E27": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M27": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E28": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M28": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Married-couple family > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E29": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M29": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E30": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M30": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E31": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M31": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E32": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M32": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E33": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M33": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E34": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M34": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E35": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M35": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Male householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E36": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M36": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E37": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M37": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E38": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M38": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E39": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M39": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > Under 5 years and 5 to 17 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E40": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M40": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > With related children of the householder under 18 years > 5 to 17 years only",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010E41": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17010M41": {
+      "title": "Poverty Status In The Past 12 Months Of Families By Family Type By Presence Of Related Children Under 18 Years By Age Of Related Children",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS OF FAMILIES BY FAMILY TYPE BY PRESENCE OF RELATED CHILDREN UNDER 18 YEARS BY AGE OF RELATED CHILDREN > Families > Total > Income in the past 12 months at or above poverty level > Other family > Female householder no spouse present > No related children of the householder under 18 years",
+      "universe": "Families",
+      "topics": "Age and Sex, Children, Families and Living Arrangements, Family Size and Type, Official Poverty Measure"
+    },
+    "B17011E1": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "Estimate > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011M1": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "MarginOfError > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011E2": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "Estimate > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Married-couple family",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011M2": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "MarginOfError > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Married-couple family",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011E3": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "Estimate > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011M3": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "MarginOfError > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011E4": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "Estimate > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family > Male householder no spouse present",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011M4": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "MarginOfError > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family > Male householder no spouse present",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011E5": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "Estimate > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family > Female householder no spouse present",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17011M5": {
+      "title": "Aggregate Income Deficit (Dollars) In The Past 12 Months For Families By Family Type",
+      "description": "MarginOfError > AGGREGATE INCOME DEFICIT (DOLLARS) IN THE PAST 12 MONTHS FOR FAMILIES BY FAMILY TYPE > Families with income in the past 12 months below the poverty level > Aggregate income deficit in the past 12 months > Other family > Female householder no spouse present",
+      "universe": "Families with income in the past 12 months below the poverty level",
+      "topics": "Families and Living Arrangements, Family Size and Type, Income Households Families Individuals, Official Poverty Measure"
+    },
+    "B17017E1": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M1": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E2": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M2": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E3": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M3": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E4": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M4": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E5": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M5": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E6": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M6": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E7": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M7": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E8": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M8": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Married-couple family > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E9": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M9": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E10": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M10": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E11": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M11": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E12": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M12": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E13": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M13": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E14": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M14": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Male householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E15": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M15": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E16": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M16": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E17": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M17": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E18": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M18": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E19": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M19": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Family households > Other family > Female householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E20": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M20": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E21": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M21": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E22": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M22": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E23": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M23": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E24": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M24": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E25": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M25": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Male householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E26": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M26": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E27": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M27": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E28": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M28": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E29": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M29": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E30": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M30": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months below poverty level > Nonfamily households > Female householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E31": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M31": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E32": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M32": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E33": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M33": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E34": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M34": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E35": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M35": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E36": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M36": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E37": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M37": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Married-couple family > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E38": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M38": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E39": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M39": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E40": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M40": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E41": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M41": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E42": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M42": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E43": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M43": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Male householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E44": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M44": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E45": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M45": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E46": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M46": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E47": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M47": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E48": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M48": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Family households > Other family > Female householder no spouse present > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E49": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M49": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E50": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M50": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E51": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M51": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E52": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M52": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E53": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M53": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E54": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M54": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Male householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E55": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M55": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E56": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M56": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder under 25 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E57": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M57": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 25 to 44 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E58": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M58": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 45 to 64 years",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017E59": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "Estimate > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17017M59": {
+      "title": "Poverty Status In The Past 12 Months By Household Type By Age Of Householder",
+      "description": "MarginOfError > POVERTY STATUS IN THE PAST 12 MONTHS BY HOUSEHOLD TYPE BY AGE OF HOUSEHOLDER > Households > Total > Income in the past 12 months at or above poverty level > Nonfamily households > Female householder > Householder 65 years and over",
+      "universe": "Households",
+      "topics": "Age and Sex, Household Size and Type, Official Poverty Measure, Owner Renter Householder Characteristics, Physical Characteristics"
+    },
+    "B17021E1": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M1": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E2": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M2": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E3": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M3": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E4": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M4": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E5": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M5": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E6": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M6": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In married couple families > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E7": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M7": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E8": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M8": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E9": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M9": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E10": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M10": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Male householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E11": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M11": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E12": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M12": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E13": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M13": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In family households > In other families > Female householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E14": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M14": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E15": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M15": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E16": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder > Living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M16": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder > Living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E17": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder > Not living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M17": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Householder > Not living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E18": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M18": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months below poverty level > In non-family households and other living arrangement > Other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E19": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M19": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E20": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M20": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E21": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M21": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E22": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M22": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E23": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M23": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In married couple families > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E24": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M24": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E25": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M25": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E26": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M26": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E27": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M27": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Male householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E28": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M28": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E29": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M29": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present > All relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E30": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M30": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In family households > In other families > Female householder no spouse present > Non-relatives",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E31": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M31": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E32": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M32": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E33": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder > Living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M33": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder > Living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E34": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder > Not living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M34": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Householder > Not living alone",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021E35": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "Estimate > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    },
+    "B17021M35": {
+      "title": "Poverty Status Of Individuals In The Past 12 Months By Living Arrangement",
+      "description": "MarginOfError > POVERTY STATUS OF INDIVIDUALS IN THE PAST 12 MONTHS BY LIVING ARRANGEMENT > Population for whom poverty status is determined > Total > Income in the past 12 months at or above poverty level > In non-family households and other living arrangement > Other living arrangement",
+      "universe": "Population for whom poverty status is determined",
+      "topics": "Household Size and Type, Housing Units, Official Poverty Measure, Physical Characteristics"
+    }
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B20",
+  "table_title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+  "table_universe": "Population 16 years and over with earnings",
+  "table_topics": "Age and Sex, Earnings Individuals",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B20001E1": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M1": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E2": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M2": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E3": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $1 to $2 499 or loss",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M3": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $1 to $2 499 or loss",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E4": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $2 500 to $4 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M4": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $2 500 to $4 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E5": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $5 000 to $7 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M5": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $5 000 to $7 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E6": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $7 500 to $9 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M6": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $7 500 to $9 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E7": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $10 000 to $12 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M7": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $10 000 to $12 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E8": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $12 500 to $14 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M8": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $12 500 to $14 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E9": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $15 000 to $17 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M9": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $15 000 to $17 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E10": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $17 500 to $19 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M10": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $17 500 to $19 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E11": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $20 000 to $22 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M11": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $20 000 to $22 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E12": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $22 500 to $24 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M12": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $22 500 to $24 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E13": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $25 000 to $29 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M13": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $25 000 to $29 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E14": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $30 000 to $34 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M14": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $30 000 to $34 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E15": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $35 000 to $39 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M15": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $35 000 to $39 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E16": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $40 000 to $44 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M16": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $40 000 to $44 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E17": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $45 000 to $49 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M17": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $45 000 to $49 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E18": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $50 000 to $54 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M18": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $50 000 to $54 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E19": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $55 000 to $64 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M19": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $55 000 to $64 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E20": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $65 000 to $74 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M20": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $65 000 to $74 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E21": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $75 000 to $99 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M21": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $75 000 to $99 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E22": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $100 000 or more",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M22": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Male > $100 000 or more",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E23": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M23": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E24": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $1 to $2 499 or loss",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M24": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $1 to $2 499 or loss",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E25": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $2 500 to $4 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M25": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $2 500 to $4 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E26": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $5 000 to $7 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M26": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $5 000 to $7 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E27": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $7 500 to $9 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M27": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $7 500 to $9 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E28": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $10 000 to $12 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M28": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $10 000 to $12 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E29": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $12 500 to $14 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M29": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $12 500 to $14 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E30": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $15 000 to $17 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M30": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $15 000 to $17 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E31": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $17 500 to $19 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M31": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $17 500 to $19 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E32": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $20 000 to $22 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M32": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $20 000 to $22 499",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E33": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $22 500 to $24 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M33": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $22 500 to $24 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E34": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $25 000 to $29 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M34": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $25 000 to $29 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E35": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $30 000 to $34 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M35": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $30 000 to $34 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E36": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $35 000 to $39 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M36": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $35 000 to $39 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E37": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $40 000 to $44 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M37": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $40 000 to $44 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E38": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $45 000 to $49 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M38": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $45 000 to $49 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E39": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $50 000 to $54 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M39": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $50 000 to $54 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E40": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $55 000 to $64 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M40": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $55 000 to $64 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E41": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $65 000 to $74 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M41": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $65 000 to $74 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E42": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $75 000 to $99 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M42": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $75 000 to $99 999",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001E43": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $100 000 or more",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20001M43": {
+      "title": "Sex By Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > SEX BY EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Total > Female > $100 000 or more",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002E1": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002M1": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002E2": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002M2": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002E3": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20002M3": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals"
+    },
+    "B20003E1": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M1": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E2": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M2": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E3": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male > Worked full-time year-round in the past 12 months",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M3": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male > Worked full-time year-round in the past 12 months",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E4": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male > Other",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M4": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Male > Other",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E5": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M5": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E6": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female > Worked full-time year-round in the past 12 months",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M6": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female > Worked full-time year-round in the past 12 months",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003E7": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "Estimate > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female > Other",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20003M7": {
+      "title": "Aggregate Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience For The Population 16 Years And Over With Earnings",
+      "description": "MarginOfError > AGGREGATE EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS > Population 16 years and over with earnings > Aggregate earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Female > Other",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E1": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M1": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E2": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M2": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E3": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars) > Worked full-time year-round in the past 12 months (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M3": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars) > Worked full-time year-round in the past 12 months (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E4": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars) > Other (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M4": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Male > Total (dollars) > Other (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E5": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M5": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E6": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars) > Worked full-time year-round in the past 12 months (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M6": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars) > Worked full-time year-round in the past 12 months (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017E7": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "Estimate > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars) > Other (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    },
+    "B20017M7": {
+      "title": "Median Earnings In The Past 12 Months (In 2020 Inflation-Adjusted Dollars) By Sex By Work Experience In The Past 12 Months For The Population 16 Years And Over With Earnings In The Past 12 Months",
+      "description": "MarginOfError > MEDIAN EARNINGS IN THE PAST 12 MONTHS (IN 2020 INFLATION-ADJUSTED DOLLARS) BY SEX BY WORK EXPERIENCE IN THE PAST 12 MONTHS FOR THE POPULATION 16 YEARS AND OVER WITH EARNINGS IN THE PAST 12 MONTHS > Population 16 years and over with earnings > Median earnings in the past 12 months (in 2020 inflation-adjusted dollars) > Total (dollars) > Female > Total (dollars) > Other (dollars)",
+      "universe": "Population 16 years and over with earnings",
+      "topics": "Age and Sex, Earnings Individuals, Employment and Labor Force Status"
+    }
+  }
+}

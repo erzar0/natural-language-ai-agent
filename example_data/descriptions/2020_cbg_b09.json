@@ -1,0 +1,1250 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_B09",
+  "table_title": "Own Children Under 18 Years By Family Type And Age",
+  "table_universe": "Own children under 18 years",
+  "table_topics": "Age and Sex, Children, Family Size and Type",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B09002E1": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M1": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E2": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M2": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E3": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M3": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E4": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M4": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E5": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M5": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E6": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M6": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E7": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M7": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In married-couple families > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E8": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M8": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E9": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M9": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E10": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M10": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E11": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M11": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E12": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M12": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E13": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M13": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E14": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M14": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Male householder no spouse present > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E15": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M15": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E16": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M16": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > Under 3 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E17": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M17": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 3 and 4 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E18": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M18": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 5 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E19": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M19": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 6 to 11 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002E20": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "Estimate > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09002M20": {
+      "title": "Own Children Under 18 Years By Family Type And Age",
+      "description": "MarginOfError > OWN CHILDREN UNDER 18 YEARS BY FAMILY TYPE AND AGE > Own children under 18 years > Total > In other families > Female householder no spouse present > 12 to 17 years",
+      "universe": "Own children under 18 years",
+      "topics": "Age and Sex, Children, Family Size and Type"
+    },
+    "B09018E1": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M1": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E2": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M2": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E3": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Biological child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M3": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Biological child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E4": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Adopted child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M4": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Adopted child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E5": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Stepchild",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M5": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Own child > Stepchild",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E6": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Grandchild",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M6": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Grandchild",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E7": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Other relatives",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M7": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Other relatives",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018E8": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "Estimate > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Foster child or other unrelated child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09018M8": {
+      "title": "Relationship To Householder For Children Under 18 Years In Households",
+      "description": "MarginOfError > RELATIONSHIP TO HOUSEHOLDER FOR CHILDREN UNDER 18 YEARS IN HOUSEHOLDS > Population under 18 years in households (excluding householders, spouses, and unmarried partners) > Total > Foster child or other unrelated child",
+      "universe": "Population under 18 years in households (excluding householders, spouses, and unmarried partners)",
+      "topics": "Children, Relationship"
+    },
+    "B09019E1": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M1": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E2": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M2": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E3": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M3": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E4": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M4": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E5": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male > Living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M5": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male > Living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E6": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male > Not living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M6": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Male > Not living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E7": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M7": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E8": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female > Living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M8": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female > Living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E9": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female > Not living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M9": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Householder > Female > Not living alone",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E10": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Opposite-sex spouse",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M10": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Opposite-sex spouse",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E11": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Same-sex spouse",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M11": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Same-sex spouse",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E12": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Opposite-sex unmarried partner",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M12": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Opposite-sex unmarried partner",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E13": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Same-sex unmarried partner",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M13": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Same-sex unmarried partner",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E14": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M14": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E15": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Biological child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M15": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Biological child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E16": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Adopted child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M16": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Adopted child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E17": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Stepchild",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M17": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Child > Stepchild",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E18": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Grandchild",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M18": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Grandchild",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E19": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Brother or sister",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M19": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Brother or sister",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E20": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Parent",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M20": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Parent",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E21": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Parent-in-law",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M21": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Parent-in-law",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E22": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Son-in-law or daughter-in-law",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M22": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Son-in-law or daughter-in-law",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E23": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Other relatives",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M23": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Other relatives",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E24": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Foster child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M24": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Foster child",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E25": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Other nonrelatives",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M25": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In households > Other nonrelatives",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019E26": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "Estimate > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In group quarters",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09019M26": {
+      "title": "Household Type (Including Living Alone) By Relationship",
+      "description": "MarginOfError > HOUSEHOLD TYPE (INCLUDING LIVING ALONE) BY RELATIONSHIP > Total population > Total > In group quarters",
+      "universe": "Total population",
+      "topics": "Household Size and Type, Physical Characteristics, Relationship"
+    },
+    "B09020E1": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M1": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E2": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M2": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E3": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M3": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E4": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M4": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E5": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder > Male",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M5": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder > Male",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E6": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder > Female",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M6": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Householder > Female",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E7": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Spouse",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M7": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Spouse",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E8": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Parent",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M8": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Parent",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E9": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Parent-in-law",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M9": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Parent-in-law",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E10": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Other relatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M10": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Other relatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E11": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Nonrelatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M11": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In family households > Nonrelatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E12": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M12": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E13": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M13": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E14": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M14": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E15": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male > Living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M15": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male > Living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E16": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male > Not living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M16": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Male > Not living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E17": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M17": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E18": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female > Living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M18": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female > Living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E19": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female > Not living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M19": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Householder > Female > Not living alone",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E20": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Nonrelatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M20": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In households > In nonfamily households > Nonrelatives",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020E21": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "Estimate > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In group quarters",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09020M21": {
+      "title": "Relationship By Household Type (Including Living Alone) For The Population 65 Years And Over",
+      "description": "MarginOfError > RELATIONSHIP BY HOUSEHOLD TYPE (INCLUDING LIVING ALONE) FOR THE POPULATION 65 YEARS AND OVER > Population 65 years and over > Total > In group quarters",
+      "universe": "Population 65 years and over",
+      "topics": "Household Size and Type, Older Population, Physical Characteristics, Relationship"
+    },
+    "B09021E1": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M1": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E2": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M2": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E3": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M3": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E4": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M4": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E5": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M5": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E6": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M6": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E7": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M7": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E8": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M8": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E9": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M9": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E10": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M10": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E11": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M11": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E12": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M12": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E13": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M13": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E14": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M14": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 18 to 34 years > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E15": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M15": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E16": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M16": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E17": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M17": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E18": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M18": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E19": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M19": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E20": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M20": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E21": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M21": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 35 to 64 years > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E22": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M22": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E23": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M23": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Lives alone",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E24": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M24": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Householder living with spouse or spouse of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E25": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M25": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Householder living with unmarried partner or unmarried partner of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E26": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M26": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Child of householder",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E27": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M27": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Other relatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021E28": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "Estimate > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    },
+    "B09021M28": {
+      "title": "Living Arrangements Of Adults 18 Years And Over By Age",
+      "description": "MarginOfError > LIVING ARRANGEMENTS OF ADULTS 18 YEARS AND OVER BY AGE > Population 18 years and over in households > Total > 65 years and over > Other nonrelatives",
+      "universe": "Population 18 years and over in households",
+      "topics": "Household Size and Type, Housing Units, Physical Characteristics, Relationship"
+    }
+  }
+}

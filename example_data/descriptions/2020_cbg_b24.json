@@ -1,0 +1,266 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_B24",
+  "table_title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+  "table_universe": "Civilian employed population 16 years and over",
+  "table_topics": "Age and Sex, Civilian Population, Class of Worker",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B24080E1": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M1": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E2": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M2": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E3": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M3": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E4": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers > Employee of private company workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M4": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers > Employee of private company workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E5": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers > Self-employed in own incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M5": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private for-profit wage and salary workers > Self-employed in own incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E6": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private not-for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M6": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Private not-for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E7": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Local government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M7": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Local government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E8": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > State government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M8": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > State government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E9": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Federal government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M9": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Federal government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E10": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Self-employed in own not incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M10": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Self-employed in own not incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E11": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Unpaid family workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M11": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Male > Unpaid family workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E12": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M12": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E13": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M13": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E14": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers > Employee of private company workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M14": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers > Employee of private company workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E15": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers > Self-employed in own incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M15": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private for-profit wage and salary workers > Self-employed in own incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E16": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private not-for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M16": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Private not-for-profit wage and salary workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E17": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Local government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M17": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Local government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E18": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > State government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M18": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > State government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E19": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Federal government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M19": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Federal government workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E20": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Self-employed in own not incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M20": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Self-employed in own not incorporated business workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080E21": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "Estimate > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Unpaid family workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    },
+    "B24080M21": {
+      "title": "Sex By Class Of Worker For The Civilian Employed Population 16 Years And Over",
+      "description": "MarginOfError > SEX BY CLASS OF WORKER FOR THE CIVILIAN EMPLOYED POPULATION 16 YEARS AND OVER > Civilian employed population 16 years and over > Total > Female > Unpaid family workers",
+      "universe": "Civilian employed population 16 years and over",
+      "topics": "Age and Sex, Civilian Population, Class of Worker"
+    }
+  }
+}

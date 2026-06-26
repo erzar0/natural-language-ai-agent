@@ -1,0 +1,386 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_C21",
+  "table_title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+  "table_universe": "Civilian population 18 years and over for whom poverty status is determined",
+  "table_topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "C21007E1": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M1": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E2": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M2": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E3": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M3": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E4": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M4": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E5": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M5": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E6": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M6": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E7": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M7": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E8": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M8": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E9": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M9": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Veteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E10": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M10": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E11": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M11": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E12": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M12": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E13": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M13": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E14": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M14": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E15": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M15": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E16": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M16": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 18 to 64 years > Nonveteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E17": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M17": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E18": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M18": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E19": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M19": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E20": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M20": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E21": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M21": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E22": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M22": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E23": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M23": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E24": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M24": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Veteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E25": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M25": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E26": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M26": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E27": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M27": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E28": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M28": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months below poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E29": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M29": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E30": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M30": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level > With a disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007E31": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    },
+    "C21007M31": {
+      "title": "Age By Veteran Status By Poverty Status In The Past 12 Months By Disability Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > AGE BY VETERAN STATUS BY POVERTY STATUS IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over for whom poverty status is determined > Total > 65 years and over > Nonveteran > Income in the past 12 months at or above poverty level > No disability",
+      "universe": "Civilian population 18 years and over for whom poverty status is determined",
+      "topics": "Age and Sex, Civilian Population, Disability, Official Poverty Measure, Veterans"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_B02",
+  "table_title": "Race",
+  "table_universe": "Total population",
+  "table_topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B02001E1": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M1": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E2": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > White alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M2": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > White alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E3": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Black or African American alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M3": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Black or African American alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E4": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M4": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E5": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Asian alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M5": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Asian alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E6": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M6": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E7": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Some other race alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M7": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Some other race alone",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E8": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Two or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M8": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Two or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E9": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Two or more races > Two races including Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M9": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Two or more races > Two races including Some other race",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001E10": {
+      "title": "Race",
+      "description": "Estimate > RACE > Total population > Total > Two or more races > Two races excluding Some other race and three or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02001M10": {
+      "title": "Race",
+      "description": "MarginOfError > RACE > Total population > Total > Two or more races > Two races excluding Some other race and three or more races",
+      "universe": "Total population",
+      "topics": "American Indian and Alaska Native, Asian, Black or African American, Native Hawaiian and Pacific Islander, Race and Ethnicity, Some Other Race, Two or More Races, White"
+    },
+    "B02008E1": {
+      "title": "White Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > WHITE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > White alone or in combination with one or more other races > Total",
+      "universe": "White alone or in combination with one or more other races",
+      "topics": "Race and Ethnicity, White"
+    },
+    "B02008M1": {
+      "title": "White Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > WHITE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > White alone or in combination with one or more other races > Total",
+      "universe": "White alone or in combination with one or more other races",
+      "topics": "Race and Ethnicity, White"
+    },
+    "B02009E1": {
+      "title": "Black Or African American Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > BLACK OR AFRICAN AMERICAN ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Black or African American alone or in combination with one or more other races > Total",
+      "universe": "Black or African American alone or in combination with one or more other races",
+      "topics": "Black or African American, Race and Ethnicity"
+    },
+    "B02009M1": {
+      "title": "Black Or African American Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > BLACK OR AFRICAN AMERICAN ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Black or African American alone or in combination with one or more other races > Total",
+      "universe": "Black or African American alone or in combination with one or more other races",
+      "topics": "Black or African American, Race and Ethnicity"
+    },
+    "B02010E1": {
+      "title": "American Indian And Alaska Native Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > AMERICAN INDIAN AND ALASKA NATIVE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > People who are American Indian or Alaska Native alone or in combination with one or more other races > Total",
+      "universe": "People who are American Indian or Alaska Native alone or in combination with one or more other races",
+      "topics": "American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B02010M1": {
+      "title": "American Indian And Alaska Native Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > AMERICAN INDIAN AND ALASKA NATIVE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > People who are American Indian or Alaska Native alone or in combination with one or more other races > Total",
+      "universe": "People who are American Indian or Alaska Native alone or in combination with one or more other races",
+      "topics": "American Indian and Alaska Native, Race and Ethnicity"
+    },
+    "B02011E1": {
+      "title": "Asian Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > ASIAN ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Asian alone or in combination with one or more other races > Total",
+      "universe": "Asian alone or in combination with one or more other races",
+      "topics": "Asian, Race and Ethnicity"
+    },
+    "B02011M1": {
+      "title": "Asian Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > ASIAN ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Asian alone or in combination with one or more other races > Total",
+      "universe": "Asian alone or in combination with one or more other races",
+      "topics": "Asian, Race and Ethnicity"
+    },
+    "B02012E1": {
+      "title": "Native Hawaiian And Other Pacific Islander Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Native Hawaiian and Other Pacific Islander alone or in combination with one or more other races > Total",
+      "universe": "Native Hawaiian and Other Pacific Islander alone or in combination with one or more other races",
+      "topics": "Native Hawaiian and Pacific Islander, Race and Ethnicity"
+    },
+    "B02012M1": {
+      "title": "Native Hawaiian And Other Pacific Islander Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > NATIVE HAWAIIAN AND OTHER PACIFIC ISLANDER ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Native Hawaiian and Other Pacific Islander alone or in combination with one or more other races > Total",
+      "universe": "Native Hawaiian and Other Pacific Islander alone or in combination with one or more other races",
+      "topics": "Native Hawaiian and Pacific Islander, Race and Ethnicity"
+    },
+    "B02013E1": {
+      "title": "Some Other Race Alone Or In Combination With One Or More Other Races",
+      "description": "Estimate > SOME OTHER RACE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Some other race alone or in combination with one or more other races > Total",
+      "universe": "Some other race alone or in combination with one or more other races",
+      "topics": "Race and Ethnicity, Some Other Race"
+    },
+    "B02013M1": {
+      "title": "Some Other Race Alone Or In Combination With One Or More Other Races",
+      "description": "MarginOfError > SOME OTHER RACE ALONE OR IN COMBINATION WITH ONE OR MORE OTHER RACES > Some other race alone or in combination with one or more other races > Total",
+      "universe": "Some other race alone or in combination with one or more other races",
+      "topics": "Race and Ethnicity, Some Other Race"
+    }
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B16",
+  "table_title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+  "table_universe": "Population 5 years and over",
+  "table_topics": "Age and Sex, Language Spoken at Home",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B16004E1": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M1": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E2": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M2": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E3": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M3": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E4": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M4": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E5": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M5": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E6": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M6": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E7": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M7": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E8": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M8": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E9": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M9": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E10": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M10": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E11": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M11": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E12": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M12": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E13": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M13": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E14": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M14": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E15": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M15": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E16": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M16": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E17": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M17": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E18": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M18": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E19": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M19": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E20": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M20": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E21": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M21": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E22": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M22": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E23": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M23": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 5 to 17 years > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E24": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M24": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E25": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M25": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E26": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M26": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E27": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M27": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E28": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M28": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E29": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M29": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E30": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M30": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E31": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M31": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E32": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M32": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E33": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M33": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E34": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M34": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E35": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M35": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E36": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M36": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E37": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M37": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E38": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M38": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E39": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M39": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E40": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M40": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E41": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M41": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E42": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M42": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E43": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M43": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E44": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M44": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E45": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M45": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 18 to 64 years > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E46": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M46": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E47": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M47": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak only English",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E48": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M48": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E49": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M49": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E50": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M50": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E51": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M51": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E52": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M52": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Spanish > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E53": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M53": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E54": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M54": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E55": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M55": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E56": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M56": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E57": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M57": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other Indo-European languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E58": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M58": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E59": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M59": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E60": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M60": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E61": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M61": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E62": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M62": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak Asian and Pacific Island languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E63": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M63": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E64": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M64": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English very well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E65": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M65": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E66": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M66": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English not well",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004E67": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "Estimate > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    },
+    "B16004M67": {
+      "title": "Age By Language Spoken At Home By Ability To Speak English For The Population 5 Years And Over",
+      "description": "MarginOfError > AGE BY LANGUAGE SPOKEN AT HOME BY ABILITY TO SPEAK ENGLISH FOR THE POPULATION 5 YEARS AND OVER > Population 5 years and over > Total > 65 years and over > Speak other languages > Speak English not at all",
+      "universe": "Population 5 years and over",
+      "topics": "Age and Sex, Language Spoken at Home"
+    }
+  }
+}

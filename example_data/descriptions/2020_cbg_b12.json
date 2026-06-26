@@ -1,0 +1,242 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_B12",
+  "table_title": "Sex By Marital Status For The Population 15 Years And Over",
+  "table_universe": "Population 15 years and over",
+  "table_topics": "Age and Sex, Marital Status and Marital History",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B12001E1": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M1": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E2": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M2": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E3": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Never married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M3": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Never married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E4": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M4": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E5": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse present",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M5": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse present",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E6": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M6": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E7": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent > Separated",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M7": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent > Separated",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E8": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent > Other",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M8": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Now married > Married spouse absent > Other",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E9": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Widowed",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M9": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Widowed",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E10": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Divorced",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M10": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Male > Divorced",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E11": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M11": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E12": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Never married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M12": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Never married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E13": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M13": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E14": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse present",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M14": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse present",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E15": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M15": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E16": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent > Separated",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M16": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent > Separated",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E17": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent > Other",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M17": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Now married > Married spouse absent > Other",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E18": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Widowed",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M18": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Widowed",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001E19": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "Estimate > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Divorced",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    },
+    "B12001M19": {
+      "title": "Sex By Marital Status For The Population 15 Years And Over",
+      "description": "MarginOfError > SEX BY MARITAL STATUS FOR THE POPULATION 15 YEARS AND OVER > Population 15 years and over > Total > Female > Divorced",
+      "universe": "Population 15 years and over",
+      "topics": "Age and Sex, Marital Status and Marital History"
+    }
+  }
+}

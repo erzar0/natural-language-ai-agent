@@ -1,0 +1,674 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B21",
+  "table_title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+  "table_universe": "Civilian population 18 years and over",
+  "table_topics": "Age and Sex, Civilian Population, Veterans",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B21001E1": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M1": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E2": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M2": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E3": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M3": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E4": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M4": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E5": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M5": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E6": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M6": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E7": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M7": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E8": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M8": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E9": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M9": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 18 to 34 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E10": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M10": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E11": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M11": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E12": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M12": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 35 to 54 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E13": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M13": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E14": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M14": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E15": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M15": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 55 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E16": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M16": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E17": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M17": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E18": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M18": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 65 to 74 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E19": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M19": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E20": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M20": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E21": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M21": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Male > 75 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E22": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M22": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E23": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M23": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E24": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M24": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E25": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M25": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E26": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M26": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E27": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M27": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 18 to 34 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E28": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M28": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E29": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M29": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E30": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M30": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 35 to 54 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E31": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M31": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E32": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M32": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E33": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M33": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 55 to 64 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E34": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M34": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E35": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M35": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E36": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M36": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 65 to 74 years > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E37": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M37": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E38": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M38": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over > Veteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001E39": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "Estimate > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21001M39": {
+      "title": "Sex By Age By Veteran Status For The Civilian Population 18 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY VETERAN STATUS FOR THE CIVILIAN POPULATION 18 YEARS AND OVER > Civilian population 18 years and over > Total > Female > 75 years and over > Nonveteran",
+      "universe": "Civilian population 18 years and over",
+      "topics": "Age and Sex, Civilian Population, Veterans"
+    },
+    "B21002E1": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M1": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E2": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) no Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M2": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) no Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E3": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) and Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M3": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) and Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E4": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) and Gulf War (8/1990 to 8/2001) and Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M4": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (9/2001 or later) and Gulf War (8/1990 to 8/2001) and Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E5": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M5": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (8/1990 to 8/2001) no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E6": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (8/1990 to 8/2001) and Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M6": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Gulf War (8/1990 to 8/2001) and Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E7": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era no Korean War no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M7": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era no Korean War no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E8": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era and Korean War no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M8": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era and Korean War no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E9": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era and Korean War and World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M9": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Vietnam Era and Korean War and World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E10": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Korean War no Vietnam Era no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M10": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Korean War no Vietnam Era no World War II",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E11": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Korean War and World War II no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M11": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Korean War and World War II no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E12": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > World War II no Korean War no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M12": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > World War II no Korean War no Vietnam Era",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E13": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Gulf War and Vietnam Era only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M13": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Gulf War and Vietnam Era only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E14": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Vietnam Era and Korean War only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M14": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Vietnam Era and Korean War only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E15": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Korean War and World War II only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M15": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Between Korean War and World War II only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002E16": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "Estimate > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Pre-World War II only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    },
+    "B21002M16": {
+      "title": "Period Of Military Service For Civilian Veterans 18 Years And Over",
+      "description": "MarginOfError > PERIOD OF MILITARY SERVICE FOR CIVILIAN VETERANS 18 YEARS AND OVER > Civilian veterans 18 years and over > Total > Pre-World War II only",
+      "universe": "Civilian veterans 18 years and over",
+      "topics": "Civilian Population, Veterans"
+    }
+  }
+}

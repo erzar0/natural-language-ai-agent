@@ -1,0 +1,710 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_C15",
+  "table_title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+  "table_universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+  "table_topics": "Educational Attainment",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "C15010E1": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M1": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010E2": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M2": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010E3": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M3": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010E4": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M4": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010E5": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M5": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010E6": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010M6": {
+      "title": "Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "C15010AE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010AM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE) > WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "WHITE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010BM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Black Or African American Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (BLACK OR AFRICAN AMERICAN ALONE) > BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "BLACK OR AFRICAN AMERICAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010CM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (American Indian And Alaska Native Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (AMERICAN INDIAN AND ALASKA NATIVE ALONE) > AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "AMERICAN INDIAN AND ALASKA NATIVE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010DM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Asian Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (ASIAN ALONE) > ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "ASIAN ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010EE1": {
+      "title": "C15010EE1",
+      "description": "No description available."
+    },
+    "C15010EM1": {
+      "title": "C15010EM1",
+      "description": "No description available."
+    },
+    "C15010EE2": {
+      "title": "C15010EE2",
+      "description": "No description available."
+    },
+    "C15010EM2": {
+      "title": "C15010EM2",
+      "description": "No description available."
+    },
+    "C15010EE3": {
+      "title": "C15010EE3",
+      "description": "No description available."
+    },
+    "C15010EM3": {
+      "title": "C15010EM3",
+      "description": "No description available."
+    },
+    "C15010EE4": {
+      "title": "C15010EE4",
+      "description": "No description available."
+    },
+    "C15010EM4": {
+      "title": "C15010EM4",
+      "description": "No description available."
+    },
+    "C15010EE5": {
+      "title": "C15010EE5",
+      "description": "No description available."
+    },
+    "C15010EM5": {
+      "title": "C15010EM5",
+      "description": "No description available."
+    },
+    "C15010EE6": {
+      "title": "C15010EE6",
+      "description": "No description available."
+    },
+    "C15010EM6": {
+      "title": "C15010EM6",
+      "description": "No description available."
+    },
+    "C15010FE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010FM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Some Other Race Alone)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (SOME OTHER RACE ALONE) > SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "SOME OTHER RACE ALONE POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010GM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Two Or More Races)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (TWO OR MORE RACES) > TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "TWO OR MORE RACES POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Race and Ethnicity"
+    },
+    "C15010HE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010HM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (White Alone, Not Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (WHITE ALONE, NOT HISPANIC OR LATINO) > WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "WHITE ALONE, NOT HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Not Hispanic or Latino, Race and Ethnicity, White"
+    },
+    "C15010IE1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM1": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IE2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM2": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IE3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM3": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IE4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM4": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IE5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM5": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IE6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "Estimate > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    },
+    "C15010IM6": {
+      "title": "Field Of Bachelor's Degree For First Major The Population 25 Years And Over (Hispanic Or Latino)",
+      "description": "MarginOfError > FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR THE POPULATION 25 YEARS AND OVER (HISPANIC OR LATINO) > HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other",
+      "universe": "HISPANIC OR LATINO POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment, Hispanic or Latino, Race and Ethnicity"
+    }
+  }
+}

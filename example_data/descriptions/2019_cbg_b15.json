@@ -1,0 +1,1394 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B15",
+  "table_title": "Sex By Educational Attainment For The Population 25 Years And Over",
+  "table_universe": "Population 25 years and over",
+  "table_topics": "Age and Sex, Educational Attainment",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B15002E1": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M1": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E2": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M2": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E3": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M3": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E4": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Nursery to 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M4": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Nursery to 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E5": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 5th and 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M5": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 5th and 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E6": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 7th and 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M6": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 7th and 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E7": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M7": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E8": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M8": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E9": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M9": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E10": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M10": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E11": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > High school graduate (includes equivalency)",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M11": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > High school graduate (includes equivalency)",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E12": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M12": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E13": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M13": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E14": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M14": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E15": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M15": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E16": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M16": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E17": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M17": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E18": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M18": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Male > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E19": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M19": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E20": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M20": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E21": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Nursery to 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M21": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Nursery to 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E22": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 5th and 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M22": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 5th and 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E23": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 7th and 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M23": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 7th and 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E24": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M24": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E25": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M25": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E26": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M26": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E27": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M27": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E28": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > High school graduate (includes equivalency)",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M28": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > High school graduate (includes equivalency)",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E29": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M29": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E30": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M30": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E31": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M31": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E32": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M32": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E33": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M33": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E34": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M34": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002E35": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15002M35": {
+      "title": "Sex By Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Female > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Age and Sex, Educational Attainment"
+    },
+    "B15003E1": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M1": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E2": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M2": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > No schooling completed",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E3": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Nursery school",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M3": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Nursery school",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E4": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Kindergarten",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M4": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Kindergarten",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E5": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 1st grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M5": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 1st grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E6": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 2nd grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M6": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 2nd grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E7": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 3rd grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M7": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 3rd grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E8": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M8": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 4th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E9": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 5th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M9": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 5th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E10": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M10": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 6th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E11": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 7th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M11": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 7th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E12": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M12": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 8th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E13": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M13": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 9th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E14": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M14": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 10th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E15": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M15": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 11th grade",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E16": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M16": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > 12th grade no diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E17": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Regular high school diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M17": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Regular high school diploma",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E18": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > GED or alternative credential",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M18": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > GED or alternative credential",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E19": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M19": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Some college less than 1 year",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E20": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M20": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Some college 1 or more years no degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E21": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M21": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Associate's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E22": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M22": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Bachelor's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E23": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M23": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Master's degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E24": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M24": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Professional school degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003E25": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "Estimate > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15003M25": {
+      "title": "Educational Attainment For The Population 25 Years And Over",
+      "description": "MarginOfError > EDUCATIONAL ATTAINMENT FOR THE POPULATION 25 YEARS AND OVER > Population 25 years and over > Total > Doctorate degree",
+      "universe": "Population 25 years and over",
+      "topics": "Educational Attainment"
+    },
+    "B15011E1": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M1": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E2": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M2": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E3": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M3": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E4": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M4": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E5": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M5": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E6": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M6": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E7": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M7": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E8": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M8": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 25 to 39 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E9": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M9": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E10": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M10": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E11": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M11": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E12": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M12": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E13": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M13": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E14": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M14": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 40 to 64 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E15": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M15": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E16": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M16": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E17": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M17": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E18": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M18": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E19": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M19": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E20": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M20": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Male > 65 years and over > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E21": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M21": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E22": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M22": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E23": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M23": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E24": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M24": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E25": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M25": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E26": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M26": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E27": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M27": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 25 to 39 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E28": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M28": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E29": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M29": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E30": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M30": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E31": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M31": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E32": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M32": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E33": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M33": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 40 to 64 years > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E34": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M34": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E35": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M35": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Science and Engineering",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E36": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M36": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Science and Engineering Related Fields",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E37": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M37": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Business",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E38": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M38": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Education",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011E39": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "Estimate > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15011M39": {
+      "title": "Sex By Age By Field Of Bachelor's Degree For First Major For The Population 25 Years And Over",
+      "description": "MarginOfError > SEX BY AGE BY FIELD OF BACHELOR'S DEGREE FOR FIRST MAJOR FOR THE POPULATION 25 YEARS AND OVER > POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Female > 65 years and over > Arts Humanities and Other",
+      "universe": "POPULATION 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E1": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M1": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E2": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Computers Mathematics and Statistics",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M2": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Computers Mathematics and Statistics",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E3": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Biological Agricultural and Environmental Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M3": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Biological Agricultural and Environmental Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E4": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Physical and Related Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M4": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Physical and Related Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E5": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Psychology",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M5": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Psychology",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E6": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Social Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M6": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Social Sciences",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E7": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Engineering",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M7": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Engineering",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E8": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Multidisciplinary Studies",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M8": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering > Multidisciplinary Studies",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E9": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M9": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Science and Engineering Related Fields",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E10": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M10": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Business",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E11": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M11": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Education",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E12": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Literature and Languages",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M12": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Literature and Languages",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E13": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Liberal Arts and History",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M13": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Liberal Arts and History",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E14": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Visual and Performing Arts",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M14": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Visual and Performing Arts",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E15": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Communications",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M15": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Communications",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012E16": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "Estimate > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Other",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    },
+    "B15012M16": {
+      "title": "Total Fields Of Bachelor's Degrees Reported",
+      "description": "MarginOfError > TOTAL FIELDS OF BACHELOR'S DEGREES REPORTED > TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT > Total > Arts Humanities and Other > Other",
+      "universe": "TOTAL BACHELOR'S DEGREE MAJORS TALLIED FOR PEOPLE 25 YEARS AND OVER WITH A BACHELOR'S DEGREE OR HIGHER ATTAINMENT",
+      "topics": "Educational Attainment"
+    }
+  }
+}

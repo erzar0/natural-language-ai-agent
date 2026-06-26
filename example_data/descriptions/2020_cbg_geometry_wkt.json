@@ -1,0 +1,46 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_GEOMETRY_WKT",
+  "table_title": "2020 Cbg Geometry Wkt",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "STATE_FIPS": {
+      "title": "STATE_FIPS",
+      "description": "No description available."
+    },
+    "COUNTY_FIPS": {
+      "title": "COUNTY_FIPS",
+      "description": "No description available."
+    },
+    "TRACT_CODE": {
+      "title": "TRACT_CODE",
+      "description": "No description available."
+    },
+    "BLOCK_GROUP": {
+      "title": "BLOCK_GROUP",
+      "description": "No description available."
+    },
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "STATE": {
+      "title": "STATE",
+      "description": "No description available."
+    },
+    "COUNTY": {
+      "title": "COUNTY",
+      "description": "No description available."
+    },
+    "MTFCC": {
+      "title": "MTFCC",
+      "description": "No description available."
+    },
+    "GEOMETRY": {
+      "title": "GEOMETRY",
+      "description": "No description available."
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_CBG_C16",
+  "table_title": "Household Language By Household Limited English Speaking Status",
+  "table_universe": "Households",
+  "table_topics": "Language Spoken at Home",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "C16002E1": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M1": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E2": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > English only",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M2": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > English only",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E3": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M3": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E4": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M4": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E5": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M5": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Spanish > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E6": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M6": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E7": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M7": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E8": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M8": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other Indo-European languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E9": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M9": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E10": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M10": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E11": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M11": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Asian and Pacific Island languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E12": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M12": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E13": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M13": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages > Limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002E14": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "Estimate > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    },
+    "C16002M14": {
+      "title": "Household Language By Household Limited English Speaking Status",
+      "description": "MarginOfError > HOUSEHOLD LANGUAGE BY HOUSEHOLD LIMITED ENGLISH SPEAKING STATUS > Households > Total > Other languages > Not a limited English speaking household",
+      "universe": "Households",
+      "topics": "Language Spoken at Home"
+    }
+  }
+}

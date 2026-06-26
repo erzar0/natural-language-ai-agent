@@ -1,0 +1,974 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_B07",
+  "table_title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+  "table_universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+  "table_topics": "Residential Mobility",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "B07201E1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201E14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201M14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Metropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE15": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM15": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE16": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM16": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE17": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM17": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE18": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM18": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE19": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM19": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE20": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM20": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE21": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM21": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRE22": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07201PRM22": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Metropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--METROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Metropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202E1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Same Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Different Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M12": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M13": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202E14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202M14": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over living in a Micropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Same Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Different Micropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRE11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07202PRM11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over living in a Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203E1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Metropolitan Statistical Area > Moved from remainder of Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from principal city",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M9": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Micropolitan Statistical Area > Moved from remainder of Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M10": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Different house in United States 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203E11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203M11": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In The United States",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN THE UNITED STATES > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in the United States",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM1": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM2": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Same house 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM3": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM4": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Metropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM5": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Micropolitan Statistical Area",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM6": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Different house in Puerto Rico 1 year ago > Not in a Metropolitan or Micropolitan Statistical Area 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM7": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > United States 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRE8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "Estimate > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    },
+    "B07203PRM8": {
+      "title": "Geographical Mobility In The Past Year For Current Residence--Not Metropolitan Or Micropolitan Statistical Area Level In Puerto Rico",
+      "description": "MarginOfError > GEOGRAPHICAL MOBILITY IN THE PAST YEAR FOR CURRENT RESIDENCE--NOT METROPOLITAN OR MICROPOLITAN STATISTICAL AREA LEVEL IN PUERTO RICO > Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico > Total > Abroad 1 year ago",
+      "universe": "Population 1 year and over not living in a Metropolitan or Micropolitan Statistical Area in Puerto Rico",
+      "topics": "Residential Mobility"
+    }
+  }
+}

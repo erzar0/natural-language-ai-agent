@@ -1,0 +1,62 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_CBG_PATTERNS",
+  "table_title": "2019 Cbg Patterns",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "DATE_RANGE_START": {
+      "title": "DATE_RANGE_START",
+      "description": "No description available."
+    },
+    "DATE_RANGE_END": {
+      "title": "DATE_RANGE_END",
+      "description": "No description available."
+    },
+    "RAW_VISIT_COUNT": {
+      "title": "RAW_VISIT_COUNT",
+      "description": "No description available."
+    },
+    "RAW_VISITOR_COUNT": {
+      "title": "RAW_VISITOR_COUNT",
+      "description": "No description available."
+    },
+    "VISITOR_HOME_CBGS": {
+      "title": "VISITOR_HOME_CBGS",
+      "description": "No description available."
+    },
+    "VISITOR_WORK_CBGS": {
+      "title": "VISITOR_WORK_CBGS",
+      "description": "No description available."
+    },
+    "DISTANCE_FROM_HOME": {
+      "title": "DISTANCE_FROM_HOME",
+      "description": "No description available."
+    },
+    "RELATED_SAME_DAY_BRAND": {
+      "title": "RELATED_SAME_DAY_BRAND",
+      "description": "No description available."
+    },
+    "RELATED_SAME_MONTH_BRAND": {
+      "title": "RELATED_SAME_MONTH_BRAND",
+      "description": "No description available."
+    },
+    "TOP_BRANDS": {
+      "title": "TOP_BRANDS",
+      "description": "No description available."
+    },
+    "POPULARITY_BY_HOUR": {
+      "title": "POPULARITY_BY_HOUR",
+      "description": "No description available."
+    },
+    "POPULARITY_BY_DAY": {
+      "title": "POPULARITY_BY_DAY",
+      "description": "No description available."
+    }
+  }
+}
