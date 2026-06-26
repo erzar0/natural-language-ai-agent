@@ -83,6 +83,44 @@ def query_table_columns(
         cur.close()
 
 
+def format_justified_markdown_table(headers: list[str], rows: list[list[str]]) -> str:
+    """Format a Markdown table with vertically aligned pipes (justified)."""
+    col_count = len(headers)
+    col_widths = [len(h) for h in headers]
+
+    for row in rows:
+        for i in range(col_count):
+            if i < len(row):
+                col_widths[i] = max(col_widths[i], len(row[i]))
+
+    lines = []
+    # Header
+    header_line = (
+        "| "
+        + " | ".join(headers[i].ljust(col_widths[i]) for i in range(col_count))
+        + " |"
+    )
+    lines.append(header_line)
+
+    # Separator
+    sep_line = "| " + " | ".join("-" * col_widths[i] for i in range(col_count)) + " |"
+    lines.append(sep_line)
+
+    # Rows
+    for row in rows:
+        row_line = (
+            "| "
+            + " | ".join(
+                row[i].ljust(col_widths[i]) if i < len(row) else "".ljust(col_widths[i])
+                for i in range(col_count)
+            )
+            + " |"
+        )
+        lines.append(row_line)
+
+    return "\n".join(lines) + "\n"
+
+
 def describe_table(
     svc: SnowflakeService,
     schema: str,
@@ -142,11 +180,24 @@ def describe_table(
         "columns": cols_desc,
     }
 
-    json_file = dest_dir / f"{table_name.lower()}.json"
+    json_dir = dest_dir / "json"
+    json_dir.mkdir(parents=True, exist_ok=True)
+    json_file = json_dir / f"{table_name.lower()}.json"
     with json_file.open("w") as f:
         json.dump(json_data, f, indent=2)
 
-    md_file = dest_dir / f"{table_name.lower()}.md"
+    md_dir = dest_dir / "markdown"
+    md_dir.mkdir(parents=True, exist_ok=True)
+    md_file = md_dir / f"{table_name.lower()}.md"
+
+    # Prepare rows for justified markdown table
+    headers = ["Column Name", "Field Title", "Description"]
+    table_rows = []
+    for col, info in cols_desc.items():
+        table_rows.append([f"`{col}`", info["title"], info["description"]])
+
+    justified_table = format_justified_markdown_table(headers, table_rows)
+
     with md_file.open("w") as f:
         f.write(f"# Table: {table_name}\n\n")
         f.write(f"- **Title**: {table_title}\n")
@@ -157,10 +208,7 @@ def describe_table(
         if table_topics:
             f.write(f"- **Topics**: {table_topics}\n")
         f.write("\n## Columns & Fields\n\n")
-        f.write("| Column Name | Field Title | Description |\n")
-        f.write("| --- | --- | --- |\n")
-        for col, info in cols_desc.items():
-            f.write(f"| `{col}` | {info['title']} | {info['description']} |\n")
+        f.write(justified_table)
 
 
 def main() -> None:
