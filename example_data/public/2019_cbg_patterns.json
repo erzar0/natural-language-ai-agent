@@ -1,0 +1,15 @@
+{
+  "CENSUS_BLOCK_GROUP": "010059508001",
+  "DATE_RANGE_START": "1538352000",
+  "DATE_RANGE_END": "1541030400",
+  "RAW_VISIT_COUNT": 75122,
+  "RAW_VISITOR_COUNT": 18314,
+  "VISITOR_HOME_CBGS": "{\n  \"010059501002\": 61,\n  \"010059501003\": 127,\n  \"010059505001\": 102,\n  \"010059505003\": 64,\n  \"010059506002\": 92,\n  \"010059507002\": 58,\n  \"010059508002\": 82,\n  \"010059509001\": 111,\n  \"010059509002\": 106,\n  \"010670303001\": 50,\n  \"010690402011\": 57,\n  \"010690402021\": 56,\n  \"130619603001\": 51,\n  \"132399603002\": 51\n}",
+  "VISITOR_WORK_CBGS": "{\n  \"010059501003\": 109,\n  \"010690402024\": 54,\n  \"010810407002\": 62,\n  \"010810420061\": 55\n}",
+  "DISTANCE_FROM_HOME": 194724,
+  "RELATED_SAME_DAY_BRAND": "[\n  \"Chick-fil-A\",\n  \"mcdonalds\",\n  \"Marathon Petroleum\",\n  \"walmart\"\n]",
+  "RELATED_SAME_MONTH_BRAND": "[\n  \"walmart\",\n  \"mcdonalds\",\n  \"Dollar General\",\n  \"Chick-fil-A\",\n  \"Marathon Petroleum\",\n  \"Shell Oil\",\n  \"Waffle House\",\n  \"SUBWAY\",\n  \"Publix Super Markets\",\n  \"Circle K Stores\"\n]",
+  "TOP_BRANDS": "[\n  \"CrossFit\",\n  \"Health Mart\",\n  \"Coldwell Banker\"\n]",
+  "POPULARITY_BY_HOUR": "[\n  2617,\n  2457,\n  2403,\n  2519,\n  2646,\n  3007,\n  3886,\n  7566,\n  5508,\n  5663,\n  6004,\n  6861,\n  7411,\n  6781,\n  6769,\n  8389,\n  7113,\n  7199,\n  6001,\n  5513,\n  4453,\n  3886,\n  3611,\n  3008\n]",
+  "POPULARITY_BY_DAY": "{\n  \"Friday\": 12116,\n  \"Monday\": 12000,\n  \"Saturday\": 9516,\n  \"Sunday\": 8717,\n  \"Thursday\": 9923,\n  \"Tuesday\": 12224,\n  \"Wednesday\": 10626\n}"
+}
