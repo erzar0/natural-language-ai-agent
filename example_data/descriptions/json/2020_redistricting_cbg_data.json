@@ -2,1205 +2,1801 @@
   "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
   "schema": "PUBLIC",
   "table_name": "2020_REDISTRICTING_CBG_DATA",
-  "table_title": "2020 Redistricting Cbg Data",
-  "table_universe": "",
-  "table_topics": "",
+  "table_title": "Total",
+  "table_universe": "Total population",
+  "table_topics": "RACE",
   "columns": {
     "CENSUS_BLOCK_GROUP": {
       "title": "Census Block Group",
       "description": "The unique 12-digit FIPS code for the Census Block Group."
     },
     "P0010001": {
-      "title": "P0010001",
-      "description": "No description available."
+      "title": "Total",
+      "description": "Total",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010002": {
-      "title": "P0010002",
-      "description": "No description available."
+      "title": "Population of one race",
+      "description": "Population of one race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010003": {
-      "title": "P0010003",
-      "description": "No description available."
+      "title": "White alone",
+      "description": "White alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010004": {
-      "title": "P0010004",
-      "description": "No description available."
+      "title": "Black or African American alone",
+      "description": "Black or African American alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010005": {
-      "title": "P0010005",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native alone",
+      "description": "American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010006": {
-      "title": "P0010006",
-      "description": "No description available."
+      "title": "Asian alone",
+      "description": "Asian alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010007": {
-      "title": "P0010007",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander alone",
+      "description": "Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010008": {
-      "title": "P0010008",
-      "description": "No description available."
+      "title": "Some Other Race alone",
+      "description": "Some Other Race alone",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010009": {
-      "title": "P0010009",
-      "description": "No description available."
+      "title": "Population of two or more races",
+      "description": "Population of two or more races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010010": {
-      "title": "P0010010",
-      "description": "No description available."
+      "title": "Population of two races",
+      "description": "Population of two races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010011": {
-      "title": "P0010011",
-      "description": "No description available."
+      "title": "White; Black or African American",
+      "description": "White; Black or African American",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010012": {
-      "title": "P0010012",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native",
+      "description": "White; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010013": {
-      "title": "P0010013",
-      "description": "No description available."
+      "title": "White; Asian",
+      "description": "White; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010014": {
-      "title": "P0010014",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010015": {
-      "title": "P0010015",
-      "description": "No description available."
+      "title": "White; Some Other Race",
+      "description": "White; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010016": {
-      "title": "P0010016",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native",
+      "description": "Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010017": {
-      "title": "P0010017",
-      "description": "No description available."
+      "title": "Black or African American; Asian",
+      "description": "Black or African American; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010018": {
-      "title": "P0010018",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010019": {
-      "title": "P0010019",
-      "description": "No description available."
+      "title": "Black or African American; Some Other Race",
+      "description": "Black or African American; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010020": {
-      "title": "P0010020",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian",
+      "description": "American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010021": {
-      "title": "P0010021",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010022": {
-      "title": "P0010022",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Some Other Race",
+      "description": "American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010023": {
-      "title": "P0010023",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010024": {
-      "title": "P0010024",
-      "description": "No description available."
+      "title": "Asian; Some Other Race",
+      "description": "Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010025": {
-      "title": "P0010025",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010026": {
-      "title": "P0010026",
-      "description": "No description available."
+      "title": "Population of three races",
+      "description": "Population of three races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010027": {
-      "title": "P0010027",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native",
+      "description": "White; Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010028": {
-      "title": "P0010028",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian",
+      "description": "White; Black or African American; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010029": {
-      "title": "P0010029",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010030": {
-      "title": "P0010030",
-      "description": "No description available."
+      "title": "White; Black or African American; Some Other Race",
+      "description": "White; Black or African American; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010031": {
-      "title": "P0010031",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian",
+      "description": "White; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010032": {
-      "title": "P0010032",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010033": {
-      "title": "P0010033",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010034": {
-      "title": "P0010034",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010035": {
-      "title": "P0010035",
-      "description": "No description available."
+      "title": "White; Asian; Some Other Race",
+      "description": "White; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010036": {
-      "title": "P0010036",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010037": {
-      "title": "P0010037",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian",
+      "description": "Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010038": {
-      "title": "P0010038",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010039": {
-      "title": "P0010039",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010040": {
-      "title": "P0010040",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010041": {
-      "title": "P0010041",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Some Other Race",
+      "description": "Black or African American; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010042": {
-      "title": "P0010042",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010043": {
-      "title": "P0010043",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010044": {
-      "title": "P0010044",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010045": {
-      "title": "P0010045",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010046": {
-      "title": "P0010046",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010047": {
-      "title": "P0010047",
-      "description": "No description available."
+      "title": "Population of four races",
+      "description": "Population of four races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010048": {
-      "title": "P0010048",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010049": {
-      "title": "P0010049",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010050": {
-      "title": "P0010050",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010051": {
-      "title": "P0010051",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010052": {
-      "title": "P0010052",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Some Other Race",
+      "description": "White; Black or African American; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010053": {
-      "title": "P0010053",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010054": {
-      "title": "P0010054",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010055": {
-      "title": "P0010055",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010056": {
-      "title": "P0010056",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010057": {
-      "title": "P0010057",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010058": {
-      "title": "P0010058",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010059": {
-      "title": "P0010059",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010060": {
-      "title": "P0010060",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010061": {
-      "title": "P0010061",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010062": {
-      "title": "P0010062",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010063": {
-      "title": "P0010063",
-      "description": "No description available."
+      "title": "Population of five races",
+      "description": "Population of five races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010064": {
-      "title": "P0010064",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010065": {
-      "title": "P0010065",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010066": {
-      "title": "P0010066",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010067": {
-      "title": "P0010067",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010068": {
-      "title": "P0010068",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010069": {
-      "title": "P0010069",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010070": {
-      "title": "P0010070",
-      "description": "No description available."
+      "title": "Population of six races",
+      "description": "Population of six races",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0010071": {
-      "title": "P0010071",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "RACE"
     },
     "P0020001": {
-      "title": "P0020001",
-      "description": "No description available."
+      "title": "Total",
+      "description": "Total",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020002": {
-      "title": "P0020002",
-      "description": "No description available."
+      "title": "Hispanic or Latino",
+      "description": "Hispanic or Latino",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020003": {
-      "title": "P0020003",
-      "description": "No description available."
+      "title": "Not Hispanic or Latino",
+      "description": "Not Hispanic or Latino",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020004": {
-      "title": "P0020004",
-      "description": "No description available."
+      "title": "Population of one race",
+      "description": "Population of one race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020005": {
-      "title": "P0020005",
-      "description": "No description available."
+      "title": "White alone",
+      "description": "White alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020006": {
-      "title": "P0020006",
-      "description": "No description available."
+      "title": "Black or African American alone",
+      "description": "Black or African American alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020007": {
-      "title": "P0020007",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native alone",
+      "description": "American Indian and Alaska Native alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020008": {
-      "title": "P0020008",
-      "description": "No description available."
+      "title": "Asian alone",
+      "description": "Asian alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020009": {
-      "title": "P0020009",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander alone",
+      "description": "Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020010": {
-      "title": "P0020010",
-      "description": "No description available."
+      "title": "Some Other Race alone",
+      "description": "Some Other Race alone",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020011": {
-      "title": "P0020011",
-      "description": "No description available."
+      "title": "Population of two or more races",
+      "description": "Population of two or more races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020012": {
-      "title": "P0020012",
-      "description": "No description available."
+      "title": "Population of two races",
+      "description": "Population of two races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020013": {
-      "title": "P0020013",
-      "description": "No description available."
+      "title": "White; Black or African American",
+      "description": "White; Black or African American",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020014": {
-      "title": "P0020014",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native",
+      "description": "White; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020015": {
-      "title": "P0020015",
-      "description": "No description available."
+      "title": "White; Asian",
+      "description": "White; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020016": {
-      "title": "P0020016",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020017": {
-      "title": "P0020017",
-      "description": "No description available."
+      "title": "White; Some Other Race",
+      "description": "White; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020018": {
-      "title": "P0020018",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native",
+      "description": "Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020019": {
-      "title": "P0020019",
-      "description": "No description available."
+      "title": "Black or African American; Asian",
+      "description": "Black or African American; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020020": {
-      "title": "P0020020",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020021": {
-      "title": "P0020021",
-      "description": "No description available."
+      "title": "Black or African American; Some Other Race",
+      "description": "Black or African American; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020022": {
-      "title": "P0020022",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian",
+      "description": "American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020023": {
-      "title": "P0020023",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020024": {
-      "title": "P0020024",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Some Other Race",
+      "description": "American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020025": {
-      "title": "P0020025",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020026": {
-      "title": "P0020026",
-      "description": "No description available."
+      "title": "Asian; Some Other Race",
+      "description": "Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020027": {
-      "title": "P0020027",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020028": {
-      "title": "P0020028",
-      "description": "No description available."
+      "title": "Population of three races",
+      "description": "Population of three races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020029": {
-      "title": "P0020029",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native",
+      "description": "White; Black or African American; American Indian and Alaska Native",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020030": {
-      "title": "P0020030",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian",
+      "description": "White; Black or African American; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020031": {
-      "title": "P0020031",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020032": {
-      "title": "P0020032",
-      "description": "No description available."
+      "title": "White; Black or African American; Some Other Race",
+      "description": "White; Black or African American; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020033": {
-      "title": "P0020033",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian",
+      "description": "White; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020034": {
-      "title": "P0020034",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020035": {
-      "title": "P0020035",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020036": {
-      "title": "P0020036",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020037": {
-      "title": "P0020037",
-      "description": "No description available."
+      "title": "White; Asian; Some Other Race",
+      "description": "White; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020038": {
-      "title": "P0020038",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020039": {
-      "title": "P0020039",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian",
+      "description": "Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020040": {
-      "title": "P0020040",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020041": {
-      "title": "P0020041",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020042": {
-      "title": "P0020042",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020043": {
-      "title": "P0020043",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Some Other Race",
+      "description": "Black or African American; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020044": {
-      "title": "P0020044",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020045": {
-      "title": "P0020045",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020046": {
-      "title": "P0020046",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020047": {
-      "title": "P0020047",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020048": {
-      "title": "P0020048",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020049": {
-      "title": "P0020049",
-      "description": "No description available."
+      "title": "Population of four races",
+      "description": "Population of four races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020050": {
-      "title": "P0020050",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020051": {
-      "title": "P0020051",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020052": {
-      "title": "P0020052",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020053": {
-      "title": "P0020053",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020054": {
-      "title": "P0020054",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Some Other Race",
+      "description": "White; Black or African American; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020055": {
-      "title": "P0020055",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020056": {
-      "title": "P0020056",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020057": {
-      "title": "P0020057",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020058": {
-      "title": "P0020058",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020059": {
-      "title": "P0020059",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020060": {
-      "title": "P0020060",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020061": {
-      "title": "P0020061",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020062": {
-      "title": "P0020062",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020063": {
-      "title": "P0020063",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020064": {
-      "title": "P0020064",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020065": {
-      "title": "P0020065",
-      "description": "No description available."
+      "title": "Population of five races",
+      "description": "Population of five races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020066": {
-      "title": "P0020066",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020067": {
-      "title": "P0020067",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020068": {
-      "title": "P0020068",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020069": {
-      "title": "P0020069",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020070": {
-      "title": "P0020070",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020071": {
-      "title": "P0020071",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020072": {
-      "title": "P0020072",
-      "description": "No description available."
+      "title": "Population of six races",
+      "description": "Population of six races",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0020073": {
-      "title": "P0020073",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE"
     },
     "P0030001": {
-      "title": "P0030001",
-      "description": "No description available."
+      "title": "Total",
+      "description": "Total",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030002": {
-      "title": "P0030002",
-      "description": "No description available."
+      "title": "Population of one race",
+      "description": "Population of one race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030003": {
-      "title": "P0030003",
-      "description": "No description available."
+      "title": "White alone",
+      "description": "White alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030004": {
-      "title": "P0030004",
-      "description": "No description available."
+      "title": "Black or African American alone",
+      "description": "Black or African American alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030005": {
-      "title": "P0030005",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native alone",
+      "description": "American Indian and Alaska Native alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030006": {
-      "title": "P0030006",
-      "description": "No description available."
+      "title": "Asian alone",
+      "description": "Asian alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030007": {
-      "title": "P0030007",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander alone",
+      "description": "Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030008": {
-      "title": "P0030008",
-      "description": "No description available."
+      "title": "Some Other Race alone",
+      "description": "Some Other Race alone",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030009": {
-      "title": "P0030009",
-      "description": "No description available."
+      "title": "Population of two or more races",
+      "description": "Population of two or more races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030010": {
-      "title": "P0030010",
-      "description": "No description available."
+      "title": "Population of two races",
+      "description": "Population of two races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030011": {
-      "title": "P0030011",
-      "description": "No description available."
+      "title": "White; Black or African American",
+      "description": "White; Black or African American",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030012": {
-      "title": "P0030012",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native",
+      "description": "White; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030013": {
-      "title": "P0030013",
-      "description": "No description available."
+      "title": "White; Asian",
+      "description": "White; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030014": {
-      "title": "P0030014",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030015": {
-      "title": "P0030015",
-      "description": "No description available."
+      "title": "White; Some Other Race",
+      "description": "White; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030016": {
-      "title": "P0030016",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native",
+      "description": "Black or African American; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030017": {
-      "title": "P0030017",
-      "description": "No description available."
+      "title": "Black or African American; Asian",
+      "description": "Black or African American; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030018": {
-      "title": "P0030018",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030019": {
-      "title": "P0030019",
-      "description": "No description available."
+      "title": "Black or African American; Some Other Race",
+      "description": "Black or African American; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030020": {
-      "title": "P0030020",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian",
+      "description": "American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030021": {
-      "title": "P0030021",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030022": {
-      "title": "P0030022",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Some Other Race",
+      "description": "American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030023": {
-      "title": "P0030023",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030024": {
-      "title": "P0030024",
-      "description": "No description available."
+      "title": "Asian; Some Other Race",
+      "description": "Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030025": {
-      "title": "P0030025",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030026": {
-      "title": "P0030026",
-      "description": "No description available."
+      "title": "Population of three races",
+      "description": "Population of three races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030027": {
-      "title": "P0030027",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native",
+      "description": "White; Black or African American; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030028": {
-      "title": "P0030028",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian",
+      "description": "White; Black or African American; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030029": {
-      "title": "P0030029",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030030": {
-      "title": "P0030030",
-      "description": "No description available."
+      "title": "White; Black or African American; Some Other Race",
+      "description": "White; Black or African American; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030031": {
-      "title": "P0030031",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian",
+      "description": "White; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030032": {
-      "title": "P0030032",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030033": {
-      "title": "P0030033",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030034": {
-      "title": "P0030034",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030035": {
-      "title": "P0030035",
-      "description": "No description available."
+      "title": "White; Asian; Some Other Race",
+      "description": "White; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030036": {
-      "title": "P0030036",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030037": {
-      "title": "P0030037",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian",
+      "description": "Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030038": {
-      "title": "P0030038",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030039": {
-      "title": "P0030039",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030040": {
-      "title": "P0030040",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030041": {
-      "title": "P0030041",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Some Other Race",
+      "description": "Black or African American; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030042": {
-      "title": "P0030042",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030043": {
-      "title": "P0030043",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030044": {
-      "title": "P0030044",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030045": {
-      "title": "P0030045",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030046": {
-      "title": "P0030046",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030047": {
-      "title": "P0030047",
-      "description": "No description available."
+      "title": "Population of four races",
+      "description": "Population of four races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030048": {
-      "title": "P0030048",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030049": {
-      "title": "P0030049",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030050": {
-      "title": "P0030050",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030051": {
-      "title": "P0030051",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030052": {
-      "title": "P0030052",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Some Other Race",
+      "description": "White; Black or African American; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030053": {
-      "title": "P0030053",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030054": {
-      "title": "P0030054",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030055": {
-      "title": "P0030055",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030056": {
-      "title": "P0030056",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030057": {
-      "title": "P0030057",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030058": {
-      "title": "P0030058",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030059": {
-      "title": "P0030059",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030060": {
-      "title": "P0030060",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030061": {
-      "title": "P0030061",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030062": {
-      "title": "P0030062",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030063": {
-      "title": "P0030063",
-      "description": "No description available."
+      "title": "Population of five races",
+      "description": "Population of five races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030064": {
-      "title": "P0030064",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030065": {
-      "title": "P0030065",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030066": {
-      "title": "P0030066",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030067": {
-      "title": "P0030067",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030068": {
-      "title": "P0030068",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030069": {
-      "title": "P0030069",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030070": {
-      "title": "P0030070",
-      "description": "No description available."
+      "title": "Population of six races",
+      "description": "Population of six races",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0030071": {
-      "title": "P0030071",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040001": {
-      "title": "P0040001",
-      "description": "No description available."
+      "title": "Total",
+      "description": "Total",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040002": {
-      "title": "P0040002",
-      "description": "No description available."
+      "title": "Hispanic or Latino",
+      "description": "Hispanic or Latino",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040003": {
-      "title": "P0040003",
-      "description": "No description available."
+      "title": "Not Hispanic or Latino",
+      "description": "Not Hispanic or Latino",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040004": {
-      "title": "P0040004",
-      "description": "No description available."
+      "title": "Population of one race",
+      "description": "Population of one race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040005": {
-      "title": "P0040005",
-      "description": "No description available."
+      "title": "White alone",
+      "description": "White alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040006": {
-      "title": "P0040006",
-      "description": "No description available."
+      "title": "Black or African American alone",
+      "description": "Black or African American alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040007": {
-      "title": "P0040007",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native alone",
+      "description": "American Indian and Alaska Native alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040008": {
-      "title": "P0040008",
-      "description": "No description available."
+      "title": "Asian alone",
+      "description": "Asian alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040009": {
-      "title": "P0040009",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander alone",
+      "description": "Native Hawaiian and Other Pacific Islander alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040010": {
-      "title": "P0040010",
-      "description": "No description available."
+      "title": "Some Other Race alone",
+      "description": "Some Other Race alone",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040011": {
-      "title": "P0040011",
-      "description": "No description available."
+      "title": "Population of two or more races",
+      "description": "Population of two or more races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040012": {
-      "title": "P0040012",
-      "description": "No description available."
+      "title": "Population of two races",
+      "description": "Population of two races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040013": {
-      "title": "P0040013",
-      "description": "No description available."
+      "title": "White; Black or African American",
+      "description": "White; Black or African American",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040014": {
-      "title": "P0040014",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native",
+      "description": "White; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040015": {
-      "title": "P0040015",
-      "description": "No description available."
+      "title": "White; Asian",
+      "description": "White; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040016": {
-      "title": "P0040016",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040017": {
-      "title": "P0040017",
-      "description": "No description available."
+      "title": "White; Some Other Race",
+      "description": "White; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040018": {
-      "title": "P0040018",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native",
+      "description": "Black or African American; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040019": {
-      "title": "P0040019",
-      "description": "No description available."
+      "title": "Black or African American; Asian",
+      "description": "Black or African American; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040020": {
-      "title": "P0040020",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040021": {
-      "title": "P0040021",
-      "description": "No description available."
+      "title": "Black or African American; Some Other Race",
+      "description": "Black or African American; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040022": {
-      "title": "P0040022",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian",
+      "description": "American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040023": {
-      "title": "P0040023",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040024": {
-      "title": "P0040024",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Some Other Race",
+      "description": "American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040025": {
-      "title": "P0040025",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040026": {
-      "title": "P0040026",
-      "description": "No description available."
+      "title": "Asian; Some Other Race",
+      "description": "Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040027": {
-      "title": "P0040027",
-      "description": "No description available."
+      "title": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040028": {
-      "title": "P0040028",
-      "description": "No description available."
+      "title": "Population of three races",
+      "description": "Population of three races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040029": {
-      "title": "P0040029",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native",
+      "description": "White; Black or African American; American Indian and Alaska Native",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040030": {
-      "title": "P0040030",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian",
+      "description": "White; Black or African American; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040031": {
-      "title": "P0040031",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040032": {
-      "title": "P0040032",
-      "description": "No description available."
+      "title": "White; Black or African American; Some Other Race",
+      "description": "White; Black or African American; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040033": {
-      "title": "P0040033",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian",
+      "description": "White; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040034": {
-      "title": "P0040034",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040035": {
-      "title": "P0040035",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040036": {
-      "title": "P0040036",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040037": {
-      "title": "P0040037",
-      "description": "No description available."
+      "title": "White; Asian; Some Other Race",
+      "description": "White; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040038": {
-      "title": "P0040038",
-      "description": "No description available."
+      "title": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040039": {
-      "title": "P0040039",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian",
+      "description": "Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040040": {
-      "title": "P0040040",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040041": {
-      "title": "P0040041",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040042": {
-      "title": "P0040042",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040043": {
-      "title": "P0040043",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Some Other Race",
+      "description": "Black or African American; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040044": {
-      "title": "P0040044",
-      "description": "No description available."
+      "title": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040045": {
-      "title": "P0040045",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040046": {
-      "title": "P0040046",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040047": {
-      "title": "P0040047",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040048": {
-      "title": "P0040048",
-      "description": "No description available."
+      "title": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040049": {
-      "title": "P0040049",
-      "description": "No description available."
+      "title": "Population of four races",
+      "description": "Population of four races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040050": {
-      "title": "P0040050",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040051": {
-      "title": "P0040051",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040052": {
-      "title": "P0040052",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040053": {
-      "title": "P0040053",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040054": {
-      "title": "P0040054",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Some Other Race",
+      "description": "White; Black or African American; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040055": {
-      "title": "P0040055",
-      "description": "No description available."
+      "title": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040056": {
-      "title": "P0040056",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040057": {
-      "title": "P0040057",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040058": {
-      "title": "P0040058",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040059": {
-      "title": "P0040059",
-      "description": "No description available."
+      "title": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040060": {
-      "title": "P0040060",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040061": {
-      "title": "P0040061",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040062": {
-      "title": "P0040062",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040063": {
-      "title": "P0040063",
-      "description": "No description available."
+      "title": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040064": {
-      "title": "P0040064",
-      "description": "No description available."
+      "title": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040065": {
-      "title": "P0040065",
-      "description": "No description available."
+      "title": "Population of five races",
+      "description": "Population of five races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040066": {
-      "title": "P0040066",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040067": {
-      "title": "P0040067",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040068": {
-      "title": "P0040068",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040069": {
-      "title": "P0040069",
-      "description": "No description available."
+      "title": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040070": {
-      "title": "P0040070",
-      "description": "No description available."
+      "title": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040071": {
-      "title": "P0040071",
-      "description": "No description available."
+      "title": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040072": {
-      "title": "P0040072",
-      "description": "No description available."
+      "title": "Population of six races",
+      "description": "Population of six races",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0040073": {
-      "title": "P0040073",
-      "description": "No description available."
+      "title": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "description": "White; Black or African American; American Indian and Alaska Native; Asian; Native Hawaiian and Other Pacific Islander; Some Other Race",
+      "universe": "Total population 18 years and over",
+      "topics": "HISPANIC OR LATINO, AND NOT HISPANIC OR LATINO BY RACE FOR THE POPULATION 18 YEARS AND OVER"
     },
     "P0050001": {
-      "title": "P0050001",
-      "description": "No description available."
+      "title": "Total",
+      "description": "Total",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050002": {
-      "title": "P0050002",
-      "description": "No description available."
+      "title": "Institutionalized population",
+      "description": "Institutionalized population",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050003": {
-      "title": "P0050003",
-      "description": "No description available."
+      "title": "Correctional facilities for adults",
+      "description": "Correctional facilities for adults",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050004": {
-      "title": "P0050004",
-      "description": "No description available."
+      "title": "Juvenile facilities",
+      "description": "Juvenile facilities",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050005": {
-      "title": "P0050005",
-      "description": "No description available."
+      "title": "Nursing facilities/Skilled-nursing facilities",
+      "description": "Nursing facilities/Skilled-nursing facilities",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050006": {
-      "title": "P0050006",
-      "description": "No description available."
+      "title": "Other institutional facilities",
+      "description": "Other institutional facilities",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050007": {
-      "title": "P0050007",
-      "description": "No description available."
+      "title": "Noninstitutionalized population",
+      "description": "Noninstitutionalized population",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050008": {
-      "title": "P0050008",
-      "description": "No description available."
+      "title": "College/University student housing",
+      "description": "College/University student housing",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050009": {
-      "title": "P0050009",
-      "description": "No description available."
+      "title": "Military quarters",
+      "description": "Military quarters",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     },
     "P0050010": {
-      "title": "P0050010",
-      "description": "No description available."
+      "title": "Other noninstitutional facilities",
+      "description": "Other noninstitutional facilities",
+      "universe": "Population in group quarters",
+      "topics": "GROUP QUARTERS POPULATION BY MAJOR GROUP QUARTERS TYPE"
     }
   }
 }

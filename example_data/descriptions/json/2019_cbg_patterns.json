@@ -11,52 +11,52 @@
       "description": "The unique 12-digit FIPS code for the Census Block Group."
     },
     "DATE_RANGE_START": {
-      "title": "DATE_RANGE_START",
-      "description": "No description available."
+      "title": "Start Date",
+      "description": "Start timestamp of the observation range."
     },
     "DATE_RANGE_END": {
-      "title": "DATE_RANGE_END",
-      "description": "No description available."
+      "title": "End Date",
+      "description": "End timestamp of the observation range."
     },
     "RAW_VISIT_COUNT": {
-      "title": "RAW_VISIT_COUNT",
-      "description": "No description available."
+      "title": "Raw Visit Count",
+      "description": "Total number of visits observed during the time range."
     },
     "RAW_VISITOR_COUNT": {
-      "title": "RAW_VISITOR_COUNT",
-      "description": "No description available."
+      "title": "Raw Visitor Count",
+      "description": "Number of unique visitors observed during the time range."
     },
     "VISITOR_HOME_CBGS": {
-      "title": "VISITOR_HOME_CBGS",
-      "description": "No description available."
+      "title": "Visitor Home CBGs",
+      "description": "JSON map indicating the home census block groups of visitors."
     },
     "VISITOR_WORK_CBGS": {
-      "title": "VISITOR_WORK_CBGS",
-      "description": "No description available."
+      "title": "Visitor Work CBGs",
+      "description": "JSON map indicating the work census block groups of visitors."
     },
     "DISTANCE_FROM_HOME": {
-      "title": "DISTANCE_FROM_HOME",
-      "description": "No description available."
+      "title": "Distance From Home",
+      "description": "Median distance from home traveled by visitors (in meters)."
     },
     "RELATED_SAME_DAY_BRAND": {
-      "title": "RELATED_SAME_DAY_BRAND",
-      "description": "No description available."
+      "title": "Related Same Day Brand",
+      "description": "Brands visited on the same day as visiting this block group."
     },
     "RELATED_SAME_MONTH_BRAND": {
-      "title": "RELATED_SAME_MONTH_BRAND",
-      "description": "No description available."
+      "title": "Related Same Month Brand",
+      "description": "Brands visited within the same month as visiting this block group."
     },
     "TOP_BRANDS": {
-      "title": "TOP_BRANDS",
-      "description": "No description available."
+      "title": "Top Brands",
+      "description": "Top brands most frequently visited by visitors."
     },
     "POPULARITY_BY_HOUR": {
-      "title": "POPULARITY_BY_HOUR",
-      "description": "No description available."
+      "title": "Popularity By Hour",
+      "description": "Array containing relative popularity counts per hour of day."
     },
     "POPULARITY_BY_DAY": {
-      "title": "POPULARITY_BY_DAY",
-      "description": "No description available."
+      "title": "Popularity By Day",
+      "description": "JSON map containing relative popularity counts per day of week."
     }
   }
 }

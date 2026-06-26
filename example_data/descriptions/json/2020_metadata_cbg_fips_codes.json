@@ -1,0 +1,30 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_METADATA_CBG_FIPS_CODES",
+  "table_title": "2020 Metadata Cbg Fips Codes",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "STATE": {
+      "title": "State Abbreviation",
+      "description": "Two-letter postal abbreviation for the state."
+    },
+    "STATE_FIPS": {
+      "title": "State FIPS Code",
+      "description": "Two-digit Federal Information Processing Standards code for the state."
+    },
+    "COUNTY_FIPS": {
+      "title": "County FIPS Code",
+      "description": "Three-digit FIPS code identifying the county within the state."
+    },
+    "COUNTY": {
+      "title": "County Name",
+      "description": "Name of the county."
+    },
+    "CLASS_CODE": {
+      "title": "Class Code",
+      "description": "FIPS class code describing the type of entity (e.g., H1 for active county)."
+    }
+  }
+}

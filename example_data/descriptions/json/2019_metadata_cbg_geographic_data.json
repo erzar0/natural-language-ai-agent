@@ -1,0 +1,30 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2019_METADATA_CBG_GEOGRAPHIC_DATA",
+  "table_title": "2019 Metadata Cbg Geographic Data",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "CENSUS_BLOCK_GROUP": {
+      "title": "Census Block Group",
+      "description": "The unique 12-digit FIPS code for the Census Block Group."
+    },
+    "AMOUNT_LAND": {
+      "title": "Land Area",
+      "description": "The area of land in square meters."
+    },
+    "AMOUNT_WATER": {
+      "title": "Water Area",
+      "description": "The area of water in square meters."
+    },
+    "LATITUDE": {
+      "title": "Latitude",
+      "description": "Internal point latitude coordinate."
+    },
+    "LONGITUDE": {
+      "title": "Longitude",
+      "description": "Internal point longitude coordinate."
+    }
+  }
+}

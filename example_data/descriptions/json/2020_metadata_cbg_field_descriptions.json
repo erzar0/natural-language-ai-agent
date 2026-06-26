@@ -1,0 +1,70 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_METADATA_CBG_FIELD_DESCRIPTIONS",
+  "table_title": "2020 Metadata Cbg Field Descriptions",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "TABLE_ID": {
+      "title": "Table ID",
+      "description": "Unique identifier for the demographic variable/field (e.g., B01001e1)."
+    },
+    "TABLE_NUMBER": {
+      "title": "Table Number",
+      "description": "Code representing the parent table group (e.g., B01001)."
+    },
+    "TABLE_TITLE": {
+      "title": "Table Title",
+      "description": "Descriptive title of the parent table (e.g., Sex By Age)."
+    },
+    "TABLE_TOPICS": {
+      "title": "Table Topics",
+      "description": "Categorized topic of the table (e.g., Age and Sex)."
+    },
+    "TABLE_UNIVERSE": {
+      "title": "Table Universe",
+      "description": "The population universe from which the sample is drawn (e.g., Total population)."
+    },
+    "FIELD_LEVEL_1": {
+      "title": "Field Level 1",
+      "description": "Top-level categorization of the field (typically 'Estimate')."
+    },
+    "FIELD_LEVEL_2": {
+      "title": "Field Level 2",
+      "description": "Hierarchy level 2 description."
+    },
+    "FIELD_LEVEL_3": {
+      "title": "Field Level 3",
+      "description": "Hierarchy level 3 description."
+    },
+    "FIELD_LEVEL_4": {
+      "title": "Field Level 4",
+      "description": "Hierarchy level 4 description."
+    },
+    "FIELD_LEVEL_5": {
+      "title": "Field Level 5",
+      "description": "Hierarchy level 5 description."
+    },
+    "FIELD_LEVEL_6": {
+      "title": "Field Level 6",
+      "description": "Hierarchy level 6 description."
+    },
+    "FIELD_LEVEL_7": {
+      "title": "Field Level 7",
+      "description": "Hierarchy level 7 description."
+    },
+    "FIELD_LEVEL_8": {
+      "title": "Field Level 8",
+      "description": "Hierarchy level 8 description."
+    },
+    "FIELD_LEVELL_9": {
+      "title": "Field Level 9",
+      "description": "Hierarchy level 9 description."
+    },
+    "FIELD_LEVEL_10": {
+      "title": "Field Level 10",
+      "description": "Hierarchy level 10 description."
+    }
+  }
+}

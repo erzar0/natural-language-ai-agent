@@ -1,0 +1,26 @@
+{
+  "database": "US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET",
+  "schema": "PUBLIC",
+  "table_name": "2020_REDISTRICTING_METADATA_CBG_FIELD_DESCRIPTIONS",
+  "table_title": "2020 Redistricting Metadata Cbg Field Descriptions",
+  "table_universe": "",
+  "table_topics": "",
+  "columns": {
+    "FIELD_NAME": {
+      "title": "Field Name",
+      "description": "Descriptive name/label of the redistricting column."
+    },
+    "COLUMN_ID": {
+      "title": "Column ID",
+      "description": "Code representing the redistricting column in the data table (e.g., P0010001)."
+    },
+    "COLUMN_TOPIC": {
+      "title": "Column Topic",
+      "description": "Topic or category for the redistricting column."
+    },
+    "COLUMN_UNIVERSE": {
+      "title": "Column Universe",
+      "description": "The population universe for the redistricting column."
+    }
+  }
+}

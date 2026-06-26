@@ -7,12 +7,12 @@
   "table_topics": "",
   "columns": {
     "STATE_FIPS": {
-      "title": "STATE_FIPS",
-      "description": "No description available."
+      "title": "State FIPS Code",
+      "description": "Two-digit Federal Information Processing Standards code for the state."
     },
     "COUNTY_FIPS": {
-      "title": "COUNTY_FIPS",
-      "description": "No description available."
+      "title": "County FIPS Code",
+      "description": "Three-digit FIPS code identifying the county within the state."
     },
     "TRACT_CODE": {
       "title": "TRACT_CODE",
@@ -27,20 +27,20 @@
       "description": "The unique 12-digit FIPS code for the Census Block Group."
     },
     "STATE": {
-      "title": "STATE",
-      "description": "No description available."
+      "title": "State Abbreviation",
+      "description": "Two-letter postal abbreviation for the state."
     },
     "COUNTY": {
-      "title": "COUNTY",
-      "description": "No description available."
+      "title": "County Name",
+      "description": "Name of the county."
     },
     "MTFCC": {
       "title": "MTFCC",
       "description": "No description available."
     },
     "GEOMETRY": {
-      "title": "GEOMETRY",
-      "description": "No description available."
+      "title": "Geometry Polygon",
+      "description": "The polygon boundary representing the census block group spatial area."
     }
   }
 }
