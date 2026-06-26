@@ -40,7 +40,7 @@ st.markdown(
 # Header
 st.markdown('<div class="main-title">AI Agent</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="subtitle">Production-Ready Python AI & PostgreSQL Skeleton App</div>',
+    '<div class="subtitle">Production-Ready Python AI Skeleton App</div>',
     unsafe_allow_html=True,
 )
 
@@ -64,7 +64,7 @@ with st.sidebar:
     st.markdown("- LangGraph")
     st.markdown("- Pydantic AI")
     st.markdown("- LiteLLM")
-    st.markdown("- PostgreSQL (pgvector + PostGIS)")
+
 
 # Page Routing
 if page == "Dashboard & System Info":
@@ -72,25 +72,17 @@ if page == "Dashboard & System Info":
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.metric(label="Database Status", value="Connected (pgvector + PostGIS)")
-    with col2:
         st.metric(label="Python Version", value="3.14.0")
-    with col3:
+    with col2:
         st.metric(label="Agent Status", value="Ready")
-
-    st.markdown("### Architecture Overview")
-    st.info(
-        "This system uses an async SQLAlchemy database driver (`asyncpg`) "
-        "with support for vector similarity search using `pgvector` "
-        "and geospatial mapping with `geoalchemy2` (PostGIS)."
-    )
+    with col3:
+        st.metric(label="Framework", value="Streamlit")
 
     st.markdown(
         """
     ### Ready to Develop
     You can inspect the codebase:
     - Configuration is managed via [config.py](file:///home/kyre/repos/ai_agent/src/ai_agent/config.py)
-    - Database models are in [models.py](file:///home/kyre/repos/ai_agent/src/ai_agent/db/models.py)
     - Agent graph workflows are in [graph.py](file:///home/kyre/repos/ai_agent/src/ai_agent/agents/graph.py)
     - Structured AI outputs are in [pydantic_agent.py](file:///home/kyre/repos/ai_agent/src/ai_agent/agents/pydantic_agent.py)
     """

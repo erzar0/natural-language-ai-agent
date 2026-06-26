@@ -11,12 +11,6 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # Database
-    database_url: str = "postgresql://postgres:password@localhost:5432/ai_agent_db"
-    async_database_url: str = (
-        "postgresql+asyncpg://postgres:password@localhost:5432/ai_agent_db"
-    )
-
     # API Keys
     openai_api_key: str | None = None
     anthropic_api_key: str | None = None
@@ -27,8 +21,13 @@ class Settings(BaseSettings):
     langsmith_api_key: str | None = None
     langsmith_project: str = "ai-agent"
 
-    # E2B Sandbox
-    e2b_api_key: str | None = None
+    # Snowflake Settings
+    snowflake_account: str | None = None
+    snowflake_user: str | None = None
+    snowflake_password: str | None = None
+    snowflake_warehouse: str | None = None
+    snowflake_database: str | None = None
+    snowflake_schema: str | None = None
 
 
 settings = Settings()

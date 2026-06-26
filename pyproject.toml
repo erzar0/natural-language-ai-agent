@@ -1,30 +1,25 @@
 [project]
 name = "ai_agent"
 version = "0.1.0"
-description = "AI Agent Skeleton with Streamlit and PostgreSQL"
+description = "AI Agent Skeleton with Streamlit"
 readme = "README.md"
 authors = [
     { name = "Eryk Zarębski", email = "erykzarebski0@gmail.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
     "streamlit",
     "langchain",
     "langchain-community",
-    "langchain-openai",
     "langgraph",
     "langsmith",
     "pydantic-ai",
     "litellm>=1.83.0",
-    "e2b-code-interpreter",
-    "sqlalchemy[asyncio]",
-    "asyncpg",
-    "psycopg[binary]",
-    "pgvector",
-    "geoalchemy2",
-    "alembic",
     "pydantic-settings",
     "python-dotenv",
+    "snowflake-connector-python>=4.6.0",
 ]
 
 [dependency-groups]
@@ -32,7 +27,6 @@ dev = [
     "pytest",
     "pytest-asyncio",
     "pytest-cov",
-    "testcontainers[postgres]",
     "ruff",
     "pyrefly",
 ]
