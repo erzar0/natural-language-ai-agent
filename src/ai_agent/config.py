@@ -12,9 +12,7 @@ class Settings(BaseSettings):
     )
 
     # Database
-    database_url: str = (
-        "postgresql://postgres:password@localhost:5432/ai_agent_db"
-    )
+    database_url: str = "postgresql://postgres:password@localhost:5432/ai_agent_db"
     async_database_url: str = (
         "postgresql+asyncpg://postgres:password@localhost:5432/ai_agent_db"
     )

@@ -13,9 +13,7 @@ class Base(DeclarativeBase):
 class DocumentChunk(Base):
     __tablename__ = "document_chunks"
 
-    id: Mapped[uuid.UUID] = mapped_column(
-        primary_key=True, default=uuid.uuid4
-    )
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
     content: Mapped[str] = mapped_column(String, nullable=False)
     embedding: Mapped[Vector] = mapped_column(Vector(1536), nullable=True)
 
@@ -23,9 +21,7 @@ class DocumentChunk(Base):
 class SpatialLocation(Base):
     __tablename__ = "spatial_locations"
 
-    id: Mapped[uuid.UUID] = mapped_column(
-        primary_key=True, default=uuid.uuid4
-    )
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
     name: Mapped[str] = mapped_column(String, nullable=False)
     # Point geometry in WGS 84 (SRID 4326)
     geom: Mapped[Geometry] = mapped_column(

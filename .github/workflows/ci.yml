@@ -1,0 +1,87 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+
+jobs:
+  lint-and-typecheck:
+    name: Lint and Typecheck
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v8.1.0
+        with:
+          enable-cache: true
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.14
+        run: uv python install 3.14
+
+      - name: Install Dependencies
+        run: uv sync
+
+      - name: Run Ruff Linter
+        run: uv run ruff check src/ tests/
+
+      - name: Run Ruff Formatter Check
+        run: uv run ruff format --check src/ tests/
+
+      - name: Run Pyrefly Type Checker
+        run: uv run pyrefly check src/
+
+  unit-tests:
+    name: Unit Tests
+    runs-on: ubuntu-latest
+    needs: lint-and-typecheck
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v8.1.0
+        with:
+          enable-cache: true
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.14
+        run: uv python install 3.14
+
+      - name: Install Dependencies
+        run: uv sync
+
+      - name: Run Unit Tests with Coverage
+        # Will fail/block if unit test coverage is under 70%
+        run: uv run pytest tests/unit/ --cov=src --cov-fail-under=70 -v
+
+  integration-tests:
+    name: Integration Tests
+    runs-on: ubuntu-latest
+    needs: lint-and-typecheck
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v8.1.0
+        with:
+          enable-cache: true
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.14
+        run: uv python install 3.14
+
+      - name: Install Dependencies
+        run: uv sync
+
+      - name: Verify Docker Status
+        run: docker info
+
+      - name: Run Integration Tests with Coverage
+        # Will fail/block if integration test coverage is under 70%
+        run: uv run pytest tests/integration/ --cov=src --cov-fail-under=70 -v

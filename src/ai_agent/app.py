@@ -121,8 +121,7 @@ elif page == "LangGraph Agent (Stateful)":
 elif page == "PydanticAI (Structured Output)":
     st.subheader("Structured Output Agent (PydanticAI)")
     st.write(
-        "Demonstrates validating and structuring LLM outputs "
-        "using Pydantic schemas."
+        "Demonstrates validating and structuring LLM outputs using Pydantic schemas."
     )
 
     user_id = st.text_input("User ID for Tool Call:", "user_12345")
@@ -142,8 +141,7 @@ elif page == "PydanticAI (Structured Output)":
 elif page == "E2B Sandboxed Interpreter":
     st.subheader("Sandboxed Code Interpreter (E2B)")
     st.write(
-        "Safely execute python code dynamically inside an "
-        "isolated container sandbox."
+        "Safely execute python code dynamically inside an isolated container sandbox."
     )
 
     code_to_run = st.text_area(

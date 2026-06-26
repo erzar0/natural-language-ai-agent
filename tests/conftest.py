@@ -10,7 +10,9 @@ from testcontainers.postgres import PostgresContainer
 # We set test environment variables before anything imports the config
 os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["DATABASE_URL"] = "postgresql://test:test@localhost:5433/test_db"
-os.environ["ASYNC_DATABASE_URL"] = "postgresql+asyncpg://test:test@localhost:5433/test_db"
+os.environ["ASYNC_DATABASE_URL"] = (
+    "postgresql+asyncpg://test:test@localhost:5433/test_db"
+)
 
 
 @pytest.fixture(scope="session")

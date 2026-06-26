@@ -7,9 +7,7 @@ from pydantic import BaseModel, Field
 
 
 class AgentState(BaseModel):
-    messages: Annotated[list[AnyMessage], add_messages] = Field(
-        default_factory=list
-    )
+    messages: Annotated[list[AnyMessage], add_messages] = Field(default_factory=list)
     context: dict = Field(default_factory=dict)
 
 

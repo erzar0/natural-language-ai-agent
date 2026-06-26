@@ -43,8 +43,7 @@ async def test_spatial_location_creation(db_session):
     # WKT representation: POINT(-73.935242 40.730610) (New York)
     try:
         loc = SpatialLocation(
-            name="New York City",
-            geom="SRID=4326;POINT(-73.935242 40.730610)"
+            name="New York City", geom="SRID=4326;POINT(-73.935242 40.730610)"
         )
         db_session.add(loc)
         await db_session.flush()
