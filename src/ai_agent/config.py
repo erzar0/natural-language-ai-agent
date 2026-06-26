@@ -11,10 +11,6 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # API Keys
-    openai_api_key: str | None = None
-    anthropic_api_key: str | None = None
-
     # LangSmith Tracing
     langsmith_tracing: bool = False
     langsmith_endpoint: str = "https://api.smith.langchain.com"

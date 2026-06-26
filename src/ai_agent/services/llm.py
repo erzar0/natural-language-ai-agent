@@ -5,6 +5,7 @@ import litellm
 
 logger = logging.getLogger(__name__)
 
+
 async def acompletion(
     model: str,
     messages: list[dict[str, str]],

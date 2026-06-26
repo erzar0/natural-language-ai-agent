@@ -7,6 +7,9 @@ on:
   pull_request:
     branches: [ master ]
 
+env:
+  PYTHONPYCACHEPREFIX: ${{ github.workspace }}/.pycache
+
 jobs:
   lint-and-typecheck:
     name: Lint and Typecheck
@@ -85,4 +88,4 @@ jobs:
 
       - name: Run Integration Tests with Coverage
         # Will fail/block if integration test coverage is under 70%
-        run: uv run pytest tests/integration/ --cov=ai_agent.db.models --cov=ai_agent.services.snowflake_sync --cov-fail-under=70 -v
+        run: uv run pytest tests/integration/ --cov=ai_agent.services.snowflake --cov-fail-under=70 -v

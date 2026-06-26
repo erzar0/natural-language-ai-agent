@@ -126,7 +126,7 @@ class SnowflakeService:
         db = database or self.database
         cur = self._cursor()
         try:
-            cur.execute(f"SHOW SCHEMAS IN DATABASE \"{db}\"")
+            cur.execute(f'SHOW SCHEMAS IN DATABASE "{db}"')
             rows = cur.fetchall()
             schemas = [row[1] for row in rows]
             logger.info("Found %d schemas in database %s", len(schemas), db)
@@ -152,7 +152,7 @@ class SnowflakeService:
         sch = schema or self.schema_name
         cur = self._cursor()
         try:
-            cur.execute(f"SHOW TABLES IN \"{db}\".\"{sch}\"")
+            cur.execute(f'SHOW TABLES IN "{db}"."{sch}"')
             rows = cur.fetchall()
             description = cur.description or []
             col_names = [col[0].lower() for col in description]
@@ -174,9 +174,7 @@ class SnowflakeService:
                     )
                 )
 
-            logger.info(
-                "Found %d tables in %s.%s", len(tables), db, sch
-            )
+            logger.info("Found %d tables in %s.%s", len(tables), db, sch)
             return tables
         finally:
             cur.close()
@@ -196,9 +194,7 @@ class SnowflakeService:
             try:
                 tables = self.list_tables(database=db, schema=sch)
                 result[str(db)][sch] = tables
-                logger.info(
-                    "Schema %s.%s: %d tables", db, sch, len(tables)
-                )
+                logger.info("Schema %s.%s: %d tables", db, sch, len(tables))
             except Exception:
                 logger.warning(
                     "Could not list tables in %s.%s — skipping",
@@ -230,16 +226,14 @@ class SnowflakeService:
         """
         db = database or self.database
         sch = schema or self.schema_name
-        fqn = f"\"{db}\".\"{sch}\".\"{table_name}\""
+        fqn = f'"{db}"."{sch}"."{table_name}"'
 
         cur = self._cursor()
         try:
             cur.execute(f"SELECT * FROM {fqn} LIMIT {limit}")
             columns = [col[0] for col in (cur.description or [])]
             rows = cur.fetchall()
-            logger.info(
-                "Read %d rows from %s (limit=%d)", len(rows), fqn, limit
-            )
+            logger.info("Read %d rows from %s (limit=%d)", len(rows), fqn, limit)
             return columns, rows
         finally:
             cur.close()
@@ -299,4 +293,3 @@ class SnowflakeService:
 
     async def __aexit__(self, *_: object) -> None:
         await self.aclose()
-

@@ -28,7 +28,6 @@ A production-ready Python skeleton project featuring a modern AI stack. Configur
 ### 1. Clone and Pinned Version Setup
 `uv` will automatically download and configure Python 3.14 as specified in `.python-version`:
 ```bash
-# Sync dependencies and lockfile
 uv sync
 ```
 
@@ -37,7 +36,7 @@ Copy the template configuration file:
 ```bash
 cp .env.example .env
 ```
-Fill in the variables in `.env` (such as `OPENAI_API_KEY`, `E2B_API_KEY`, etc.).
+Fill in the variables in `.env`.
 
 ### 3. Launch the Streamlit Portal
 Run the admin UI:

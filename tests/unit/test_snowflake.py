@@ -48,9 +48,7 @@ class TestSnowflakeService:
         )
 
     @patch("ai_agent.services.snowflake.snowflake.connector.connect")
-    def test_connect_reuses_open_connection(
-        self, mock_connect: MagicMock
-    ) -> None:
+    def test_connect_reuses_open_connection(self, mock_connect: MagicMock) -> None:
         """Calling connect() twice reuses the existing open connection."""
         mock_conn = MagicMock()
         mock_conn.is_closed.return_value = False
@@ -200,8 +198,13 @@ class TestSnowflakeService:
             ("2024-01-01", "RAW", "N"),
         ]
         public_desc = [
-            ("created_on",), ("name",), ("database_name",),
-            ("schema_name",), ("kind",), ("comment",), ("rows",),
+            ("created_on",),
+            ("name",),
+            ("database_name",),
+            ("schema_name",),
+            ("kind",),
+            ("comment",),
+            ("rows",),
         ]
         public_tables = [
             ("2024-01-01", "USERS", "TEST_DB", "PUBLIC", "TABLE", "", 100),
@@ -305,8 +308,13 @@ class TestSnowflakeServiceAsync:
         """alist_tables returns TableInfo objects asynchronously."""
         mock_cursor = MagicMock()
         mock_cursor.description = [
-            ("created_on",), ("name",), ("database_name",),
-            ("schema_name",), ("kind",), ("comment",), ("rows",),
+            ("created_on",),
+            ("name",),
+            ("database_name",),
+            ("schema_name",),
+            ("kind",),
+            ("comment",),
+            ("rows",),
         ]
         mock_cursor.fetchall.return_value = [
             ("2024-01-01", "USERS", "TEST_DB", "PUBLIC", "TABLE", "", 100),
@@ -340,9 +348,7 @@ class TestSnowflakeServiceAsync:
         assert len(rows) == 2
 
     @patch("ai_agent.services.snowflake.snowflake.connector.connect")
-    async def test_async_context_manager(
-        self, mock_connect: MagicMock
-    ) -> None:
+    async def test_async_context_manager(self, mock_connect: MagicMock) -> None:
         """Service supports async with protocol."""
         mock_conn = MagicMock()
         mock_conn.is_closed.return_value = False
@@ -353,4 +359,3 @@ class TestSnowflakeServiceAsync:
             assert s is svc
 
         mock_conn.close.assert_called_once()
-
