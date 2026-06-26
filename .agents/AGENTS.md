@@ -39,3 +39,10 @@ This document defines coding styles, dependency rules, and architectural boundar
 - **Testcontainers:**
   - Database integration tests (`tests/test_db.py`) use `testcontainers` to launch Docker containers.
   - Integration database tests must fail gracefully / skip if the local Docker daemon is not accessible (e.g., inside shebang or socket permissions environments).
+
+---
+
+## 📝 Git Commit Guidelines
+- **Commit Messages Structure:** When creating commits, write extensive but concise descriptions outlining **why** and **what** was changed.
+- **Avoid Filenames:** Avoid using explicit code filenames in the commit description (e.g., list components, systems, or types of changes instead of specifying exact files like `pyproject.toml` or `src/ai_agent/config.py`).
+
