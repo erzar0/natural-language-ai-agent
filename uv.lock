@@ -23,16 +23,22 @@ dependencies = [
     { name = "pydantic-settings" },
     { name = "python-dotenv" },
     { name = "rank-bm25" },
-    { name = "sentence-transformers" },
     { name = "snowflake-connector-python" },
     { name = "streamlit" },
     { name = "uvicorn", extra = ["standard"] },
 ]
 
-[package.dev-dependencies]
-dev = [
+[package.optional-dependencies]
+embeddings = [
+    { name = "sentence-transformers" },
+]
+visualize = [
     { name = "matplotlib" },
     { name = "networkx" },
+]
+
+[package.dev-dependencies]
+dev = [
     { name = "pyrefly" },
     { name = "pytest" },
     { name = "pytest-asyncio" },
@@ -48,21 +54,22 @@ requires-dist = [
     { name = "langgraph" },
     { name = "langsmith" },
     { name = "litellm", specifier = ">=1.83.0" },
+    { name = "matplotlib", marker = "extra == 'visualize'", specifier = ">=3.11.0" },
+    { name = "networkx", marker = "extra == 'visualize'", specifier = ">=3.6.1" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "pydantic-ai" },
     { name = "pydantic-settings" },
     { name = "python-dotenv" },
     { name = "rank-bm25", specifier = ">=0.2.2" },
-    { name = "sentence-transformers", specifier = ">=3.0" },
+    { name = "sentence-transformers", marker = "extra == 'embeddings'", specifier = ">=3.0" },
     { name = "snowflake-connector-python", specifier = ">=4.6.0" },
     { name = "streamlit" },
     { name = "uvicorn", extras = ["standard"] },
 ]
+provides-extras = ["embeddings", "visualize"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "matplotlib", specifier = ">=3.11.0" },
-    { name = "networkx", specifier = ">=3.6.1" },
     { name = "pyrefly" },
     { name = "pytest" },
     { name = "pytest-asyncio" },

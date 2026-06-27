@@ -62,9 +62,9 @@ def _get_st_model():
     global _st_model  # noqa: PLW0603
     if _st_model is None:
         try:
-            from sentence_transformers import SentenceTransformer  # noqa: PLC0415
+            import sentence_transformers  # pyrefly: ignore
 
-            _st_model = SentenceTransformer(Constants.EMBED_MODEL)
+            _st_model = sentence_transformers.SentenceTransformer(Constants.EMBED_MODEL)
             logger.info("Loaded sentence-transformers model %s", Constants.EMBED_MODEL)
         except ImportError:
             logger.warning(

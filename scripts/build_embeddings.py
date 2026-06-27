@@ -47,7 +47,7 @@ def main() -> None:
 
     try:
         import numpy as np
-        from sentence_transformers import SentenceTransformer
+        from sentence_transformers import SentenceTransformer  # pyrefly: ignore
     except ImportError as exc:
         log.error("Missing dependency: %s — run `uv sync --group dev`", exc)
         sys.exit(1)
@@ -90,7 +90,10 @@ def main() -> None:
         np.save(str(cache_file), np.asarray(embeddings, dtype=np.float32))
         log.info(
             "year=%d  saved %s  shape=%s  time=%.0fs",
-            year, cache_file, embeddings.shape, elapsed,
+            year,
+            cache_file,
+            embeddings.shape,
+            elapsed,
         )
 
 

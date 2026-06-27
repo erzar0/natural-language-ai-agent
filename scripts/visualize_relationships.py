@@ -3,11 +3,11 @@
 import logging
 from pathlib import Path
 
-import matplotlib
+import matplotlib  # pyrefly: ignore
 
 matplotlib.use("Agg")  # Set headless backend before importing pyplot
-import matplotlib.pyplot as plt
-import networkx as nx
+import matplotlib.pyplot as plt  # pyrefly: ignore
+import networkx as nx  # pyrefly: ignore
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
