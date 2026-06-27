@@ -65,7 +65,8 @@ To filter by county/state, join with the FIPS metadata table:
 * **B12** — Marital Status by Age and Sex
 * **B14** — School Enrollment (nursery to graduate)
 * **B15** — Educational Attainment (highest level of education)
-* **B16** — Language Spoken at Home + English Proficiency
+* **B16** — Language Spoken at Home + English Proficiency (POPULATION 5+ years — individual-level)
+* **C16** — Language Spoken at Home by Ability to Speak English — COLLAPSED version (HOUSEHOLD-level counts). Use `C16002e3` for Spanish-speaking households specifically. **ALWAYS prefer C16 over B16 when the question asks about households speaking a language.**
 
 ### Domain 4 — Housing & Infrastructure Access
 * **B25** — Housing (units, vacancy, tenure, values, rents)

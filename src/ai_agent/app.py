@@ -1,4 +1,4 @@
-from pathlib import Path
+import time
 
 import streamlit as st
 from langchain_core.messages import HumanMessage
@@ -6,62 +6,85 @@ from langchain_core.messages import HumanMessage
 from ai_agent.agents.graph import AgentState, run_graph
 from ai_agent.services.snowflake import SnowflakeService
 
-# Set page configurations
 st.set_page_config(
-    page_title="SafeGraph Open Census AI Assistant",
-    page_icon="❄️",
+    page_title="Census AI",
+    page_icon="🏛️",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
-# Premium UI styling with modern typography, glassmorphism, and highlights
 st.markdown(
     """
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&"""
-    """family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">  # noqa: E501
     <style>
-    html, body, [class*="css"] {
-        font-family: 'Outfit', sans-serif;
-    }
-    code, pre, [class*="stCode"] {
-        font-family: 'JetBrains Mono', monospace !important;
+    html, body, [class*="css"] { font-family: 'Outfit', sans-serif; }
+    code, pre, [class*="stCode"] { font-family: 'JetBrains Mono', monospace !important; }  # noqa: E501
+
+    .header-wrap {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 0.25rem;
     }
     .main-title {
-        font-size: 2.8rem;
-        font-weight: 800;
-        background: linear-gradient(135deg, #00F2FE 0%, #4FACFE 100%);
+        font-size: 2.2rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #60A5FA 0%, #A78BFA 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        margin-bottom: 0.2rem;
     }
     .subtitle {
-        font-size: 1.1rem;
-        color: #94A3B8;
-        margin-bottom: 1.8rem;
-    }
-    .glass-card {
-        background: rgba(15, 23, 42, 0.4);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 12px;
-        padding: 1.5rem;
-        margin-bottom: 1.5rem;
-        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-        backdrop-filter: blur(10px);
-    }
-    .plan-badge {
-        background: rgba(79, 172, 254, 0.08);
-        border-left: 4px solid #4FACFE;
-        border-radius: 8px;
-        padding: 1rem;
-        margin-bottom: 1rem;
         font-size: 0.95rem;
-        color: #E2E8F0;
-        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+        color: #64748B;
+        margin-bottom: 1.5rem;
+    }
+
+    /* thinking steps */
+    .step-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.65rem;
+        padding: 0.45rem 0;
+        border-bottom: 1px solid rgba(255,255,255,0.04);
+        font-size: 0.88rem;
+        color: #CBD5E1;
+    }
+    .step-row:last-child { border-bottom: none; }
+    .step-icon { font-size: 1rem; flex-shrink: 0; margin-top: 0.05rem; }
+    .step-label { color: #94A3B8; font-size: 0.78rem; min-width: 76px; }
+    .step-text { flex: 1; }
+    .step-time {
+        color: #475569;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.75rem;
+        white-space: nowrap;
+    }
+
+    /* timing badge */
+    .timing-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        background: rgba(96, 165, 250, 0.08);
+        border: 1px solid rgba(96, 165, 250, 0.2);
+        border-radius: 20px;
+        padding: 0.2rem 0.65rem;
+        font-size: 0.78rem;
+        color: #93C5FD;
+        margin-top: 0.75rem;
+        margin-bottom: 0.5rem;
+    }
+
+    /* SQL block */
+    .sql-wrap {
+        border-left: 3px solid #4F46E5;
+        padding-left: 0.75rem;
+        margin-top: 0.5rem;
     }
     </style>
-""",
+    """,
     unsafe_allow_html=True,
 )
 
@@ -74,160 +97,161 @@ def get_snowflake_service() -> SnowflakeService:
     return service
 
 
-# Sidebar
-with st.sidebar:
-    st.markdown("## ❄️ Snowflake Census Assistant")
-    page = st.radio(
-        "Navigation", ["❄️ Census Agent Chat", "📊 Database Schema & Index"]
-    )
-    st.divider()
-    st.markdown("### Powered By")
-    st.markdown("- **Python 3.14.0**")
-    st.markdown("- **PydanticAI v2**")
-    st.markdown("- **Snowflake Cloud Warehouse**")
-    st.markdown("- **Gemini 2.0 Flash Lite**")
+st.markdown(
+    '<div class="main-title">🏛️ Census AI</div>',
+    unsafe_allow_html=True,
+)
+st.markdown(
+    '<div class="subtitle">Ask natural language questions about US population, '
+    "demographics, income, housing, and more — powered by Snowflake + Gemini.</div>",
+    unsafe_allow_html=True,
+)
 
-# Page Routing
-if page == "❄️ Census Agent Chat":
-    st.markdown(
-        '<div class="main-title">Census AI Chat Assistant</div>',
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        '<div class="subtitle">Ask natural language questions about '
-        "US population, demographics, poverty, and commuting patterns.</div>",
-        unsafe_allow_html=True,
-    )
+if "messages" not in st.session_state:
+    st.session_state.messages = []
 
-    # Initialize chat history
-    if "messages" not in st.session_state:
-        st.session_state.messages = []
-
-    # Display chat history
-    for msg in st.session_state.messages:
-        with st.chat_message(msg["role"]):
+# Replay chat history
+for msg in st.session_state.messages:
+    with st.chat_message(msg["role"]):
+        if msg["role"] == "assistant":
+            if msg.get("thinking"):
+                with st.expander("🧠 Thinking process", expanded=False):
+                    st.markdown(msg["thinking"], unsafe_allow_html=True)
+            if msg.get("elapsed"):
+                st.markdown(
+                    f'<div class="timing-badge">⏱ {msg["elapsed"]:.2f}s</div>',
+                    unsafe_allow_html=True,
+                )
             st.markdown(msg["content"])
-            if msg.get("plan"):
-                with st.expander("🗺️ View Query Plan"):
-                    st.markdown(
-                        f'<div class="plan-badge">{msg["plan"]}</div>',
-                        unsafe_allow_html=True,
-                    )
             if msg.get("sql"):
-                with st.expander("🔍 View Generated SQL Query"):
+                with st.expander("🔍 Generated SQL"):
                     st.code(msg["sql"], language="sql")
+        else:
+            st.markdown(msg["content"])
 
-    # User Input
-    input_placeholder = (
-        "Ask about US Census data (e.g. poverty rate "
-        "in Colbert County, AL in 2019)..."
-    )
-    if user_prompt := st.chat_input(input_placeholder):
-        # Display user message
-        with st.chat_message("user"):
-            st.markdown(user_prompt)
-        st.session_state.messages.append(
-            {"role": "user", "content": user_prompt}
-        )
+# Chat input
+if user_prompt := st.chat_input("Ask about US Census data…"):
+    with st.chat_message("user"):
+        st.markdown(user_prompt)
+    st.session_state.messages.append({"role": "user", "content": user_prompt})
 
-        # Generate response — LangGraph planner → query pipeline
-        with st.chat_message("assistant"):
-            try:
-                # Use the cached Snowflake connection service
-                service = get_snowflake_service()
+    with st.chat_message("assistant"):
+        t_start = time.perf_counter()
 
-                initial_state = AgentState(
-                    messages=[HumanMessage(content=user_prompt)],
-                    snowflake=service,
+        steps_html_parts: list[str] = []
+
+        def _step(icon: str, label: str, text: str, elapsed: float) -> None:
+            steps_html_parts.append(
+                f'<div class="step-row">'
+                f'<span class="step-icon">{icon}</span>'
+                f'<span class="step-label">{label}</span>'
+                f'<span class="step-text">{text}</span>'
+                f'<span class="step-time">+{elapsed:.1f}s</span>'
+                f"</div>"
+            )
+
+        thinking_placeholder = st.empty()
+
+        def _render_thinking(extra_html: str = "") -> None:
+            inner = "".join(steps_html_parts) + extra_html
+            thinking_placeholder.markdown(
+                f'<details open><summary style="cursor:pointer;color:#94A3B8;'
+                f'font-size:0.85rem;">🧠 Thinking process</summary>'
+                f'<div style="padding:0.5rem 0">{inner}</div></details>',
+                unsafe_allow_html=True,
+            )
+
+        try:
+            service = get_snowflake_service()
+
+            _step("🗺️", "Planning", "Routing question to planner agent…", 0.0)
+            _render_thinking()
+
+            initial_state = AgentState(
+                messages=[HumanMessage(content=user_prompt)],
+                snowflake=service,
+            )
+
+            t_plan = time.perf_counter()
+            final_state = run_graph(initial_state)
+            t_done = time.perf_counter()
+
+            plan = final_state.plan
+            result = final_state.result
+
+            t_plan_elapsed = t_plan - t_start
+
+            if plan:
+                _step(
+                    "📋",
+                    "Plan ready",
+                    f"Tables: {', '.join(plan.target_tables)}",
+                    t_plan_elapsed,
+                )
+                _step(
+                    "❄️",
+                    "Snowflake",
+                    f"Executed SQL against {', '.join(plan.target_tables)}",
+                    t_done - t_start,
+                )
+            else:
+                _step("⚠️", "No plan", "Planner returned no plan.", t_plan_elapsed)
+
+            elapsed = t_done - t_start
+            _render_thinking()
+
+            # Collapse thinking and show final answer
+            thinking_html = "".join(steps_html_parts)
+            thinking_placeholder.empty()
+
+            with st.expander("🧠 Thinking process", expanded=False):
+                st.markdown(
+                    f'<div style="padding:0.25rem 0">{thinking_html}</div>',
+                    unsafe_allow_html=True,
                 )
 
-                # Real-time status tracker for step-by-step progress
-                with st.status("🔍 Analyzing Census Data...", expanded=True) as status:
-                    status.write("🗺️ Analyzing query and locating Census data tables...")
-                    
-                    # Run the LangGraph execution flow
-                    final_state = run_graph(initial_state)
-                    
-                    status.write("❄️ Executing SQL query against Snowflake warehouse...")
-                    status.update(label="✅ Analysis complete", state="complete")
+            st.markdown(
+                f'<div class="timing-badge">⏱ {elapsed:.2f}s total</div>',
+                unsafe_allow_html=True,
+            )
 
-                query_plan = final_state.plan
-                agent_data = final_state.result
+            if result and result.success:
+                st.markdown(result.explanation)
+                sql = result.generated_sql
+                if sql:
+                    with st.expander("🔍 Generated SQL"):
+                        st.code(sql, language="sql")
 
-                if query_plan:
-                    plan_summary = (
-                        f"**Tables:** {', '.join(query_plan.target_tables)}  \n"
-                        f"**Columns:** {', '.join(query_plan.relevant_columns)}  \n"
-                        f"**Geographic filter:**"
-                        f" {query_plan.geographic_filter or '—'}  \n"
-                        f"**Year:** {query_plan.year}  \n"
-                        f"**Aggregation:** {query_plan.aggregation_hint or '—'}"
-                    )
-                    with st.expander("🗺️ Query Plan", expanded=False):
-                        st.markdown(plan_summary)
-                else:
-                    plan_summary = None
-
-                if agent_data and agent_data.success:
-                    st.markdown(agent_data.explanation)
-                    if agent_data.generated_sql:
-                        with st.expander("🔍 View Generated SQL Query"):
-                            st.code(agent_data.generated_sql, language="sql")
-
-                    st.session_state.messages.append(
-                        {
-                            "role": "assistant",
-                            "content": agent_data.explanation,
-                            "plan": plan_summary,
-                            "sql": agent_data.generated_sql,
-                        }
-                    )
-                else:
-                    explanation = (
-                        agent_data.explanation
-                        if agent_data
-                        else "Failed to resolve query."
-                    )
-                    st.error(explanation)
-                    st.session_state.messages.append(
-                        {"role": "assistant", "content": f"Error: {explanation}"}
-                    )
-            except Exception as e:
-                error_msg = f"Unable to complete request. Error: {e}"
-                st.error(error_msg)
                 st.session_state.messages.append(
-                    {"role": "assistant", "content": error_msg}
+                    {
+                        "role": "assistant",
+                        "content": result.explanation,
+                        "thinking": (
+                            f'<div style="padding:0.25rem 0">{thinking_html}</div>'
+                        ),
+                        "elapsed": elapsed,
+                        "sql": result.generated_sql,
+                    }
+                )
+            else:
+                explanation = (
+                    result.explanation if result else "Failed to resolve query."
+                )
+                st.error(explanation)
+                st.session_state.messages.append(
+                    {
+                        "role": "assistant",
+                        "content": f"Error: {explanation}",
+                        "elapsed": elapsed,
+                    }
                 )
 
-elif page == "📊 Database Schema & Index":
-    st.markdown(
-        '<div class="main-title">Census Database Index</div>',
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        '<div class="subtitle">Discovered Snowflake schemas, table '
-        "justifications, and naming rules.</div>",
-        unsafe_allow_html=True,
-    )
-
-    tab1, tab2 = st.tabs(
-        ["📚 Naming Rules & Codes", "📂 Tables & Justifications"]
-    )
-
-    with tab1:
-        st.markdown("### Naming Convention Reference")
-        naming_path = Path("docs/naming_convention.md")
-        if naming_path.exists():
-            with naming_path.open(encoding="utf-8") as f:
-                st.markdown(f.read())
-        else:
-            st.info("naming_convention.md file not found.")
-
-    with tab2:
-        st.markdown("### Tables & Justifications Reference")
-        just_path = Path("docs/tables_justification.md")
-        if just_path.exists():
-            with just_path.open(encoding="utf-8") as f:
-                st.markdown(f.read())
-        else:
-            st.info("tables_justification.md file not found.")
+        except Exception as e:
+            elapsed = time.perf_counter() - t_start
+            _step("❌", "Error", str(e)[:200], elapsed)
+            _render_thinking()
+            error_msg = f"Unable to complete request: {e}"
+            st.error(error_msg)
+            st.session_state.messages.append(
+                {"role": "assistant", "content": error_msg}
+            )
