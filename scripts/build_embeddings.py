@@ -87,7 +87,7 @@ def main() -> None:
         )
         elapsed = time.perf_counter() - t
 
-        np.save(str(cache_file), embeddings.astype("float32"))
+        np.save(str(cache_file), np.asarray(embeddings, dtype=np.float32))
         log.info(
             "year=%d  saved %s  shape=%s  time=%.0fs",
             year, cache_file, embeddings.shape, elapsed,
