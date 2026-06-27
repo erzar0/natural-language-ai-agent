@@ -5,6 +5,7 @@ import json
 import logging
 from decimal import Decimal
 from pathlib import Path
+
 from ai_agent.services.snowflake import SnowflakeService
 
 logging.basicConfig(level=logging.INFO)
@@ -19,8 +20,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT SUM(t."B01001e1") as total_population '
             'FROM "{db}"."{schema}"."2019_CBG_B01" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'"
         ),
     },
@@ -30,8 +31,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT AVG(t."B19013e1") as avg_median_income '
             'FROM "{db}"."{schema}"."2019_CBG_B19" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'"
         ),
     },
@@ -41,8 +42,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT SUM(t."C16002e3") as spanish_speaking_households '
             'FROM "{db}"."{schema}"."2019_CBG_C16" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'"
         ),
     },
@@ -52,8 +53,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT SUM(t."B22010e2") as snap_households '
             'FROM "{db}"."{schema}"."2019_CBG_B22" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'"
         ),
     },
@@ -63,8 +64,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT (SUM(t."B08301e10") / SUM(t."B08301e1")) * 100 as public_transit_pct '
             'FROM "{db}"."{schema}"."2019_CBG_B08" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'"
         ),
     },
@@ -74,8 +75,8 @@ TEST_CASES_TEMPLATES = [
             'SELECT SUM(t."B17010e2") as poverty_families '
             'FROM "{db}"."{schema}"."2019_CBG_B17" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'AL' AND f.COUNTY = 'Autauga County'"
         ),
     },
@@ -85,11 +86,11 @@ TEST_CASES_TEMPLATES = [
             'SELECT AVG(t."B25077e1") as avg_median_housing_value '
             'FROM "{db}"."{schema}"."2019_CBG_B25" t '
             'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
-            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
-            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS "
+            "AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS "
             "WHERE f.STATE = 'AL' AND f.COUNTY = 'Autauga County'"
         ),
-    }
+    },
 ]
 
 
@@ -127,7 +128,11 @@ def main() -> None:
             }
 
             # Generate structured explanation based on results
-            val = formatted_result["rows"][0][0] if formatted_result["rows"] and formatted_result["rows"][0] else "N/A"
+            val = (
+                formatted_result["rows"][0][0]
+                if formatted_result["rows"] and formatted_result["rows"][0]
+                else "N/A"
+            )
             if "population" in case["question"].lower():
                 explanation = f"The total population of Colbert County, Alabama in 2019 was {val}."
             elif "poverty" in case["question"].lower():
@@ -143,12 +148,14 @@ def main() -> None:
             else:
                 explanation = f"The percentage of workers commuting by public transportation in Travis County, Texas in 2019 was {float(val):.2f}%."
 
-            results.append({
-                "question": case["question"],
-                "query": query,
-                "result": formatted_result,
-                "explanation": explanation,
-            })
+            results.append(
+                {
+                    "question": case["question"],
+                    "query": query,
+                    "result": formatted_result,
+                    "explanation": explanation,
+                }
+            )
 
     GOLD_STANDARDS_PATH.parent.mkdir(parents=True, exist_ok=True)
     with GOLD_STANDARDS_PATH.open("w", encoding="utf-8") as f:

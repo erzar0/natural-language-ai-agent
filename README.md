@@ -1,44 +1,11 @@
 # Census AI — Natural Language Chat Agent for US Census Data
 
 An interactive, web-based chat agent that answers natural-language questions about the
-US population, grounded in the **SafeGraph US Open Census Data** dataset on the
-Snowflake Marketplace. Ask in plain English ("What is the median household income in
-Travis County, Texas?") and the agent plans, writes, executes, and explains a real
-Snowflake SQL query against live Census data.
+US population, grounded in the **SafeGraph US Open Census Data** dataset.
 
 > Built for the Snowflake Applied AI candidate assignment. See
 > [`REFLECTION.md`](REFLECTION.md) for the architectural write-up, tradeoffs, and
 > known limitations.
-
----
-
-## Live Demo
-
-| | |
-|---|---|
-| **URL** | _<add your Cloud Run URL here>_ |
-| **Auth** | None — public, no login required |
-| **Try asking** | "What is the total population of Colbert County, Alabama in 2019?" · "Median household income in Travis County, TX?" · "How many Spanish-speaking households are there in California?" · "What's the 2020 racial breakdown of the US?" |
-
-The first request after a cold start may take a few extra seconds while the warehouse
-resumes and the search index warms; subsequent answers return well within 60 seconds.
-
----
-
-## What It Does
-
-- **Grounded answers, never guesses.** Every numeric answer comes from a SQL query
-  executed against Snowflake. The agent does not answer Census questions from the
-  model's parametric memory.
-- **Multi-turn context.** Recent conversation history is fed to the planner, so
-  follow-ups that refer back ("…and for 2020?") are resolved against the earlier turn.
-- **Graceful degradation.** If a question can't be mapped to the available tables, the
-  agent says so clearly instead of hallucinating, returning empty output, or crashing.
-- **Guardrails.** An input-guardrail agent blocks off-topic, inappropriate, and
-  prompt-injection messages with a polite refusal *before* any query runs, and the SQL
-  execution layer is independently hard-locked to read-only `SELECT` statements.
-- **Transparency.** The UI shows a live "thinking" log (planning → SQL → execution),
-  total elapsed time, and the exact generated SQL behind every answer.
 
 ---
 
@@ -57,8 +24,8 @@ makes each stage independently testable.
                     └──────────┬──────────┘
                                │ (allowed)
                                ▼
-                    ┌─────────────────────┐     ◄───────────┐
-      ┌────────────►│    Planner Agent    │                 │
+                    ┌─────────────────────┐     
+      ┌────────────►│    Planner Agent    │◄────────────────┐           
       │             └──────────┬──────────┘                 │
       │                        │                            │
       │                  (creates plan)                     │
@@ -66,7 +33,8 @@ makes each stage independently testable.
       │             ┌─────────────────────┐                 │
  (fail & retry)     │     Query Agent     │                 │
       │             └──────────┬──────────┘                 │
-      │                        │ (executes SQL)             │
+      │                        │                            │
+      │                  (executes SQL)                     │
       │                        ▼                            │
       │             ┌─────────────────────┐                 │
       └─────────────┤   Verifier Agent    │ ────(reject)────┘

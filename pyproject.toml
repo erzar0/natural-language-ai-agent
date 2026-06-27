@@ -22,13 +22,19 @@ dependencies = [
     "snowflake-connector-python>=4.6.0",
     "rank-bm25>=0.2.2",
     "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+embeddings = [
     "sentence-transformers>=3.0",
+]
+visualize = [
+    "matplotlib>=3.11.0",
+    "networkx>=3.6.1",
 ]
 
 [dependency-groups]
 dev = [
-    "matplotlib>=3.11.0",
-    "networkx>=3.6.1",
     "pytest",
     "pytest-asyncio",
     "pytest-cov",
@@ -49,7 +55,8 @@ ignore = []
 "tests/**" = ["PLR2004"]
 "src/ai_agent/prompts/*.py" = ["E501"]
 "src/ai_agent/app.py" = ["E501"]
-"scripts/*.py" = ["PLC0415", "E402"]  # lazy/post-sys.path imports are intentional
+"scripts/*.py" = ["PLC0415", "E402", "E501"]
+"src/ai_agent/services/column_index.py" = ["PLC0415"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
