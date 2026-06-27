@@ -19,30 +19,15 @@ planning examples.
 """
 
 import logging
-from functools import lru_cache
-from pathlib import Path
 
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 
+from ai_agent.prompts.planner_prompt import PLANNER_SYSTEM_PROMPT
 from ai_agent.services.snowflake import SnowflakeService
 from ai_agent.sql import metadata as metadata_queries  # noqa: F401
 
 logger = logging.getLogger(__name__)
-
-_PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
-
-
-@lru_cache(maxsize=1)
-def _load_planner_prompt() -> str:
-    """Load and cache the planner system prompt from disk.
-
-    Uses ``functools.lru_cache`` so the file is read exactly once per
-    process lifetime regardless of how many agent invocations occur.
-    """
-    prompt_path = _PROMPTS_DIR / "planner_system_prompt.md"
-    logger.info("Loading planner system prompt from %s", prompt_path)
-    return prompt_path.read_text(encoding="utf-8")
 
 
 
@@ -100,7 +85,7 @@ planner_agent: Agent[SnowflakeService, QueryPlan] = Agent(
     None,
     deps_type=SnowflakeService,
     output_type=QueryPlan,
-    system_prompt=_load_planner_prompt(),
+    system_prompt=PLANNER_SYSTEM_PROMPT,
     defer_model_check=True,
 )
 

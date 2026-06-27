@@ -9,27 +9,17 @@ planning agent and is responsible for:
 """
 
 import logging
-from functools import lru_cache
-from pathlib import Path
 
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 
 from ai_agent.agents.planner_agent import QueryPlan
+from ai_agent.prompts.query_prompt import QUERY_SYSTEM_PROMPT
 from ai_agent.services.snowflake import SnowflakeService
 
 logger = logging.getLogger(__name__)
 
 MAX_PRINTED_ROWS = 50
-_PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
-
-
-@lru_cache(maxsize=1)
-def _load_query_prompt() -> str:
-    """Load and cache the query system prompt from disk."""
-    prompt_path = _PROMPTS_DIR / "query_system_prompt.md"
-    logger.info("Loading query system prompt from %s", prompt_path)
-    return prompt_path.read_text(encoding="utf-8")
 
 
 class QueryAgentResult(BaseModel):
@@ -55,7 +45,7 @@ query_agent: Agent[SnowflakeService, QueryAgentResult] = Agent(
     None,
     deps_type=SnowflakeService,
     output_type=QueryAgentResult,
-    system_prompt=_load_query_prompt(),
+    system_prompt=QUERY_SYSTEM_PROMPT,
     defer_model_check=True,
 )
 

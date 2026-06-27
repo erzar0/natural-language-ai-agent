@@ -1,10 +1,8 @@
-from functools import lru_cache
-from pathlib import Path
-
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 
 from ai_agent.config import settings  # noqa: F401
+from ai_agent.prompts.pydantic_prompt import PYDANTIC_SYSTEM_PROMPT
 
 
 class AgentResult(BaseModel):
@@ -20,21 +18,13 @@ class AgentResult(BaseModel):
     )
 
 
-_PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
-
-
-@lru_cache(maxsize=1)
-def _load_pydantic_prompt() -> str:
-    """Load and cache the pydantic system prompt from disk."""
-    prompt_path = _PROMPTS_DIR / "pydantic_system_prompt.md"
-    return prompt_path.read_text(encoding="utf-8")
 
 
 # Initialize PydanticAI agent
 pydantic_agent = Agent(
     None,
     output_type=AgentResult,
-    system_prompt=_load_pydantic_prompt(),
+    system_prompt=PYDANTIC_SYSTEM_PROMPT,
     defer_model_check=True,
 )
 
