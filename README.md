@@ -49,32 +49,63 @@ Each agent has a single, well-scoped responsibility, which keeps prompts focused
 makes each stage independently testable.
 
 ```
-        ┌──────────────────────────────────────────────────────────────────┐
-question│                        LangGraph graph                            │
-────────▶ START → guardrail ─(blocked)────────────────────────────────► END │
-        │            │                                                       │
-        │        (allowed)                                                   │
-        │            ▼                                                       │
-        │         planner → query ──(fail + retry)──────────────► planner   │
-        │            ▲        │                                     ▲        │
-        │            │        └─(success)─► verifier ─(reject)──────┘        │
-        │            │                          │                            │
-        │            └──────────────────────────┴─(verified / budget)─► END  │
-        └──────────────────────────────────────────────────────────────────┘
-             │              │                  │                    │
-   ┌─────────▼──────┐ ┌─────▼──────────┐ ┌─────▼──────────┐ ┌───────▼────────┐
-   │ Guardrail Agent│ │ Planner Agent  │ │  Query Agent   │ │ Verifier Agent │
-   │ (PydanticAI)   │ │ (PydanticAI)   │ │  (PydanticAI)  │ │  (PydanticAI)  │
-   │ scope + safety │ │ tools:         │ │ tools:         │ │ no tools / DB  │
-   │ no tools / DB  │ │ • search_cols  │ │ • execute_sql  │ │ LLM-as-a-judge │
-   │ → Guardrail-   │ │ • search_fips  │ │   (read-only)  │ │ → Verification │
-   │   Decision     │ │ → QueryPlan    │ │ → QueryResult  │ │                │
-   └────────────────┘ └───────┬────────┘ └─────┬──────────┘ └────────────────┘
-                              │                │
-                    ┌─────────▼────────┐ ┌─────▼─────────────┐
-                    │Hybrid Column Index│ │ Snowflake Service │
-                    │ BM25 + embeddings │ │ (US Open Census)  │
-                    └───────────────────┘ └───────────────────┘
+                        [ User Question ]
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Guardrail Agent   │ ────(blocked)───► [ END ]
+                    └──────────┬──────────┘
+                               │ (allowed)
+                               ▼
+                    ┌─────────────────────┐     ◄───────────┐
+      ┌────────────►│    Planner Agent    │                 │
+      │             └──────────┬──────────┘                 │
+      │                        │                            │
+      │                  (creates plan)                     │
+      │                        ▼                            │
+      │             ┌─────────────────────┐                 │
+ (fail & retry)     │     Query Agent     │                 │
+      │             └──────────┬──────────┘                 │
+      │                        │ (executes SQL)             │
+      │                        ▼                            │
+      │             ┌─────────────────────┐                 │
+      └─────────────┤   Verifier Agent    │ ────(reject)────┘
+                    └──────────┬──────────┘
+                               │ (verified / budget exhausted)
+                               ▼
+                            [ END ]
+
+  ┌───────────────────────┐              ┌───────────────────────┐
+  │    Guardrail Agent    │              │     Planner Agent     │
+  │     (PydanticAI)      │              │     (PydanticAI)      │
+  │ ───────────────────── │              │ ───────────────────── │
+  │ • Scope & safety check│              │ • Tools:              │
+  │ • No tools/DB         │              │   - search_columns    │
+  │ • Output: Guardrail   │              │   - search_fips       │
+  │                       │              │ • Output: QueryPlan   │
+  └───────────────────────┘              └──────────┬────────────┘
+                                                    │
+                                                    ▼
+                                         ┌───────────────────────┐
+                                         │  Hybrid Column Index  │
+                                         │   BM25 + Embeddings   │
+                                         └───────────────────────┘
+
+  ┌───────────────────────┐              ┌───────────────────────┐
+  │      Query Agent      │              │    Verifier Agent     │
+  │     (PydanticAI)      │              │     (PydanticAI)      │
+  │ ───────────────────── │              │ ───────────────────── │
+  │ • Tools:              │              │ • Factual correctness │
+  │   - execute_sql       │              │ • No tools/DB         │
+  │     (read-only SELECT)│              │ • Output:             │
+  │ • Output: QueryResult │              │   Verification        │
+  └──────────┬────────────┘              └───────────────────────┘
+              │
+              ▼
+  ┌───────────────────────┐
+  │   Snowflake Service   │
+  │   (US Census Data)    │
+  └───────────────────────┘
 ```
 
 ### The agents
