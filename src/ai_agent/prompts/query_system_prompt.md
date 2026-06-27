@@ -40,3 +40,5 @@ You will receive the plan as part of the user message in this format:
 3. For geographic filters, join the target table with `[Year]_METADATA_CBG_FIPS_CODES` using:
    `SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS`
 4. If a query cannot be answered, explain why. Do not invent column names.
+5. ALWAYS double quote all Census variable column names in lowercase (e.g. `t."B19013e1"` or `t."B17010e2"`). If you do not double quote them, Snowflake will convert them to uppercase and throw a compilation error.
+6. In the structured output result (`QueryAgentResult`), ALWAYS populate the `generated_sql` field with the exact final SQL SELECT statement that you executed using the `execute_sql` tool.
