@@ -120,10 +120,7 @@ if not st.session_state.authenticated:
             "Unlock Database Access", use_container_width=True
         )
         if submit:
-            if (
-                password
-                == "262c8a01b69a079f8b9c872d445fd8636fc681e38f4c0ab19cd92abea4cb5d7e"
-            ):
+            if password == "LCs0xZ3c":
                 st.session_state.authenticated = True
                 st.rerun()
             else:
