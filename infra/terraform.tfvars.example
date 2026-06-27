@@ -1,7 +1,7 @@
 # Copy to terraform.tfvars and fill in values.
 # Never commit terraform.tfvars — it contains secrets.
 
-project_id = "your-gcp-project-id"
+project_id = "nimble-arcana-500713-c0"
 region     = "us-central1"
 app_name   = "ai-agent"
 

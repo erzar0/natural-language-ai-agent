@@ -29,92 +29,185 @@ st.html(f"""
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <link href="{_FONT_URL}" rel="stylesheet">
     <style>
-    html, body, [class*="css"] {{ font-family: 'Outfit', sans-serif; }}
-    code, pre, [class*="stCode"] {{ font-family: 'JetBrains Mono', monospace !important; }}
+    /* Global Background and Typography */
+    html, body, [data-testid="stAppViewContainer"] {{
+        background-color: #0b0f19 !important;
+        background-image: radial-gradient(at 0% 0%, rgba(96, 165, 250, 0.04) 0px, transparent 50%),
+                          radial-gradient(at 100% 100%, rgba(167, 139, 250, 0.04) 0px, transparent 50%) !important;
+        font-family: 'Outfit', sans-serif !important;
+    }}
+    
+    [data-testid="stHeader"] {{
+        background: transparent !important;
+    }}
 
+    p, span, h1, h2, h3, div {{
+        font-family: 'Outfit', sans-serif !important;
+    }}
+
+    code, pre, [class*="stCode"] {{
+        font-family: 'JetBrains Mono', monospace !important;
+    }}
+
+    /* Main Header Area */
     .main-title {{
-        font-size: 2.2rem;
-        font-weight: 700;
-        background: linear-gradient(135deg, #60A5FA 0%, #A78BFA 100%);
+        font-size: 2.6rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        background: linear-gradient(135deg, #60A5FA 0%, #C084FC 50%, #F472B6 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
+        text-align: center;
+        margin-top: 1rem;
+        margin-bottom: 0.25rem;
+        filter: drop-shadow(0 2px 8px rgba(96, 165, 250, 0.15));
     }}
     .subtitle {{
-        font-size: 0.95rem;
-        color: #64748B;
-        margin-bottom: 1.5rem;
+        font-size: 1.05rem;
+        color: #94A3B8;
+        text-align: center;
+        margin-bottom: 2rem;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.5;
     }}
 
+    /* Chat Messages styling */
+    [data-testid="stChatMessage"] {{
+        background-color: rgba(255, 255, 255, 0.015) !important;
+        border: 1px solid rgba(255, 255, 255, 0.04) !important;
+        border-radius: 16px !important;
+        padding: 1.25rem !important;
+        margin-bottom: 1.25rem !important;
+        backdrop-filter: blur(12px);
+        transition: transform 0.2s ease, border-color 0.2s ease;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }}
+    [data-testid="stChatMessage"]:hover {{
+        border-color: rgba(96, 165, 250, 0.15) !important;
+    }}
+    [data-testid="chatAvatarIcon-user"] {{
+        background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%) !important;
+    }}
+    [data-testid="chatAvatarIcon-assistant"] {{
+        background: linear-gradient(135deg, #8B5CF6 0%, #6D28D9 100%) !important;
+    }}
+
+    /* Execution steps timeline */
     .step-row {{
         display: flex;
-        align-items: flex-start;
-        gap: 0.65rem;
-        padding: 0.45rem 0;
-        border-bottom: 1px solid rgba(255,255,255,0.04);
-        font-size: 0.88rem;
-        color: #CBD5E1;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 0.55rem 0.85rem;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.01);
+        border: 1px solid rgba(255, 255, 255, 0.02);
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
     }}
-    .step-row:last-child {{ border-bottom: none; }}
-    .step-icon {{ font-size: 1rem; flex-shrink: 0; margin-top: 0.05rem; }}
-    .step-label {{ color: #94A3B8; font-size: 0.78rem; min-width: 76px; }}
-    .step-text {{ flex: 1; }}
+    .step-row:hover {{
+        background: rgba(255, 255, 255, 0.02);
+        border-color: rgba(255, 255, 255, 0.04);
+    }}
+    .step-icon {{
+        font-size: 1.15rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }}
+    .step-label {{
+        font-weight: 700;
+        color: #94A3B8;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        min-width: 96px;
+    }}
+    .step-text {{
+        flex: 1;
+        color: #E2E8F0;
+    }}
     .step-time {{
-        color: #475569;
         font-family: 'JetBrains Mono', monospace;
         font-size: 0.75rem;
-        white-space: nowrap;
+        color: #64748B;
+        background: rgba(255, 255, 255, 0.04);
+        padding: 0.15rem 0.45rem;
+        border-radius: 5px;
     }}
 
+    /* Timing / Status Badges */
     .timing-badge {{
         display: inline-flex;
         align-items: center;
-        gap: 0.35rem;
-        background: rgba(96, 165, 250, 0.08);
-        border: 1px solid rgba(96, 165, 250, 0.2);
-        border-radius: 20px;
-        padding: 0.2rem 0.65rem;
-        font-size: 0.78rem;
-        color: #93C5FD;
-        margin-top: 0.75rem;
-        margin-bottom: 0.5rem;
-    }}
-
-    .sql-label {{
-        display: inline-flex;
-        align-items: center;
         gap: 0.4rem;
-        font-size: 0.72rem;
-        font-weight: 600;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        color: #818CF8;
-        margin: 0.25rem 0 0.35rem;
-    }}
-
-    .answer-card {{
-        background: rgba(96, 165, 250, 0.04);
-        border: 1px solid rgba(96, 165, 250, 0.12);
-        border-radius: 12px;
-        padding: 1rem 1.25rem;
+        background: linear-gradient(135deg, rgba(96, 165, 250, 0.08) 0%, rgba(167, 139, 250, 0.08) 100%);
+        border: 1px solid rgba(96, 165, 250, 0.25);
+        border-radius: 20px;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.8rem;
+        color: #E2E8F0;
+        font-weight: 500;
         margin-top: 0.5rem;
-    }}
-    .answer-card p:last-child {{ margin-bottom: 0; }}
-
-    /* Tighten the SQL code block so it reads as a compact attachment */
-    div[data-testid="stExpander"] details {{
-        border-radius: 10px;
-        border-color: rgba(129, 140, 248, 0.25);
+        margin-bottom: 0.75rem;
+        box-shadow: 0 2px 10px rgba(96, 165, 250, 0.05);
     }}
 
-    /* Center the chat input and give it a comfortable max width */
+    /* Custom Suggestion Button styling */
+    div.stButton button {{
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.01) 100%) !important;
+        border: 1px solid rgba(255, 255, 255, 0.05) !important;
+        color: #E2E8F0 !important;
+        border-radius: 12px !important;
+        padding: 0.75rem 1.25rem !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        font-weight: 500 !important;
+        text-align: left !important;
+        line-height: 1.4 !important;
+    }}
+    div.stButton button:hover {{
+        border-color: rgba(167, 139, 250, 0.4) !important;
+        background: linear-gradient(135deg, rgba(96, 165, 250, 0.05) 0%, rgba(167, 139, 250, 0.03) 100%) !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 20px rgba(96, 165, 250, 0.1) !important;
+        color: #FFFFFF !important;
+    }}
+    .suggestion-header {{
+        font-size: 1rem;
+        font-weight: 600;
+        color: #C084FC;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        text-align: center;
+    }}
+
+    /* Expanders & details styling */
+    .stExpander, div[data-testid="stExpander"] details {{
+        background-color: rgba(15, 23, 42, 0.45) !important;
+        border: 1px solid rgba(255, 255, 255, 0.05) !important;
+        border-radius: 14px !important;
+        margin-bottom: 0.8rem !important;
+        overflow: hidden;
+    }}
+
+    /* Chat Input Bar */
     [data-testid="stBottomBlockContainer"],
     [data-testid="stChatInput"] {{
-        max-width: 760px;
+        max-width: 780px;
         margin-left: auto !important;
         margin-right: auto !important;
     }}
-    [data-testid="stChatInput"] {{
-        border-radius: 14px;
+    div[data-testid="stChatInput"] {{
+        border: 1px solid rgba(96, 165, 250, 0.15) !important;
+        background-color: rgba(15, 23, 42, 0.85) !important;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3) !important;
+        backdrop-filter: blur(18px);
+        border-radius: 16px !important;
+    }}
+    div[data-testid="stChatInput"]:focus-within {{
+        border-color: rgba(167, 139, 250, 0.45) !important;
+        box-shadow: 0 6px 30px rgba(167, 139, 250, 0.18) !important;
     }}
     </style>
 """)
@@ -168,8 +261,52 @@ for msg in st.session_state.messages:
         else:
             st.markdown(msg["content"])
 
-# Chat input
-if user_prompt := st.chat_input("Ask about US Census data…"):
+# Suggestion cards
+if not st.session_state.messages:
+    st.markdown(
+        '<div class="suggestion-header">💡 Try asking one of these sample questions:</div>',
+        unsafe_allow_html=True,
+    )
+    col1, col2 = st.columns(2)
+    with col1:
+        if st.button(
+            "👥 What is the total population of Colbert County, Alabama in 2019?",
+            use_container_width=True,
+        ):
+            st.session_state.temp_prompt = (
+                "What is the total population of Colbert County, Alabama in 2019?"
+            )
+            st.rerun()
+        if st.button(
+            "📈 What percentage of households use public transit in Travis County in 2019?",
+            use_container_width=True,
+        ):
+            st.session_state.temp_prompt = "What percentage of households use public transit in Travis County, Texas in 2019?"
+            st.rerun()
+    with col2:
+        if st.button(
+            "💰 What is the median household income in Travis County, Texas in 2019?",
+            use_container_width=True,
+        ):
+            st.session_state.temp_prompt = (
+                "What is the median household income in Travis County, Texas in 2019?"
+            )
+            st.rerun()
+        if st.button(
+            "🏘️ What is the median housing value in Autauga County, Alabama in 2019?",
+            use_container_width=True,
+        ):
+            st.session_state.temp_prompt = (
+                "What is the median housing value in Autauga County, Alabama in 2019?"
+            )
+            st.rerun()
+
+user_input = st.chat_input("Ask about US Census data…")
+user_prompt = user_input
+if "temp_prompt" in st.session_state:
+    user_prompt = st.session_state.pop("temp_prompt")
+
+if user_prompt:
     with st.chat_message("user"):
         st.markdown(user_prompt)
     st.session_state.messages.append({"role": "user", "content": user_prompt})
