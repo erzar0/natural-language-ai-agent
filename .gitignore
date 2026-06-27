@@ -224,3 +224,7 @@ __marimo__/
 
 # Coverage
 .coverage
+
+# pycache
+__pycache__/
+.pycache/

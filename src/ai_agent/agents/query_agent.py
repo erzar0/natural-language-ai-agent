@@ -1,9 +1,19 @@
+"""SQL generation and execution agent.
+
+Receives a :class:`~ai_agent.agents.planner_agent.QueryPlan` from the
+planning agent and is responsible for:
+1. Translating the plan into a valid Snowflake SELECT statement.
+2. Executing the query safely via :class:`~ai_agent.services.snowflake.SnowflakeService`.
+3. Returning a grounded, human-readable answer.
+"""
+
 import logging
 import re
 
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent, RunContext
 
+from ai_agent.agents.planner_agent import QueryPlan
 from ai_agent.services.snowflake import SnowflakeService
 
 logger = logging.getLogger(__name__)
@@ -30,14 +40,22 @@ class QueryAgentResult(BaseModel):
     )
 
 
-# Define the system prompt for the SQL agent
-SYSTEM_PROMPT = """You are an expert GIS and Census Data Analyst.
-Your goal is to answer questions using SafeGraph Open Census data on Snowflake.
+# ---------------------------------------------------------------------------
+# System prompt
+# ---------------------------------------------------------------------------
+
+SYSTEM_PROMPT = """\
+You are an expert GIS and Census Data Analyst and SQL engineer.
+You receive a structured *query plan* that tells you exactly what data is
+needed. Your job is to:
+1. Build a valid Snowflake SELECT statement from the plan.
+2. Execute the query using the execute_sql tool.
+3. Return a clear, grounded answer to the user.
 
 DATABASE SCHEMA AND CONVENTIONS:
 1. Data Tables:
    - Named: [Year]_CBG_[Topic Prefix] (e.g. `2019_CBG_B19` for income).
-   - Core Join Key: `CENSUS_BLOCK_GROUP` (12-digit string FIPS code:
+   - Core Join Key: `CENSUS_BLOCK_GROUP` (12-digit FIPS string:
      2-digit State + 3-digit County + 6-digit Tract + 1-digit Block Group).
    - Column Names: [Table ID][Type][Index]. E.g. `B01001e1` is estimate,
      `B01001m1` is margin of error.
@@ -59,24 +77,40 @@ DATABASE SCHEMA AND CONVENTIONS:
    - `[Year]_CBG_GEOMETRY`: Contains native `GEOMETRY` column.
    - `[Year]_CBG_GEOMETRY_WKT`: Contains Well-Known Text representation.
 
+QUERY PLAN FORMAT:
+You will receive the plan as part of the user message in this format:
+  Goal: <what the user wants>
+  Tables: <comma-separated table names>
+  Columns: <relevant column codes>
+  Geographic filter: <optional location>
+  Year: <year>
+  Aggregation hint: <optional>
+  Notes: <optional caveats>
+
 RULES & GUARDRAILS:
 1. ONLY SELECT statements are allowed. NEVER run destructive commands.
-2. Always put limits (LIMIT 100) or run aggregations (SUM, AVG) to
-   prevent querying millions of rows.
-3. If the query asks about a specific county or state, join the target
-   table (e.g. `2019_CBG_B19`) with `METADATA_CBG_FIPS_CODES` using:
+2. Always use LIMIT 100 or aggregate (SUM, AVG, COUNT) to prevent full scans.
+3. For geographic filters, join the target table with
+   `[Year]_METADATA_CBG_FIPS_CODES` using:
    `SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND
-   SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS`
-4. If a query cannot be answered, explain why. Do not make up columns.
+    SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS`
+4. If a query cannot be answered, explain why. Do not invent column names.
 """
 
-# Initialize query agent
-query_agent = Agent(
+# ---------------------------------------------------------------------------
+# Agent initialisation
+# ---------------------------------------------------------------------------
+
+query_agent: Agent[SnowflakeService, QueryAgentResult] = Agent(
     "google:gemma-31b",
     deps_type=SnowflakeService,
     output_type=QueryAgentResult,
     system_prompt=SYSTEM_PROMPT,
 )
+
+# ---------------------------------------------------------------------------
+# Tools
+# ---------------------------------------------------------------------------
 
 
 @query_agent.tool
@@ -87,23 +121,12 @@ async def execute_sql(ctx: RunContext[SnowflakeService], sql: str) -> str:
         ctx: The RunContext with the SnowflakeService instance.
         sql: The SELECT query string to execute.
     """
-    # Guardrail: Check for modification keywords
-    forbidden = [
-        "insert",
-        "update",
-        "delete",
-        "drop",
-        "alter",
-        "truncate",
-        "create",
-        "merge",
-    ]
+    # Guardrail: reject modification keywords
+    forbidden = ["insert", "update", "delete", "drop", "alter", "truncate", "create", "merge"]
     sql_lower = sql.lower()
     for word in forbidden:
         if re.search(r"\b" + re.escape(word) + r"\b", sql_lower):
-            return (
-                f"Error: The query contains a forbidden keyword: '{word}'"
-            )
+            return f"Error: The query contains a forbidden keyword: '{word}'"
 
     if not sql_lower.strip().startswith("select"):
         return "Error: Only SELECT queries are permitted."
@@ -111,61 +134,29 @@ async def execute_sql(ctx: RunContext[SnowflakeService], sql: str) -> str:
     service: SnowflakeService = ctx.deps
     try:
         columns, rows = await service.aexecute_query(sql)
-        # Format output as a readable text-based representation
         if not rows:
             return "Query returned 0 rows."
-        # Limit rows printed in context
         limited_rows = rows[:MAX_PRINTED_ROWS]
-        result_lines = []
-        result_lines.append(" | ".join(columns))
+        result_lines = [" | ".join(columns)]
         for row in limited_rows:
             result_lines.append(" | ".join(str(val) for val in row))
         if len(rows) > MAX_PRINTED_ROWS:
-            result_lines.append(
-                f"... (truncated, total rows: {len(rows)})"
-            )
+            result_lines.append(f"... (truncated, total rows: {len(rows)})")
         return "\n".join(result_lines)
     except Exception as e:
         logger.error("Failed to execute SQL query: %s", sql, exc_info=True)
         return f"Database Error: {e}"
 
 
-@query_agent.tool
-async def search_column_descriptions(
-    ctx: RunContext[SnowflakeService], year: int, search_term: str
-) -> str:
-    """Search for Census Table IDs and Column definitions using keywords.
-
-    Args:
-        ctx: The RunContext with the SnowflakeService instance.
-        year: The vintage year (2019 or 2020) of the metadata.
-        search_term: The search keyword (e.g. 'poverty', 'income', 'race').
-    """
-    service: SnowflakeService = ctx.deps
-    tbl = f"{year}_METADATA_CBG_FIELD_DESCRIPTIONS"
-    sql = f"""
-    SELECT
-      TABLE_ID, TABLE_TITLE, FIELD_LEVEL_1,
-      FIELD_LEVEL_2, FIELD_LEVEL_3, FIELD_LEVEL_4
-    FROM "{service.database}"."{service.schema_name}"."{tbl}"
-    WHERE LOWER(TABLE_TITLE) LIKE LOWER('%{search_term}%')
-       OR LOWER(FIELD_LEVEL_2) LIKE LOWER('%{search_term}%')
-       OR LOWER(FIELD_LEVEL_3) LIKE LOWER('%{search_term}%')
-    LIMIT 20
-    """
-    try:
-        _, rows = await service.aexecute_query(sql)
-        if not rows:
-            return (
-                f"No columns found matching '{search_term}' for year {year}."
-            )
-        lines = []
-        for r in rows:
-            table_id, title, f1, f2, f3, f4 = r
-            levels = [x for x in (f1, f2, f3, f4) if x]
-            lines.append(
-                f"TableID: {table_id} | Title: {title} | Levels: {levels}"
-            )
-        return "\n".join(lines)
-    except Exception as e:
-        return f"Error searching metadata: {e}"
+def build_plan_message(plan: QueryPlan) -> str:
+    """Serialize a QueryPlan into a prompt message for the SQL agent."""
+    lines = [
+        f"Goal: {plan.goal}",
+        f"Tables: {', '.join(plan.target_tables)}",
+        f"Columns: {', '.join(plan.relevant_columns)}",
+        f"Geographic filter: {plan.geographic_filter or 'none'}",
+        f"Year: {plan.year}",
+        f"Aggregation hint: {plan.aggregation_hint or 'none'}",
+        f"Notes: {plan.feasibility_note or 'none'}",
+    ]
+    return "\n".join(lines)

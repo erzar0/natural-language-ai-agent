@@ -36,6 +36,7 @@ This document defines coding styles, dependency rules, and architectural boundar
 
 ## 🧪 Testing Guidelines
 - Use `pytest-asyncio` for async tests.
+- **Directory Structure:** The `tests/` tree must mirror `src/ai_agent/`. Place test files under `tests/unit/<module>/` or `tests/integration/<module>/` matching the source sub-package they cover (e.g., tests for `ai_agent.services.snowflake` live in `tests/unit/services/`). Root-level source modules (e.g., `config.py`) are tested directly under `tests/unit/`. Each new sub-directory requires an `__init__.py`.
 - **Testcontainers:**
   - Database integration tests (`tests/test_db.py`) use `testcontainers` to launch Docker containers.
   - Integration database tests must fail gracefully / skip if the local Docker daemon is not accessible (e.g., inside shebang or socket permissions environments).
