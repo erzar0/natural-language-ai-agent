@@ -120,9 +120,7 @@ def test_route_failure_with_budget_goes_to_planner() -> None:
 
 def test_route_failure_budget_exhausted_goes_to_end() -> None:
     """Failed result with no retries left routes to END."""
-    state = _make_state(
-        result=_make_result(success=False), retry_count=MAX_RETRIES + 1
-    )
+    state = _make_state(result=_make_result(success=False), retry_count=MAX_RETRIES + 1)
     assert route_after_query(state) == "__end__"
 
 

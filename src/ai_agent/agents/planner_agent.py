@@ -30,7 +30,6 @@ from ai_agent.sql import metadata as metadata_queries  # noqa: F401
 logger = logging.getLogger(__name__)
 
 
-
 class QueryPlan(BaseModel):
     """Structured decomposition of a user question into a concrete query plan."""
 

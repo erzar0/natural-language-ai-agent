@@ -113,14 +113,16 @@ def _build_index(year: int) -> list[dict]:
             topics = meta.get("topics", "")
             searchable = " ".join([title, description, topics]).lower()
 
-            index.append({
-                "table": table_name,
-                "column": _to_snowflake_col(json_key),
-                "title": title,
-                "description": description,
-                "topics": topics,
-                "searchable": searchable,
-            })
+            index.append(
+                {
+                    "table": table_name,
+                    "column": _to_snowflake_col(json_key),
+                    "title": title,
+                    "description": description,
+                    "topics": topics,
+                    "searchable": searchable,
+                }
+            )
 
     logger.info("Column index built for year %d: %d estimate columns", year, len(index))
     return index

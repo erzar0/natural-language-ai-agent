@@ -246,7 +246,9 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
                             elapsed_so_far,
                         )
                     else:
-                        _step("⚠️", "No plan", "Planner returned no plan.", elapsed_so_far)
+                        _step(
+                            "⚠️", "No plan", "Planner returned no plan.", elapsed_so_far
+                        )
                     _render_thinking()
 
                 elif node_name == "query":
