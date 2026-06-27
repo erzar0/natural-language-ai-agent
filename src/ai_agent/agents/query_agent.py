@@ -72,7 +72,8 @@ RULES & GUARDRAILS:
 
 # Initialize query agent
 query_agent = Agent(
-    "openai:gpt-4o",
+    "google:gemma-31b",
+    deps_type=SnowflakeService,
     output_type=QueryAgentResult,
     system_prompt=SYSTEM_PROMPT,
 )

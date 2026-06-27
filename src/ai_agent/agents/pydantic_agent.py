@@ -19,7 +19,7 @@ class AgentResult(BaseModel):
 
 # Initialize PydanticAI agent
 pydantic_agent = Agent(
-    "openai:gpt-4o",
+    "google:gemma-31b",
     output_type=AgentResult,
     system_prompt="You are a helpful assistant. You must return a structured response.",
 )
