@@ -50,6 +50,7 @@ coverage.xml
 *.lcov
 .hypothesis/
 .pytest_cache/
+.pytest_cache_temp/
 cover/
 
 # Translations
@@ -221,6 +222,7 @@ __marimo__/
 
 # Gemini
 .gemini/
+.claude/
 
 # Coverage
 .coverage
@@ -228,3 +230,6 @@ __marimo__/
 # pycache
 __pycache__/
 .pycache/
+
+# Pre-built embedding caches (regenerate with scripts/build_embeddings.py)
+docs/embeddings/

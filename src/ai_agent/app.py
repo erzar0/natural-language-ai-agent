@@ -3,7 +3,8 @@ import time
 import streamlit as st
 from langchain_core.messages import HumanMessage
 
-from ai_agent.agents.graph import AgentState, run_graph
+from ai_agent.agents.graph import AgentState, stream_graph
+from ai_agent.services.column_index import warm_up
 from ai_agent.services.snowflake import SnowflakeService
 
 st.set_page_config(
@@ -13,36 +14,35 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-st.markdown(
-    """
+_FONT_URL = (
+    "https://fonts.googleapis.com/css2?"
+    "family=Outfit:wght@300;400;500;600;700"
+    "&family=JetBrains+Mono:wght@400;500"
+    "&display=swap"
+)
+
+st.html(f"""
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">  # noqa: E501
+    <link href="{_FONT_URL}" rel="stylesheet">
     <style>
-    html, body, [class*="css"] { font-family: 'Outfit', sans-serif; }
-    code, pre, [class*="stCode"] { font-family: 'JetBrains Mono', monospace !important; }  # noqa: E501
+    html, body, [class*="css"] {{ font-family: 'Outfit', sans-serif; }}
+    code, pre, [class*="stCode"] {{ font-family: 'JetBrains Mono', monospace !important; }}
 
-    .header-wrap {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-        margin-bottom: 0.25rem;
-    }
-    .main-title {
+    .main-title {{
         font-size: 2.2rem;
         font-weight: 700;
         background: linear-gradient(135deg, #60A5FA 0%, #A78BFA 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-    }
-    .subtitle {
+    }}
+    .subtitle {{
         font-size: 0.95rem;
         color: #64748B;
         margin-bottom: 1.5rem;
-    }
+    }}
 
-    /* thinking steps */
-    .step-row {
+    .step-row {{
         display: flex;
         align-items: flex-start;
         gap: 0.65rem;
@@ -50,20 +50,19 @@ st.markdown(
         border-bottom: 1px solid rgba(255,255,255,0.04);
         font-size: 0.88rem;
         color: #CBD5E1;
-    }
-    .step-row:last-child { border-bottom: none; }
-    .step-icon { font-size: 1rem; flex-shrink: 0; margin-top: 0.05rem; }
-    .step-label { color: #94A3B8; font-size: 0.78rem; min-width: 76px; }
-    .step-text { flex: 1; }
-    .step-time {
+    }}
+    .step-row:last-child {{ border-bottom: none; }}
+    .step-icon {{ font-size: 1rem; flex-shrink: 0; margin-top: 0.05rem; }}
+    .step-label {{ color: #94A3B8; font-size: 0.78rem; min-width: 76px; }}
+    .step-text {{ flex: 1; }}
+    .step-time {{
         color: #475569;
         font-family: 'JetBrains Mono', monospace;
         font-size: 0.75rem;
         white-space: nowrap;
-    }
+    }}
 
-    /* timing badge */
-    .timing-badge {
+    .timing-badge {{
         display: inline-flex;
         align-items: center;
         gap: 0.35rem;
@@ -75,18 +74,23 @@ st.markdown(
         color: #93C5FD;
         margin-top: 0.75rem;
         margin-bottom: 0.5rem;
-    }
+    }}
 
-    /* SQL block */
-    .sql-wrap {
+    .sql-wrap {{
         border-left: 3px solid #4F46E5;
         padding-left: 0.75rem;
         margin-top: 0.5rem;
-    }
+    }}
     </style>
-    """,
-    unsafe_allow_html=True,
-)
+""")
+
+
+@st.cache_resource
+def _warm_up_index() -> None:
+    warm_up()
+
+
+_warm_up_index()
 
 
 @st.cache_resource
@@ -172,32 +176,40 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
                 snowflake=service,
             )
 
-            t_plan = time.perf_counter()
-            final_state = run_graph(initial_state)
-            t_done = time.perf_counter()
+            plan = None
+            result = None
 
-            plan = final_state.plan
-            result = final_state.result
+            for node_name, node_output in stream_graph(initial_state):
+                elapsed_so_far = time.perf_counter() - t_start
 
-            t_plan_elapsed = t_plan - t_start
+                if node_name == "planner":
+                    plan = node_output.get("plan")
+                    if plan:
+                        _step(
+                            "📋",
+                            "Plan ready",
+                            f"Tables: {', '.join(plan.target_tables)}",
+                            elapsed_so_far,
+                        )
+                    else:
+                        _step("⚠️", "No plan", "Planner returned no plan.", elapsed_so_far)
+                    _render_thinking()
 
-            if plan:
-                _step(
-                    "📋",
-                    "Plan ready",
-                    f"Tables: {', '.join(plan.target_tables)}",
-                    t_plan_elapsed,
-                )
-                _step(
-                    "❄️",
-                    "Snowflake",
-                    f"Executed SQL against {', '.join(plan.target_tables)}",
-                    t_done - t_start,
-                )
-            else:
-                _step("⚠️", "No plan", "Planner returned no plan.", t_plan_elapsed)
+                elif node_name == "query":
+                    result = node_output.get("result")
+                    retry = node_output.get("retry_count", 1)
+                    tables = plan.target_tables if plan else []
+                    label = "Snowflake" if retry == 1 else f"Retry {retry - 1}"
+                    icon = "❄️" if (result and result.success) else "⚠️"
+                    detail = (
+                        f"Executed SQL against {', '.join(tables)}"
+                        if tables
+                        else "Executed SQL"
+                    )
+                    _step(icon, label, detail, elapsed_so_far)
+                    _render_thinking()
 
-            elapsed = t_done - t_start
+            elapsed = time.perf_counter() - t_start
             _render_thinking()
 
             # Collapse thinking and show final answer

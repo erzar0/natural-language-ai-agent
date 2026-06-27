@@ -15,6 +15,7 @@ import logging
 from pydantic_ai import RunContext
 
 from ai_agent.agents.planner_agent import planner_agent
+from ai_agent.services import column_index
 from ai_agent.services.snowflake import SnowflakeService
 from ai_agent.sql import metadata as metadata_queries
 
@@ -22,37 +23,29 @@ logger = logging.getLogger(__name__)
 
 
 @planner_agent.tool
-async def search_column_descriptions(
-    ctx: RunContext[SnowflakeService], year: int, search_term: str
+def search_column_descriptions(
+    _ctx: RunContext[SnowflakeService], year: int, search_term: str
 ) -> str:
-    """Search the Census metadata for table/column descriptions by keyword.
+    """Search Census ACS column descriptions by keyword to find column IDs.
+
+    Searches pre-built local JSON indexes (no Snowflake round-trip required).
+    Returns estimate columns only (not margin-of-error).  Use the returned
+    ``column`` values directly in SQL as double-quoted identifiers, e.g.
+    ``t."B01001e1"``.
 
     Args:
-        ctx: RunContext carrying the SnowflakeService.
-        year: The ACS vintage year (e.g. 2019).
-        search_term: Keyword to search for (e.g. 'poverty', 'income', 'race').
+        _ctx: RunContext (unused; required by the agent framework).
+        year: The ACS vintage year (e.g. 2019 or 2020).
+        search_term: Keywords to search for (e.g. 'median income').
     """
-    service: SnowflakeService = ctx.deps
-    sql = metadata_queries.search_column_descriptions(
-        database=service.database,
-        schema=service.schema_name,
-        year=year,
-        search_term=search_term,
-    )
-    try:
-        _, rows = await service.aexecute_query(sql)
-        if not rows:
-            return f"No metadata found matching '{search_term}' for year {year}."
-        lines = []
-        for r in rows:
-            table_id, title, f1, f2, f3, f4 = r
-            levels = [x for x in (f1, f2, f3, f4) if x]
-            lines.append(
-                f"TableID: {table_id} | Title: {title} | Levels: {levels}"
-            )
-        return "\n".join(lines)
-    except Exception as e:
-        return f"Error searching metadata: {e}"
+    results = column_index.search_columns(year=year, query=search_term, limit=15)
+    if not results:
+        return f"No columns found matching '{search_term}' for year {year}."
+    lines = [
+        f'Table: {r["table"]} | Column: {r["column"]} | {r["description"]}'
+        for r in results
+    ]
+    return "\n".join(lines)
 
 
 @planner_agent.tool

@@ -11,7 +11,7 @@ Snowflake SELECT statement and runs it.
 
 System Prompt Loading
 ---------------------
-The full system prompt is stored in ``src/ai_agent/prompts/planner_system_prompt.txt``
+The full system prompt is stored in ``src/ai_agent/prompts/planner_system_prompt.py``
 and loaded once at module import time (module-level cache). The prompt embeds
 the complete SafeGraph Open Census Data reference: naming conventions, table
 catalogue, join rules, CBG geography, metadata lookup tables, and few-shot
@@ -63,7 +63,7 @@ class QueryPlan(BaseModel):
     )
     year: int = Field(
         default=2019,
-        description="The ACS vintage year to target (2016-2020).",
+        description="The ACS vintage year to target (2019-2020).",
     )
     aggregation_hint: str | None = Field(
         default=None,

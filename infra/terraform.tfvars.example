@@ -1,0 +1,33 @@
+# Copy to terraform.tfvars and fill in values.
+# Never commit terraform.tfvars — it contains secrets.
+
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+app_name   = "ai-agent"
+
+# Scaling
+min_instances = 0
+max_instances = 1
+cpu           = "1"
+memory        = "1Gi"
+
+# Image
+image_tag = "latest"
+
+# Access
+public_access = true
+
+# Snowflake
+snowflake_account   = "abc12345.us-east-1"
+snowflake_user      = "your_user"
+snowflake_password  = "your_password"
+snowflake_warehouse = "COMPUTE_WH"
+snowflake_database  = "your_database"
+snowflake_schema    = "your_schema"
+
+# Gemini
+gemini_api_key = "your_gemini_api_key"
+
+# LangSmith (optional)
+langsmith_tracing = false
+langsmith_api_key = "unused"

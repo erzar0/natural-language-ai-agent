@@ -42,8 +42,10 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import queue
 import threading
-from typing import Annotated, Literal
+from collections.abc import Iterator
+from typing import Annotated, Any, Literal
 
 from langchain_core.messages import AnyMessage, HumanMessage
 from langgraph.graph import END, START, StateGraph
@@ -61,8 +63,6 @@ from ai_agent.services.snowflake import SnowflakeService
 logger = logging.getLogger(__name__)
 
 MAX_RETRIES = 1
-
-
 
 class AgentState(BaseModel):
     """Shared state passed between every node in the graph.
@@ -209,13 +209,36 @@ def _get_persistent_loop() -> asyncio.AbstractEventLoop:
 
 
 def run_graph(state: AgentState) -> AgentState:
-    """Synchronous wrapper around :func:`graph.ainvoke`.
-
-    Suitable for use in Streamlit callbacks and CLI scripts that run in a
-    synchronous context. Runs on a persistent background thread event loop
-    to prevent closing TCP connections between runs.
-    """
+    """Synchronous wrapper around :func:`graph.ainvoke`."""
     loop = _get_persistent_loop()
     future = asyncio.run_coroutine_threadsafe(graph.ainvoke(state), loop)
     raw: dict = future.result()  # pyrefly: ignore
     return AgentState.model_validate(raw)
+
+
+def stream_graph(state: AgentState) -> Iterator[tuple[str, dict[str, Any]]]:
+    """Stream node-completion events from the graph synchronously.
+
+    Yields ``(node_name, node_output_dict)`` tuples as each node finishes,
+    allowing callers to update a UI incrementally with accurate per-step timing.
+    Runs the async generator on the persistent background event loop and
+    bridges results to the calling thread via a ``queue.Queue``.
+    """
+    q: queue.Queue[tuple[str, dict[str, Any]] | None] = queue.Queue()
+    loop = _get_persistent_loop()
+
+    async def _collect() -> None:
+        try:
+            async for chunk in graph.astream(state):
+                for node_name, node_output in chunk.items():
+                    q.put((node_name, node_output))
+        finally:
+            q.put(None)  # sentinel — always signal done even on error
+
+    asyncio.run_coroutine_threadsafe(_collect(), loop)
+
+    while True:
+        item = q.get()
+        if item is None:
+            break
+        yield item
