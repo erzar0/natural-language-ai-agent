@@ -40,16 +40,15 @@ if not st.session_state.authenticated:
                               radial-gradient(at 100% 100%, rgba(167, 139, 250, 0.04) 0px, transparent 50%) !important;
             font-family: 'Outfit', sans-serif !important;
         }}
-        .login-card {{
-            max-width: 440px;
-            margin: 140px auto 0;
-            padding: 2.5rem;
-            background: rgba(15, 23, 42, 0.55);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 20px;
-            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
-            backdrop-filter: blur(20px);
-            text-align: center;
+        div[data-testid="stForm"] {{
+            max-width: 440px !important;
+            margin: 140px auto 0 !important;
+            padding: 2.5rem !important;
+            background: rgba(15, 23, 42, 0.55) !important;
+            border: 1px solid rgba(255, 255, 255, 0.08) !important;
+            border-radius: 20px !important;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4) !important;
+            backdrop-filter: blur(20px) !important;
         }}
         .login-title {{
             font-size: 2.2rem;
@@ -58,12 +57,14 @@ if not st.session_state.authenticated:
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 0.5rem;
+            text-align: center;
             filter: drop-shadow(0 2px 8px rgba(96, 165, 250, 0.15));
         }}
         .login-desc {{
             font-size: 0.95rem;
             color: #94A3B8;
             margin-bottom: 1.8rem;
+            text-align: center;
             line-height: 1.4;
         }}
         /* Customize Streamlit text input */
@@ -78,22 +79,37 @@ if not st.session_state.authenticated:
             border-color: rgba(167, 139, 250, 0.45) !important;
             box-shadow: 0 0 10px rgba(167, 139, 250, 0.1) !important;
         }}
+        /* Style form submit button */
+        div[data-testid="stFormSubmitButton"] button {{
+            background: linear-gradient(135deg, #60a5fa 0%, #8b5cf6 100%) !important;
+            border: none !important;
+            color: white !important;
+            border-radius: 12px !important;
+            padding: 0.65rem 1.2rem !important;
+            font-size: 0.95rem !important;
+            font-weight: 600 !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(96, 165, 250, 0.2) !important;
+            cursor: pointer !important;
+        }}
+        div[data-testid="stFormSubmitButton"] button:hover {{
+            transform: translateY(-2px) !important;
+            box-shadow: 0 6px 20px rgba(96, 165, 250, 0.35) !important;
+            filter: brightness(1.1) !important;
+        }}
         </style>
     """)
 
-    st.markdown(
-        """
-        <div class="login-card">
-            <div class="login-title">🏛️ Census AI</div>
-            <div class="login-desc">Please enter the access code to unlock the database querying interface.</div>
-        </div>
-    """,
-        unsafe_allow_html=True,
-    )
-
-    _, col, _ = st.columns([1, 2, 1])
+    _, col, _ = st.columns([1, 4, 1])
     # Wrap input and submit inside a form to allow enter key submission
     with col, st.form("login_form", border=False):
+        st.markdown(
+            """
+            <div class="login-title">🏛️ Census AI</div>
+            <div class="login-desc">Please enter the access code to unlock the database querying interface.</div>
+            """,
+            unsafe_allow_html=True,
+        )
         password = st.text_input(
             "Access Code",
             type="password",
