@@ -67,6 +67,28 @@ TEST_CASES_TEMPLATES = [
             'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
             "WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'"
         ),
+    },
+    {
+        "question": "How many families have incomes below the poverty level in Autauga County, Alabama in 2019?",
+        "query_template": (
+            'SELECT SUM(t."B17010e2") as poverty_families '
+            'FROM "{db}"."{schema}"."2019_CBG_B17" t '
+            'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
+            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
+            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "WHERE f.STATE = 'AL' AND f.COUNTY = 'Autauga County'"
+        ),
+    },
+    {
+        "question": "What is the average median housing value in Autauga County, Alabama in 2019?",
+        "query_template": (
+            'SELECT AVG(t."B25077e1") as avg_median_housing_value '
+            'FROM "{db}"."{schema}"."2019_CBG_B25" t '
+            'JOIN "{db}"."{schema}"."2019_METADATA_CBG_FIPS_CODES" f '
+            'ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS '
+            'AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS '
+            "WHERE f.STATE = 'AL' AND f.COUNTY = 'Autauga County'"
+        ),
     }
 ]
 
@@ -108,12 +130,16 @@ def main() -> None:
             val = formatted_result["rows"][0][0] if formatted_result["rows"] and formatted_result["rows"][0] else "N/A"
             if "population" in case["question"].lower():
                 explanation = f"The total population of Colbert County, Alabama in 2019 was {val}."
+            elif "poverty" in case["question"].lower():
+                explanation = f"There were {val} families below the poverty level in Autauga County, Alabama in 2019."
             elif "income" in case["question"].lower():
                 explanation = f"The average median household income across block groups in Travis County, Texas in 2019 was ${float(val):,.2f}."
             elif "spanish" in case["question"].lower():
                 explanation = f"There were {val} Spanish-speaking households in Colbert County, Alabama in 2019."
             elif "snap" in case["question"].lower():
                 explanation = f"The total number of households receiving SNAP in Travis County, Texas in 2019 was {val}."
+            elif "housing value" in case["question"].lower():
+                explanation = f"The average median housing value in Autauga County, Alabama in 2019 was ${float(val):,.2f}."
             else:
                 explanation = f"The percentage of workers commuting by public transportation in Travis County, Texas in 2019 was {float(val):.2f}%."
 
