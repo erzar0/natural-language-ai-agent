@@ -106,6 +106,32 @@ def test_question_with_context_includes_prior_turns() -> None:
     assert "Current question: and for 2020?" in prompt
 
 
+def test_question_with_context_includes_retry_feedback() -> None:
+    """A retry turn carries the failure details to correct the query plan."""
+    state = _make_state(
+        messages=[HumanMessage(content="population of Texas?")],
+        retry_count=1,
+        plan=QueryPlan(
+            goal="Get population of Texas",
+            target_tables=["2019_CBG_B01"],
+            relevant_columns=["B01001e1"],
+            year=2019,
+        ),
+        result=QueryAgentResult(
+            success=False,
+            generated_sql="SELECT sum(B01001e1) FROM B01",
+            error_message="Table B01 not found",
+            explanation="Query failed.",
+        ),
+        verification=Verification(verified=False, reason="Incorrect table used"),
+    )
+    prompt = _question_with_context(state)
+    assert "⚠️ PREVIOUS ATTEMPT FAILED" in prompt
+    assert "Previous Plan Goal: Get population of Texas" in prompt
+    assert "Target Tables proposed: 2019_CBG_B01" in prompt
+    assert "Snowflake Execution Error: Table B01 not found" in prompt
+
+
 def test_route_success_goes_to_verifier() -> None:
     """A successful result is sent to the verifier for review."""
     state = _make_state(result=_make_result(success=True), retry_count=1)
