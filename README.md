@@ -7,6 +7,7 @@ US population, grounded in the **SafeGraph US Open Census Data** dataset.
 > [`REFLECTION.md`](REFLECTION.md) for the architectural write-up, tradeoffs, and
 > known limitations.
 
+[website](example.png)
 ---
 
 ## Architecture
