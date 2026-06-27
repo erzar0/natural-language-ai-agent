@@ -97,10 +97,11 @@ class QueryPlan(BaseModel):
 
 
 planner_agent: Agent[SnowflakeService, QueryPlan] = Agent(
-    "google:gemini-flash-lite-latest",
+    None,
     deps_type=SnowflakeService,
     output_type=QueryPlan,
     system_prompt=_load_planner_prompt(),
+    defer_model_check=True,
 )
 
 # Register tools — must be imported after agent is defined

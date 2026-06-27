@@ -42,6 +42,7 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import threading
 from typing import Annotated, Literal
 
 from langchain_core.messages import AnyMessage, HumanMessage
@@ -109,7 +110,11 @@ async def planner_node(state: AgentState) -> dict:
     )
     logger.info("Planner node — question: %.120s", user_question)
 
-    run = await planner_agent.run(user_question, deps=state.snowflake)
+    run = await planner_agent.run(
+        user_question,
+        deps=state.snowflake,
+        model="google:gemini-flash-lite-latest",
+    )
     plan: QueryPlan = run.output  # pyrefly: ignore
     logger.info(
         "Planner node — produced plan: tables=%s", plan.target_tables
@@ -130,7 +135,11 @@ async def query_node(state: AgentState) -> dict:
     plan_message = build_plan_message(state.plan)
     logger.info("Query node — executing plan for goal: %.120s", state.plan.goal)
 
-    run = await query_agent.run(plan_message, deps=state.snowflake)
+    run = await query_agent.run(
+        plan_message,
+        deps=state.snowflake,
+        model="google:gemini-flash-lite-latest",
+    )
     result: QueryAgentResult = run.output  # pyrefly: ignore
     logger.info(
         "Query node — success=%s retries_used=%d", result.success, state.retry_count
@@ -179,12 +188,34 @@ graph = _builder.compile()
 
 
 
+class _LoopContainer:
+    loop: asyncio.AbstractEventLoop | None = None
+    thread: threading.Thread | None = None
+
+
+_container = _LoopContainer()
+
+
+def _get_persistent_loop() -> asyncio.AbstractEventLoop:
+    if _container.loop is None:
+        _container.loop = asyncio.new_event_loop()
+        _container.thread = threading.Thread(
+            target=_container.loop.run_forever,
+            name="ai_agent_asyncio_loop",
+            daemon=True,
+        )
+        _container.thread.start()
+    return _container.loop
+
+
 def run_graph(state: AgentState) -> AgentState:
     """Synchronous wrapper around :func:`graph.ainvoke`.
 
     Suitable for use in Streamlit callbacks and CLI scripts that run in a
-    synchronous context.  Uses :func:`asyncio.run` so it must not be called
-    from within an already-running event loop.
+    synchronous context. Runs on a persistent background thread event loop
+    to prevent closing TCP connections between runs.
     """
-    raw: dict = asyncio.run(graph.ainvoke(state))  # pyrefly: ignore
+    loop = _get_persistent_loop()
+    future = asyncio.run_coroutine_threadsafe(graph.ainvoke(state), loop)
+    raw: dict = future.result()  # pyrefly: ignore
     return AgentState.model_validate(raw)

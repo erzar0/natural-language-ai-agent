@@ -54,7 +54,7 @@ VERDICT: DIFFERENT
 """
     messages = [{"role": "user", "content": prompt}]
     response = await acompletion(
-        model="vertex_ai/gemini-flash-lite-latest",
+        model="gemini/gemini-flash-lite-latest",
         messages=messages,
         temperature=0.0,
     )
@@ -82,7 +82,7 @@ VERDICT: DIFFERENT
 """
     messages = [{"role": "user", "content": prompt}]
     response = await acompletion(
-        model="vertex_ai/gemini-flash-lite-latest",
+        model="gemini/gemini-flash-lite-latest",
         messages=messages,
         temperature=0.0,
     )

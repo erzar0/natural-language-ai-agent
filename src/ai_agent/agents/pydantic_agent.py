@@ -1,3 +1,6 @@
+from functools import lru_cache
+from pathlib import Path
+
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 
@@ -17,9 +20,6 @@ class AgentResult(BaseModel):
     )
 
 
-from functools import lru_cache
-from pathlib import Path
-
 _PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
 
 
@@ -32,9 +32,10 @@ def _load_pydantic_prompt() -> str:
 
 # Initialize PydanticAI agent
 pydantic_agent = Agent(
-    "google:gemini-flash-lite-latest",
+    None,
     output_type=AgentResult,
     system_prompt=_load_pydantic_prompt(),
+    defer_model_check=True,
 )
 
 # Register tools — must be imported after agent is defined
