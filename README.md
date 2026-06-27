@@ -3,7 +3,7 @@
 An interactive, web-based chat agent that answers natural-language questions about the
 US population, grounded in the **SafeGraph US Open Census Data** dataset.
 
-[website](example.png)
+![website](example.png)
 ---
 
 ## Architecture
