@@ -68,8 +68,8 @@ makes each stage independently testable.
   │     (read-only SELECT)│              │ • Output:             │
   │ • Output: QueryResult │              │   Verification        │
   └──────────┬────────────┘              └───────────────────────┘
-              │
-              ▼
+             │
+             ▼
   ┌───────────────────────┐
   │   Snowflake Service   │
   │   (US Census Data)    │
@@ -134,8 +134,7 @@ final_score = 0.4 · BM25(normalized) + 0.6 · cosine(arctic-embed)
   noise.
 - **Embeddings** (`Snowflake/snowflake-arctic-embed-l-v2.0`, pre-computed offline) add
   semantic recall for paraphrases.
-- It **degrades gracefully** to BM25-only if the embedding cache or
-  `sentence-transformers` is unavailable.
+- It **degrades gracefully** to BM25-only if the embedding cache is unavailable.
 
 This keeps the planner's tool calls fast (no Snowflake round-trip for column discovery)
 and grounded in the real schema.
@@ -146,14 +145,14 @@ and grounded in the real schema.
 |---|---|
 | Orchestration | **LangGraph** (stateful graph, retry loop) |
 | Agents / structured output | **PydanticAI** |
-| LLM | **Gemini Flash Lite** (`google:gemini-flash-lite-latest`) via PydanticAI / LiteLLM — fast, cheap, good enough for plan + SQL |
+| LLM | **Gemini Flash Lite** (`google:gemini-flash-lite-latest`) via PydanticAI / LiteLLM — fast, cheap, good enough for plan + SQL; can be of course replaced by more suitable models e.g. [Snowflake Arctic-Text2SQL-R2](https://www.snowflake.com/en/blog/engineering/enterprise-text-to-sql-arctic-r2/) |
 | Data warehouse | **Snowflake** (US Open Census Marketplace dataset) |
 | Retrieval | `rank-bm25` + `sentence-transformers` (arctic-embed) |
 | Web UI | **Streamlit** (chat interface, live thinking log) |
 | Config | `pydantic-settings` + `.env` |
 | Tooling | `uv`, `ruff`, `pyrefly`, `pytest` |
 | Deploy | **Docker** → **GCP Cloud Run**, provisioned with **Terraform** |
-| Observability | optional **LangSmith** tracing |
+| Observability | optional **LangSmith** tracing (TODO) |
 
 ---
 
@@ -188,7 +187,7 @@ docs/
 └── embeddings/            # Pre-built embedding caches (.npy, git-ignored — regenerate locally)
 
 infra/                     # Terraform: Cloud Run, Artifact Registry, Secret Manager
-scripts/                   # build_embeddings.py, deploy.sh, data-gen / gold-standard helpers
+scripts/                   # build_embeddings.py, deploy.sh, data-gen, helpers...
 Dockerfile                 # Container image for Cloud Run
 ```
 
@@ -220,7 +219,7 @@ cp .env.example .env
 Fill in `.env`:
 
 ```ini
-SNOWFLAKE_ACCOUNT=...        # account identifier
+SNOWFLAKE_ACCOUNT=...
 SNOWFLAKE_USER=...
 SNOWFLAKE_PASSWORD=...
 SNOWFLAKE_WAREHOUSE=...      # e.g. COMPUTE_WH
@@ -229,7 +228,7 @@ SNOWFLAKE_SCHEMA=PUBLIC
 GEMINI_API_KEY=...
 
 # Optional tracing
-LANGSMITH_TRACING=false
+LANGSMITH_TRACING=false (TODO)
 ```
 
 ### 3. (Optional) Build the embedding cache
@@ -274,8 +273,8 @@ uv run pyrefly check src/
   dependencies: graph routing / retry decisions, the read-only SQL guardrail, plan
   serialization, and the hybrid search index (relevance + ranking). These run in
   seconds and gate every change.
-- **Integration tests** run the full graph against live Snowflake and grade the result
-  with an **LLM-as-a-judge** against a set of hand-written gold-standard
+- **Integration tests** run the full agent state machine against live Snowflake and grade the result
+  with an **LLM-as-a-judge** against a set of (llm generated and data backed) gold-standard
   question / SQL / answer triples — judging *semantic* SQL equivalence and *factual*
   answer equivalence, not brittle string matches. They skip automatically when
   credentials are absent, so the unit suite stays runnable anywhere (including CI
