@@ -4,7 +4,7 @@ This document visualizes and explains the relational structure, primary join key
 
 ## Entity-Relationship & Dependency Graph
 
-![SafeGraph Open Census Dataset Table Relationships](docs/tables_relationships.png)
+![SafeGraph Open Census Dataset Table Relationships](tables_relationships.png)
 
 ---
 
