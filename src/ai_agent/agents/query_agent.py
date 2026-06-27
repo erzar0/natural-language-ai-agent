@@ -53,7 +53,7 @@ class QueryAgentResult(BaseModel):
 
 
 query_agent: Agent[SnowflakeService, QueryAgentResult] = Agent(
-    "google-cloud:gemini-flash-lite-latest",
+    "google:gemini-flash-lite-latest",
     deps_type=SnowflakeService,
     output_type=QueryAgentResult,
     system_prompt=_load_query_prompt(),

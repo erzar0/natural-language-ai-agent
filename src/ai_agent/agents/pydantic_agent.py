@@ -32,7 +32,7 @@ def _load_pydantic_prompt() -> str:
 
 # Initialize PydanticAI agent
 pydantic_agent = Agent(
-    "google-cloud:gemini-flash-lite-latest",
+    "google:gemini-flash-lite-latest",
     output_type=AgentResult,
     system_prompt=_load_pydantic_prompt(),
 )

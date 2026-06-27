@@ -97,7 +97,7 @@ class QueryPlan(BaseModel):
 
 
 planner_agent: Agent[SnowflakeService, QueryPlan] = Agent(
-    "google-cloud:gemini-flash-lite-latest",
+    "google:gemini-flash-lite-latest",
     deps_type=SnowflakeService,
     output_type=QueryPlan,
     system_prompt=_load_planner_prompt(),
