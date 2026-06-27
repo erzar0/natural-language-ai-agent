@@ -24,7 +24,98 @@ _FONT_URL = (
     "&display=swap"
 )
 
+# Authentication Barrier
+if "authenticated" not in st.session_state:
+    st.session_state.authenticated = False
+
+if not st.session_state.authenticated:
+    st.html(f"""
+        <link href="https://fonts.googleapis.com" rel="preconnect">
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link href="{_FONT_URL}" rel="stylesheet">
+        <style>
+        html, body, [data-testid="stAppViewContainer"] {{
+            background-color: #0b0f19 !important;
+            background-image: radial-gradient(at 0% 0%, rgba(96, 165, 250, 0.04) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(167, 139, 250, 0.04) 0px, transparent 50%) !important;
+            font-family: 'Outfit', sans-serif !important;
+        }}
+        .login-card {{
+            max-width: 440px;
+            margin: 140px auto 0;
+            padding: 2.5rem;
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+            backdrop-filter: blur(20px);
+            text-align: center;
+        }}
+        .login-title {{
+            font-size: 2.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #60A5FA 0%, #C084FC 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            filter: drop-shadow(0 2px 8px rgba(96, 165, 250, 0.15));
+        }}
+        .login-desc {{
+            font-size: 0.95rem;
+            color: #94A3B8;
+            margin-bottom: 1.8rem;
+            line-height: 1.4;
+        }}
+        /* Customize Streamlit text input */
+        div[data-testid="stTextInput"] input {{
+            background-color: rgba(15, 23, 42, 0.7) !important;
+            border: 1px solid rgba(96, 165, 250, 0.2) !important;
+            border-radius: 12px !important;
+            color: white !important;
+            padding: 0.6rem 1rem !important;
+        }}
+        div[data-testid="stTextInput"] input:focus {{
+            border-color: rgba(167, 139, 250, 0.45) !important;
+            box-shadow: 0 0 10px rgba(167, 139, 250, 0.1) !important;
+        }}
+        </style>
+    """)
+
+    st.markdown(
+        """
+        <div class="login-card">
+            <div class="login-title">🏛️ Census AI</div>
+            <div class="login-desc">Please enter the access code to unlock the database querying interface.</div>
+        </div>
+    """,
+        unsafe_allow_html=True,
+    )
+
+    _, col, _ = st.columns([1, 2, 1])
+    # Wrap input and submit inside a form to allow enter key submission
+    with col, st.form("login_form", border=False):
+        password = st.text_input(
+            "Access Code",
+            type="password",
+            placeholder="Enter password...",
+            label_visibility="collapsed",
+        )
+        submit = st.form_submit_button(
+            "Unlock Database Access", use_container_width=True
+        )
+        if submit:
+            if (
+                password
+                == "262c8a01b69a079f8b9c872d445fd8636fc681e38f4c0ab19cd92abea4cb5d7e"
+            ):
+                st.session_state.authenticated = True
+                st.rerun()
+            else:
+                st.error("Incorrect password. Please try again.")
+    st.stop()
+
 st.html(f"""
+
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <link href="{_FONT_URL}" rel="stylesheet">

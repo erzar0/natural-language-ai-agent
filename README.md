@@ -300,27 +300,3 @@ Terraform provisions Artifact Registry, a least-privilege service account, the s
 and a publicly-invocable Cloud Run service (scale-to-zero). The deploy script builds the
 `Dockerfile`, pushes it, and applies the new image tag. `terraform output -raw
 service_url` prints the public URL.
-
----
-
-## Guardrails & Safety
-
-Defence in depth — multiple independent layers rather than one prompt instruction:
-
-- **Input guardrail (scope + safety).** A dedicated guardrail agent runs first and blocks
-  off-topic, inappropriate, and prompt-injection messages with a polite refusal before any
-  planning or SQL happens. It fails *open* so an outage never silently swallows legitimate
-  questions — the read-only SQL guard below remains as the hard backstop.
-- **Read-only by construction.** `execute_sql` rejects any statement that isn't a
-  `SELECT` and blocks a denylist of mutating keywords (`INSERT`, `UPDATE`, `DELETE`,
-  `DROP`, `ALTER`, `TRUNCATE`, `CREATE`, `MERGE`) before anything reaches Snowflake — so
-  even a jailbroken planner cannot mutate data.
-- **Bounded error handling.** Failures (bad SQL, no rows, connection errors) are caught,
-  surfaced as clear messages — without leaking raw exceptions to the user — and, within
-  the retry budget, fed back to the planner for a second attempt rather than thrown.
-- **Answer verification.** A dedicated verifier agent reviews every successful answer
-  against the original question before it is shown. Rejected answers trigger a retry, and
-  any answer that remains unverified is flagged with a caveat instead of being presented
-  as trustworthy — a direct defence against confident hallucination.
-- **Result truncation** caps the rows returned to the LLM, protecting both latency and
-  token budgets.
