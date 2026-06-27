@@ -1,145 +1,180 @@
+from pathlib import Path
+
 import streamlit as st
 
-# Set page config
+from ai_agent.agents.query_agent import query_agent
+from ai_agent.services.snowflake import SnowflakeService
+
+# Set page configurations
 st.set_page_config(
-    page_title="AI Agent Portal",
+    page_title="SafeGraph Open Census AI Assistant",
     page_icon="❄️",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-# Custom styling
+# Premium UI styling
 st.markdown(
     """
     <style>
     .main-title {
-        font-size: 3rem;
+        font-size: 2.8rem;
         font-weight: 800;
-        background: linear-gradient(90deg, #00F2FE 0%, #4FACFE 100%);
+        background: linear-gradient(135deg, #00F2FE 0%, #4FACFE 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        margin-bottom: 0.5rem;
+        margin-bottom: 0.2rem;
     }
     .subtitle {
-        font-size: 1.25rem;
+        font-size: 1.1rem;
         color: #94A3B8;
-        margin-bottom: 2rem;
+        margin-bottom: 1.8rem;
     }
-    .card {
-        background-color: #1E293B;
+    .glass-card {
+        background: rgba(30, 41, 59, 0.4);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
         padding: 1.5rem;
-        border-radius: 0.75rem;
-        border: 1px solid #334155;
-        margin-bottom: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    .chat-bubble {
+        padding: 1rem;
+        border-radius: 8px;
+        margin-bottom: 0.8rem;
+        line-height: 1.5;
     }
     </style>
 """,
     unsafe_allow_html=True,
 )
 
-# Header
-st.markdown('<div class="main-title">AI Agent</div>', unsafe_allow_html=True)
-st.markdown(
-    '<div class="subtitle">Production-Ready Python AI Skeleton App</div>',
-    unsafe_allow_html=True,
-)
-
 # Sidebar
 with st.sidebar:
-    st.header("Navigation")
+    st.markdown("## ❄️ Snowflake Census Assistant")
     page = st.radio(
-        "Select Demo Page",
-        [
-            "Dashboard & System Info",
-            "LangGraph Agent (Stateful)",
-            "PydanticAI (Structured Output)",
-            "E2B Sandboxed Interpreter",
-        ],
+        "Navigation", ["❄️ Census Agent Chat", "📊 Database Schema & Index"]
     )
-
     st.divider()
-    st.markdown("### Technologies")
-    st.markdown("- Python 3.14")
-    st.markdown("- Streamlit")
-    st.markdown("- LangGraph")
-    st.markdown("- Pydantic AI")
-    st.markdown("- LiteLLM")
-
+    st.markdown("### Powered By")
+    st.markdown("- **Python 3.14.0**")
+    st.markdown("- **PydanticAI v2**")
+    st.markdown("- **LangGraph / LiteLLM**")
+    st.markdown("- **Snowflake Cloud Warehouse**")
 
 # Page Routing
-if page == "Dashboard & System Info":
-    st.subheader("System Dashboard")
-    col1, col2, col3 = st.columns(3)
-
-    with col1:
-        st.metric(label="Python Version", value="3.14.0")
-    with col2:
-        st.metric(label="Agent Status", value="Ready")
-    with col3:
-        st.metric(label="Framework", value="Streamlit")
-
+if page == "❄️ Census Agent Chat":
     st.markdown(
-        """
-    ### Ready to Develop
-    You can inspect the codebase:
-    - Configuration is managed via [config.py](file:///home/kyre/repos/ai_agent/src/ai_agent/config.py)
-    - Agent graph workflows are in [graph.py](file:///home/kyre/repos/ai_agent/src/ai_agent/agents/graph.py)
-    - Structured AI outputs are in [pydantic_agent.py](file:///home/kyre/repos/ai_agent/src/ai_agent/agents/pydantic_agent.py)
-    """
+        '<div class="main-title">Census AI Chat Assistant</div>',
+        unsafe_allow_html=True,
+    )
+    st.markdown(
+        '<div class="subtitle">Ask natural language questions about '
+        "US population, demographics, poverty, and commuting patterns.</div>",
+        unsafe_allow_html=True,
     )
 
-elif page == "LangGraph Agent (Stateful)":
-    st.subheader("Stateful Agent Demo (LangGraph)")
-    st.write(
-        "Interact with the LangGraph state machine workflow. "
-        "This skeleton traces state transitions."
+    # Initialize chat history
+    if "messages" not in st.session_state:
+        st.session_state.messages = []
+    if "pydantic_ai_history" not in st.session_state:
+        st.session_state.pydantic_ai_history = []
+
+    # Display chat history
+    for msg in st.session_state.messages:
+        with st.chat_message(msg["role"]):
+            st.markdown(msg["content"])
+            if msg.get("sql"):
+                with st.expander("🔍 View Generated SQL Query"):
+                    st.code(msg["sql"], language="sql")
+
+    # User Input
+    input_placeholder = (
+        "Ask about US Census data (e.g. poverty rate "
+        "in Colbert County, AL in 2019)..."
     )
-
-    prompt = st.text_input("Enter message for LangGraph:", "Hello!")
-    if st.button("Run Graph Workflow"):
-        from ai_agent.agents.graph import graph
-
-        with st.spinner("Executing state transition..."):
-            initial_state = {
-                "messages": [{"role": "user", "content": prompt}],
-                "context": {},
-            }
-            result = graph.invoke(initial_state)
-            st.success("Graph execution complete!")
-            st.write("#### Output Messages:")
-            for msg in result["messages"]:
-                st.json(msg)
-
-elif page == "PydanticAI (Structured Output)":
-    st.subheader("Structured Output Agent (PydanticAI)")
-    st.write(
-        "Demonstrates validating and structuring LLM outputs using Pydantic schemas."
-    )
-
-    user_id = st.text_input("User ID for Tool Call:", "user_12345")
-    if st.button("Run PydanticAI Agent"):
-        from ai_agent.agents.pydantic_agent import get_user_status
-
-        st.warning(
-            "Running this requires a configured OPENAI_API_KEY. "
-            "Running skeleton tool logic mock instead..."
+    if user_prompt := st.chat_input(input_placeholder):
+        # Display user message
+        with st.chat_message("user"):
+            st.markdown(user_prompt)
+        st.session_state.messages.append(
+            {"role": "user", "content": user_prompt}
         )
-        # Since API key might not be set, we show how the tool resolves
-        from typing import Any, cast
 
-        status = get_user_status(cast(Any, None), user_id)
-        st.write(f"Tool execution returned: `{status}`")
+        # Generate response
+        with (
+            st.chat_message("assistant"),
+            st.spinner("Analyzing schema and executing query..."),
+        ):
+            try:
+                # Run Snowflake service context
+                with SnowflakeService() as service:
+                    result = query_agent.run_sync(
+                        user_prompt,
+                        deps=service,
+                        message_history=st.session_state.pydantic_ai_history,
+                    )
+                    # Save model history
+                    st.session_state.pydantic_ai_history = result.new_messages()
 
-elif page == "E2B Sandboxed Interpreter":
-    st.subheader("Sandboxed Code Interpreter (E2B)")
-    st.write(
-        "Safely execute python code dynamically inside an isolated container sandbox."
+                    agent_data = result.data
+                    if agent_data.success:
+                        st.markdown(agent_data.explanation)
+                        if agent_data.generated_sql:
+                            with st.expander("🔍 View Generated SQL Query"):
+                                st.code(agent_data.generated_sql, language="sql")
+
+                        st.session_state.messages.append(
+                            {
+                                "role": "assistant",
+                                "content": agent_data.explanation,
+                                "sql": agent_data.generated_sql,
+                            }
+                        )
+                    else:
+                        explanation = (
+                            agent_data.explanation or "Failed to resolve query."
+                        )
+                        st.error(explanation)
+                        st.session_state.messages.append(
+                            {"role": "assistant", "content": f"Error: {explanation}"}
+                        )
+            except Exception as e:
+                error_msg = f"Unable to complete request. Error: {e}"
+                st.error(error_msg)
+                st.session_state.messages.append(
+                    {"role": "assistant", "content": error_msg}
+                )
+
+elif page == "📊 Database Schema & Index":
+    st.markdown(
+        '<div class="main-title">Census Database Index</div>',
+        unsafe_allow_html=True,
+    )
+    st.markdown(
+        '<div class="subtitle">Discovered Snowflake schemas, table '
+        "justifications, and naming rules.</div>",
+        unsafe_allow_html=True,
     )
 
-    code_to_run = st.text_area(
-        "Python Code to Run:",
-        "print('Hello from E2B Sandbox!')\nimport math\nprint(math.pi)",
+    tab1, tab2 = st.tabs(
+        ["📚 Naming Rules & Codes", "📂 Tables & Justifications"]
     )
-    if st.button("Execute Code"):
-        st.info("E2B requires a valid E2B_API_KEY in your environment.")
-        st.code(code_to_run, language="python")
+
+    with tab1:
+        st.markdown("### Naming Convention Reference")
+        # Load naming conventions dynamically if present
+        naming_path = Path("example_data/naming_convention.md")
+        if naming_path.exists():
+            with naming_path.open(encoding="utf-8") as f:
+                st.markdown(f.read())
+        else:
+            st.info("naming_convention.md file not found.")
+
+    with tab2:
+        st.markdown("### Tables & Justifications Reference")
+        just_path = Path("example_data/tables_justification.md")
+        if just_path.exists():
+            with just_path.open(encoding="utf-8") as f:
+                st.markdown(f.read())
+        else:
+            st.info("tables_justification.md file not found.")

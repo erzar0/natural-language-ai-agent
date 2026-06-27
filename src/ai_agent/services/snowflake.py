@@ -287,6 +287,35 @@ class SnowflakeService:
             self.read_table, table_name, database, schema, limit
         )
 
+    def execute_query(
+        self,
+        query: str,
+    ) -> tuple[list[str], list[tuple[object, ...]]]:
+        """Execute an arbitrary SQL query on Snowflake.
+
+        Args:
+            query: The SQL query statement to run.
+
+        Returns:
+            A tuple of (column_names, rows).
+        """
+        cur = self._cursor()
+        try:
+            logger.info("Executing custom SQL query: %s", query)
+            cur.execute(query)
+            columns = [col[0] for col in (cur.description or [])]
+            rows = cur.fetchall()
+            return columns, rows
+        finally:
+            cur.close()
+
+    async def aexecute_query(
+        self,
+        query: str,
+    ) -> tuple[list[str], list[tuple[object, ...]]]:
+        """Async variant of :meth:`execute_query`."""
+        return await asyncio.to_thread(self.execute_query, query)
+
     async def __aenter__(self) -> SnowflakeService:
         await self.aconnect()
         return self

@@ -348,6 +348,42 @@ class TestSnowflakeServiceAsync:
         assert len(rows) == 2
 
     @patch("ai_agent.services.snowflake.snowflake.connector.connect")
+    def test_execute_query(self, mock_connect: MagicMock) -> None:
+        """execute_query executes arbitrary SQL query and returns results."""
+        mock_cursor = MagicMock()
+        mock_cursor.description = [("COUNT",)]
+        mock_cursor.fetchall.return_value = [(42,)]
+        mock_conn = MagicMock()
+        mock_conn.is_closed.return_value = False
+        mock_conn.cursor.return_value = mock_cursor
+        mock_connect.return_value = mock_conn
+
+        svc = self._make_service()
+        columns, rows = svc.execute_query("SELECT COUNT(*) FROM USERS")
+
+        assert columns == ["COUNT"]
+        assert rows == [(42,)]
+        mock_cursor.execute.assert_called_once_with("SELECT COUNT(*) FROM USERS")
+
+    @patch("ai_agent.services.snowflake.snowflake.connector.connect")
+    async def test_aexecute_query(self, mock_connect: MagicMock) -> None:
+        """aexecute_query executes arbitrary SQL query asynchronously."""
+        mock_cursor = MagicMock()
+        mock_cursor.description = [("VAL",)]
+        mock_cursor.fetchall.return_value = [("test",)]
+        mock_conn = MagicMock()
+        mock_conn.is_closed.return_value = False
+        mock_conn.cursor.return_value = mock_cursor
+        mock_connect.return_value = mock_conn
+
+        svc = self._make_service()
+        columns, rows = await svc.aexecute_query("SELECT 'test'")
+
+        assert columns == ["VAL"]
+        assert rows == [("test",)]
+        mock_cursor.execute.assert_called_once_with("SELECT 'test'")
+
+    @patch("ai_agent.services.snowflake.snowflake.connector.connect")
     async def test_async_context_manager(self, mock_connect: MagicMock) -> None:
         """Service supports async with protocol."""
         mock_conn = MagicMock()
