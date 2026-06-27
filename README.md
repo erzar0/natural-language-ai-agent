@@ -3,10 +3,6 @@
 An interactive, web-based chat agent that answers natural-language questions about the
 US population, grounded in the **SafeGraph US Open Census Data** dataset.
 
-> Built for the Snowflake Applied AI candidate assignment. See
-> [`REFLECTION.md`](REFLECTION.md) for the architectural write-up, tradeoffs, and
-> known limitations.
-
 [website](example.png)
 ---
 
