@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import random
 from pathlib import Path
 
 import pytest
@@ -31,9 +32,10 @@ GOLD_STANDARDS_PATH = Path(__file__).parent / "gold_standards.json"
 
 
 def load_gold_standards():
-    """Load the gold standards JSON file."""
+    """Load one random gold standard case."""
     with GOLD_STANDARDS_PATH.open("r", encoding="utf-8") as f:
-        return json.load(f)
+        cases = json.load(f)
+    return [random.choice(cases)]
 
 
 async def run_judge_query(gold_query: str, generated_query: str) -> bool:

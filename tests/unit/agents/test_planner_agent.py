@@ -22,42 +22,39 @@ def _make_ctx() -> RunContext[SnowflakeService]:
     return RunContext(deps=mock_service, model=MagicMock(), usage=MagicMock())
 
 
-# ---------------------------------------------------------------------------
-# Planner tools
-# ---------------------------------------------------------------------------
-
-
-@pytest.mark.asyncio
-async def test_search_column_descriptions_success() -> None:
-    """search_column_descriptions returns formatted table/field info."""
+def test_search_column_descriptions_returns_results() -> None:
+    """search_column_descriptions returns table and column info from local index."""
     ctx = _make_ctx()
-    ctx.deps.aexecute_query = AsyncMock(
-        return_value=(
-            [
-                "TABLE_ID",
-                "TABLE_TITLE",
-                "FIELD_LEVEL_1",
-                "FIELD_LEVEL_2",
-                "FIELD_LEVEL_3",
-                "FIELD_LEVEL_4",
-            ],
-            [("B17001", "Poverty Status by Sex", "Estimate", "Total:", None, None)],
-        )
-    )
-
-    result = await search_column_descriptions(ctx, 2019, "poverty")
-    assert "B17001" in result
-    assert "Poverty Status by Sex" in result
+    result = search_column_descriptions(ctx, 2019, "poverty")
+    assert "2019_CBG_B17" in result
+    assert "B17" in result  # some poverty column present
 
 
-@pytest.mark.asyncio
-async def test_search_column_descriptions_no_results() -> None:
-    """search_column_descriptions returns a meaningful message when nothing found."""
+def test_search_column_descriptions_no_results() -> None:
+    """search_column_descriptions returns a meaningful message for unknown term."""
     ctx = _make_ctx()
-    ctx.deps.aexecute_query = AsyncMock(return_value=([], []))
+    result = search_column_descriptions(ctx, 2019, "xyzzy_no_match_ever")
+    assert "No columns found" in result
 
-    result = await search_column_descriptions(ctx, 2019, "nonexistent_xyz")
-    assert "No metadata found" in result
+
+def test_search_column_descriptions_columns_are_snowflake_format() -> None:
+    """Column IDs returned use lowercase type indicator (e not E)."""
+    ctx = _make_ctx()
+    result = search_column_descriptions(ctx, 2019, "median household income")
+    # B19013e1 should appear (lowercase 'e'), not B19013E1
+    assert "B19013e1" in result
+
+
+def test_search_column_descriptions_skips_margin_of_error() -> None:
+    """Margin-of-error columns (m suffix) must not appear in results."""
+    ctx = _make_ctx()
+    result = search_column_descriptions(ctx, 2019, "median household income")
+    # None of the returned column IDs should end with an 'm' type indicator
+    for line in result.splitlines():
+        if "Column:" in line:
+            col = line.split("Column:")[1].split("|")[0].strip()
+            type_letter = col[len(col.rstrip("0123456789")) - 1]
+            assert type_letter != "m", f"Margin-of-error column found: {col}"
 
 
 @pytest.mark.asyncio
@@ -85,11 +82,6 @@ async def test_search_fips_codes_no_results() -> None:
 
     result = await search_fips_codes(ctx, 2019, "Neverland")
     assert "No FIPS codes found" in result
-
-
-# ---------------------------------------------------------------------------
-# build_plan_message helper
-# ---------------------------------------------------------------------------
 
 
 def test_build_plan_message_contains_all_fields() -> None:
@@ -121,11 +113,6 @@ def test_build_plan_message_optional_fields_default() -> None:
 
     msg = build_plan_message(plan)
     assert "none" in msg.lower()
-
-
-# ---------------------------------------------------------------------------
-# SQL agent tool (smoke tests kept from previous suite)
-# ---------------------------------------------------------------------------
 
 
 @pytest.mark.asyncio

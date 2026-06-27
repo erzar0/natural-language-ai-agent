@@ -32,15 +32,16 @@ Two different rules apply depending on the column type:
 
 ## Standard Geographic Join Pattern
 
-For any county/state filter, always use this exact join pattern:
+**CRITICAL — Row multiplication warning**: `METADATA_CBG_FIPS_CODES` has one row per *county*. If you join only on `STATE_FIPS`, every CBG row will match every county in that state (e.g. 254 counties in Texas → 254x inflation). You MUST always include BOTH conditions in the ON clause, even for state-level queries.
 
 ```sql
 SELECT ...
 FROM "[Year]_CBG_[Prefix]" t
 JOIN "[Year]_METADATA_CBG_FIPS_CODES" f
   ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS
- AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS
-WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'
+ AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS   -- ALWAYS include this
+WHERE f.STATE = 'TX'                                           -- state-level: no COUNTY filter
+  -- AND f.COUNTY = 'Travis County'                           -- county-level: add this
 ```
 
 Note: `STATE`, `STATE_FIPS`, `COUNTY_FIPS`, `COUNTY` are all unquoted (uppercase). Only census variable columns like `t."B19013e1"` are quoted.
@@ -49,7 +50,7 @@ Note: `STATE`, `STATE_FIPS`, `COUNTY_FIPS`, `COUNTY` are all unquoted (uppercase
 
 1. ONLY SELECT statements are allowed. NEVER run destructive commands.
 2. Always use `LIMIT 100` or aggregate (`SUM`, `AVG`, `COUNT`) to prevent full scans.
-3. Always use the standard geographic join pattern above when a location filter is required.
+3. Always JOIN on BOTH `STATE_FIPS` AND `COUNTY_FIPS` — never on STATE_FIPS alone.
 4. If a query cannot be answered, explain why. Do not invent column names.
 5. ALWAYS double-quote Census variable column names (lowercase codes like `B19013e1`).
 6. NEVER double-quote structural columns (CENSUS_BLOCK_GROUP, STATE_FIPS, COUNTY_FIPS, STATE, COUNTY).
@@ -57,7 +58,17 @@ Note: `STATE`, `STATE_FIPS`, `COUNTY_FIPS`, `COUNTY` are all unquoted (uppercase
 
 ## Few-shot SQL Examples
 
-### Example 1 — Sum by county
+### Example 1 — Sum by state (no county filter — COUNTY_FIPS join still required)
+```sql
+SELECT SUM(t."B01001e1") AS total_population
+FROM "2020_CBG_B01" t
+JOIN "2020_METADATA_CBG_FIPS_CODES" f
+  ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS
+ AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS
+WHERE f.STATE = 'TX'
+```
+
+### Example 2 — Sum by county
 ```sql
 SELECT SUM(t."B01001e1") AS total_population
 FROM "2019_CBG_B01" t
@@ -67,7 +78,7 @@ JOIN "2019_METADATA_CBG_FIPS_CODES" f
 WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'
 ```
 
-### Example 2 — Household language count
+### Example 3 — Household language count
 ```sql
 SELECT SUM(t."C16002e3") AS spanish_speaking_households
 FROM "2019_CBG_C16" t
@@ -77,7 +88,7 @@ JOIN "2019_METADATA_CBG_FIPS_CODES" f
 WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'
 ```
 
-### Example 3 — Average income
+### Example 4 — Average income by county
 ```sql
 SELECT AVG(t."B19013e1") AS avg_median_income
 FROM "2019_CBG_B19" t

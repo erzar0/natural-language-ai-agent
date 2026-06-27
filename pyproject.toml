@@ -20,17 +20,21 @@ dependencies = [
     "pydantic-settings",
     "python-dotenv",
     "snowflake-connector-python>=4.6.0",
+    "rank-bm25>=0.2.2",
+    "numpy>=1.26",
 ]
 
 [dependency-groups]
 dev = [
     "matplotlib>=3.11.0",
     "networkx>=3.6.1",
+    "numpy>=1.26",
     "pytest",
     "pytest-asyncio",
     "pytest-cov",
     "ruff",
     "pyrefly",
+    "sentence-transformers>=3.0",
 ]
 
 [tool.ruff]
