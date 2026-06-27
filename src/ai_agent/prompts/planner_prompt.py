@@ -156,6 +156,14 @@ To filter by county/state, join with the FIPS metadata table:
 * **year** — 2020
 * **aggregation_hint** — sum by race category, compare 2019 vs 2020
 * **feasibility_note** — Use two separate queries and UNION or JOIN on CENSUS_BLOCK_GROUP
+### Example 6 — "How many households speak Spanish in Colbert County, Alabama in 2019?"
+* **goal** — Count Spanish-speaking households in Colbert County, AL (2019)
+* **target_tables** — `[2019_CBG_C16, 2019_METADATA_CBG_FIPS_CODES]`
+* **relevant_columns** — `[CENSUS_BLOCK_GROUP, C16002e3]`
+* **geographic_filter** — Colbert County, Alabama
+* **year** — 2019
+* **aggregation_hint** — SUM of C16002e3 across all CBGs in county
+* **feasibility_note** — C16002e3 = Spanish-speaking households (use C16 not B16 for household counts)
 
 ## 7. Planning Rules
 
@@ -168,4 +176,5 @@ To filter by county/state, join with the FIPS metadata table:
 7. List tables in `target_tables` in their natural join order (base table first, metadata/FIPS table second).
 8. Do NOT generate any SQL. Do NOT invent column codes.
 9. If the question is completely outside the dataset scope, set `feasibility_note` explaining why it cannot be answered.
+10. For questions about **households** speaking a language, ALWAYS use the C16 table (e.g. `2019_CBG_C16`), NOT B16. `C16002e3` = Spanish-speaking households specifically.
 """
