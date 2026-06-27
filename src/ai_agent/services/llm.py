@@ -3,14 +3,16 @@ from typing import Any
 
 import litellm
 
+from ai_agent.config import Constants
+
 logger = logging.getLogger(__name__)
 
 
 async def acompletion(
     model: str,
     messages: list[dict[str, str]],
-    temperature: float = 0.7,
-    max_tokens: int = 1000,
+    temperature: float = Constants.LLM_TEMPERATURE,
+    max_tokens: int = Constants.LLM_MAX_TOKENS,
     **kwargs: Any,
 ) -> Any:
     """Asynchronous litellm completion wrapper.

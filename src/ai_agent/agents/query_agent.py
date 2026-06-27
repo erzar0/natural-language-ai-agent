@@ -14,12 +14,13 @@ from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 
 from ai_agent.agents.planner_agent import QueryPlan
+from ai_agent.config import Constants
 from ai_agent.prompts.query_prompt import QUERY_SYSTEM_PROMPT
 from ai_agent.services.snowflake import SnowflakeService
 
 logger = logging.getLogger(__name__)
 
-MAX_PRINTED_ROWS = 50
+MAX_PRINTED_ROWS = Constants.MAX_PRINTED_ROWS
 
 
 class QueryAgentResult(BaseModel):

@@ -26,8 +26,7 @@ log = logging.getLogger(__name__)
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-_MODEL_NAME = "Snowflake/snowflake-arctic-embed-l-v2.0"
-_EMBED_CACHE_DIR = Path(__file__).parent.parent / "docs" / "embeddings"
+from ai_agent.config import Constants
 
 
 def main() -> None:
@@ -36,8 +35,8 @@ def main() -> None:
         "--years",
         nargs="+",
         type=int,
-        default=[2019, 2020],
-        help="ACS vintage years to embed (default: 2019 2020)",
+        default=list(Constants.ACS_YEARS),
+        help="ACS vintage years to embed (default: all configured years)",
     )
     parser.add_argument(
         "--force",
@@ -50,23 +49,23 @@ def main() -> None:
         import numpy as np
         from sentence_transformers import SentenceTransformer
     except ImportError as exc:
-        log.error("Missing dependency: %s — install dev deps with `uv sync --group dev`", exc)
+        log.error("Missing dependency: %s — run `uv sync --group dev`", exc)
         sys.exit(1)
 
     from ai_agent.services.column_index import _build_index
 
-    log.info("Loading model %s …", _MODEL_NAME)
+    log.info("Loading model %s …", Constants.EMBED_MODEL)
     t0 = time.perf_counter()
-    model = SentenceTransformer(_MODEL_NAME)
+    model = SentenceTransformer(Constants.EMBED_MODEL)
     log.info("Model loaded in %.1fs", time.perf_counter() - t0)
 
-    _EMBED_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    Constants.EMBEDDINGS_DIR.mkdir(parents=True, exist_ok=True)
 
     for year in args.years:
-        cache_file = _EMBED_CACHE_DIR / f"{year}_embeddings.npy"
+        cache_file = Constants.EMBEDDINGS_DIR / f"{year}_embeddings.npy"
 
         if cache_file.exists() and not args.force:
-            log.info("year=%d  cache already exists — skipping (use --force to rebuild)", year)
+            log.info("year=%d  cache exists — skipping (use --force to rebuild)", year)
             continue
 
         index = _build_index(year)

@@ -10,3 +10,7 @@ port = 8501
 headless = true
 enableCORS = false
 enableXsrfProtection = false
+# Don't let the source-watcher introspect installed packages: transformers'
+# vision modules (vitpose/yolos/zoedepth) import torchvision and spam
+# ModuleNotFoundError on every rerun once the text encoder is imported.
+fileWatcherType = "none"

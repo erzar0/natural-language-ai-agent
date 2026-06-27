@@ -38,7 +38,7 @@ def search_column_descriptions(
         year: The ACS vintage year (e.g. 2019 or 2020).
         search_term: Keywords to search for (e.g. 'median income').
     """
-    results = column_index.search_columns(year=year, query=search_term, limit=15)
+    results = column_index.search_columns(year=year, query=search_term)
     if not results:
         return f"No columns found matching '{search_term}' for year {year}."
     lines = [

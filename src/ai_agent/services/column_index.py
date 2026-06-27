@@ -36,6 +36,8 @@ from functools import lru_cache
 import numpy as np
 from rank_bm25 import BM25Okapi
 
+from ai_agent.config import Constants
+
 try:
     import orjson
 
@@ -50,14 +52,6 @@ except ImportError:
 
 logger = logging.getLogger(__name__)
 
-_REPO_ROOT = pathlib.Path(__file__).parent.parent.parent.parent
-_JSON_DIR = _REPO_ROOT / "docs" / "descriptions" / "json"
-_EMBED_CACHE_DIR = _REPO_ROOT / "docs" / "embeddings"
-
-_EMBED_MODEL = "Snowflake/snowflake-arctic-embed-l-v2.0"
-_BM25_WEIGHT = 0.4
-_VEC_WEIGHT = 0.6
-
 _ESTIMATE_RE = re.compile(r"^([A-Z][0-9]+)(E)([0-9]+)$")
 
 # Lazily loaded sentence-transformers model (None if package not installed).
@@ -70,8 +64,8 @@ def _get_st_model():
         try:
             from sentence_transformers import SentenceTransformer  # noqa: PLC0415
 
-            _st_model = SentenceTransformer(_EMBED_MODEL)
-            logger.info("Loaded sentence-transformers model %s", _EMBED_MODEL)
+            _st_model = SentenceTransformer(Constants.EMBED_MODEL)
+            logger.info("Loaded sentence-transformers model %s", Constants.EMBED_MODEL)
         except ImportError:
             logger.warning(
                 "sentence-transformers not installed — vector search disabled. "
@@ -92,9 +86,13 @@ def _to_snowflake_col(json_key: str) -> str:
 @lru_cache(maxsize=4)
 def _build_index(year: int) -> list[dict]:
     """Load all CBG JSON files for *year* into a flat list of estimate columns."""
-    files = sorted(_JSON_DIR.glob(f"{year}_cbg_*.json"))
+    files = sorted(Constants.JSON_DESCRIPTIONS_DIR.glob(f"{year}_cbg_*.json"))
     if not files:
-        logger.warning("No CBG JSON files found for year %d in %s", year, _JSON_DIR)
+        logger.warning(
+            "No CBG JSON files found for year %d in %s",
+            year,
+            Constants.JSON_DESCRIPTIONS_DIR,
+        )
         return []
 
     index: list[dict] = []
@@ -141,7 +139,7 @@ def _build_bm25(year: int) -> BM25Okapi:
 @lru_cache(maxsize=4)
 def _load_embeddings(year: int) -> np.ndarray | None:
     """Load pre-computed corpus embeddings from disk, or return None."""
-    cache_file = _EMBED_CACHE_DIR / f"{year}_embeddings.npy"
+    cache_file = Constants.EMBEDDINGS_DIR / f"{year}_embeddings.npy"
     if not cache_file.exists():
         logger.warning(
             "No embedding cache for year %d. "
@@ -159,7 +157,9 @@ def _load_embeddings(year: int) -> np.ndarray | None:
     return embeddings
 
 
-def search_columns(year: int, query: str, limit: int = 15) -> list[dict]:
+def search_columns(
+    year: int, query: str, limit: int = Constants.COLUMN_SEARCH_LIMIT
+) -> list[dict]:
     """Hybrid BM25 + semantic search over Census column descriptions.
 
     Combines BM25 (exact-term recall) with Arctic-embed cosine similarity
@@ -204,7 +204,9 @@ def search_columns(year: int, query: str, limit: int = 15) -> list[dict]:
                 )
 
     if vec_scores is not None:
-        final_scores = _BM25_WEIGHT * bm25_norm + _VEC_WEIGHT * vec_scores
+        final_scores = (
+            Constants.BM25_WEIGHT * bm25_norm + Constants.VEC_WEIGHT * vec_scores
+        )
     else:
         final_scores = bm25_norm
 
@@ -225,9 +227,9 @@ def warm_up(years: list[int] | None = None) -> None:
     Called at app startup so the first search is fast.
 
     Args:
-        years: List of ACS years to warm.  Defaults to ``[2019, 2020]``.
+        years: List of ACS years to warm.  Defaults to ``Constants.ACS_YEARS``.
     """
-    for year in years or [2019, 2020]:
+    for year in years or Constants.ACS_YEARS:
         _build_index(year)
         _build_bm25(year)
         _load_embeddings(year)

@@ -1,11 +1,14 @@
+import logging
 import time
 
 import streamlit as st
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import AIMessage, AnyMessage, HumanMessage
 
 from ai_agent.agents.graph import AgentState, stream_graph
 from ai_agent.services.column_index import warm_up
 from ai_agent.services.snowflake import SnowflakeService
+
+logger = logging.getLogger(__name__)
 
 st.set_page_config(
     page_title="Census AI",
@@ -76,10 +79,42 @@ st.html(f"""
         margin-bottom: 0.5rem;
     }}
 
-    .sql-wrap {{
-        border-left: 3px solid #4F46E5;
-        padding-left: 0.75rem;
+    .sql-label {{
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #818CF8;
+        margin: 0.25rem 0 0.35rem;
+    }}
+
+    .answer-card {{
+        background: rgba(96, 165, 250, 0.04);
+        border: 1px solid rgba(96, 165, 250, 0.12);
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
         margin-top: 0.5rem;
+    }}
+    .answer-card p:last-child {{ margin-bottom: 0; }}
+
+    /* Tighten the SQL code block so it reads as a compact attachment */
+    div[data-testid="stExpander"] details {{
+        border-radius: 10px;
+        border-color: rgba(129, 140, 248, 0.25);
+    }}
+
+    /* Center the chat input and give it a comfortable max width */
+    [data-testid="stBottomBlockContainer"],
+    [data-testid="stChatInput"] {{
+        max-width: 760px;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }}
+    [data-testid="stChatInput"] {{
+        border-radius: 14px;
     }}
     </style>
 """)
@@ -107,7 +142,7 @@ st.markdown(
 )
 st.markdown(
     '<div class="subtitle">Ask natural language questions about US population, '
-    "demographics, income, housing, and more — powered by Snowflake + Gemini.</div>",
+    "demographics, income, and housing — answered live from Snowflake Census data.</div>",
     unsafe_allow_html=True,
 )
 
@@ -126,10 +161,10 @@ for msg in st.session_state.messages:
                     f'<div class="timing-badge">⏱ {msg["elapsed"]:.2f}s</div>',
                     unsafe_allow_html=True,
                 )
-            st.markdown(msg["content"])
             if msg.get("sql"):
-                with st.expander("🔍 Generated SQL"):
+                with st.expander("🔍 Generated SQL", expanded=False):
                     st.code(msg["sql"], language="sql")
+            st.markdown(msg["content"])
         else:
             st.markdown(msg["content"])
 
@@ -168,21 +203,40 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
         try:
             service = get_snowflake_service()
 
-            _step("🗺️", "Planning", "Routing question to planner agent…", 0.0)
+            _step("🛡️", "Guardrail", "Checking the question is in scope…", 0.0)
             _render_thinking()
 
-            initial_state = AgentState(
-                messages=[HumanMessage(content=user_prompt)],
-                snowflake=service,
-            )
+            # Pass the full conversation (incl. this turn) so follow-ups have context.
+            history: list[AnyMessage] = [
+                HumanMessage(content=m["content"])
+                if m["role"] == "user"
+                else AIMessage(content=m["content"])
+                for m in st.session_state.messages
+            ]
+            initial_state = AgentState(messages=history, snowflake=service)
 
             plan = None
             result = None
+            verification = None
+            guardrail = None
 
             for node_name, node_output in stream_graph(initial_state):
                 elapsed_so_far = time.perf_counter() - t_start
 
-                if node_name == "planner":
+                if node_name == "guardrail":
+                    guardrail = node_output.get("guardrail")
+                    if guardrail and guardrail.allowed:
+                        _step("✅", "In scope", "Question accepted.", elapsed_so_far)
+                    elif guardrail:
+                        _step(
+                            "🚫",
+                            "Blocked",
+                            f"{guardrail.category}: out of scope.",
+                            elapsed_so_far,
+                        )
+                    _render_thinking()
+
+                elif node_name == "planner":
                     plan = node_output.get("plan")
                     if plan:
                         _step(
@@ -209,6 +263,14 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
                     _step(icon, label, detail, elapsed_so_far)
                     _render_thinking()
 
+                elif node_name == "verifier":
+                    verification = node_output.get("verification")
+                    if verification and verification.verified:
+                        _step("✅", "Verified", verification.reason, elapsed_so_far)
+                    elif verification:
+                        _step("🔁", "Rejected", verification.reason, elapsed_so_far)
+                    _render_thinking()
+
             elapsed = time.perf_counter() - t_start
             _render_thinking()
 
@@ -227,12 +289,27 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
                 unsafe_allow_html=True,
             )
 
-            if result and result.success:
-                st.markdown(result.explanation)
+            if guardrail and not guardrail.allowed:
+                st.markdown(guardrail.refusal)
+                st.session_state.messages.append(
+                    {
+                        "role": "assistant",
+                        "content": guardrail.refusal,
+                        "elapsed": elapsed,
+                    }
+                )
+            elif result and result.success:
                 sql = result.generated_sql
                 if sql:
-                    with st.expander("🔍 Generated SQL"):
+                    with st.expander("🔍 Generated SQL", expanded=False):
                         st.code(sql, language="sql")
+
+                st.markdown(result.explanation)
+                if verification and not verification.verified:
+                    st.warning(
+                        f"⚠️ This answer may not fully address your question: "
+                        f"{verification.reason}"
+                    )
 
                 st.session_state.messages.append(
                     {
@@ -258,11 +335,15 @@ if user_prompt := st.chat_input("Ask about US Census data…"):
                     }
                 )
 
-        except Exception as e:
+        except Exception:
             elapsed = time.perf_counter() - t_start
-            _step("❌", "Error", str(e)[:200], elapsed)
+            logger.exception("Unhandled error while answering question")
+            _step("❌", "Error", "Something went wrong.", elapsed)
             _render_thinking()
-            error_msg = f"Unable to complete request: {e}"
+            error_msg = (
+                "Sorry — something went wrong while answering that. Please try "
+                "again, or rephrase your question."
+            )
             st.error(error_msg)
             st.session_state.messages.append(
                 {"role": "assistant", "content": error_msg}
