@@ -232,4 +232,4 @@ __pycache__/
 .pycache/
 
 # Pre-built embedding caches (regenerate with scripts/build_embeddings.py)
-docs/embeddings/
+embeddings/
