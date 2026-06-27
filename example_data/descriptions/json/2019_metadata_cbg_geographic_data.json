@@ -12,19 +12,19 @@
     },
     "AMOUNT_LAND": {
       "title": "Land Area",
-      "description": "The area of land in square meters."
+      "description": "The amount of land in the Census Block Group in square meters."
     },
     "AMOUNT_WATER": {
       "title": "Water Area",
-      "description": "The area of water in square meters."
+      "description": "The amount of water in the Census Block Group in square meters."
     },
     "LATITUDE": {
       "title": "Latitude",
-      "description": "Internal point latitude coordinate."
+      "description": "The interpolated center latitude coordinate of the Census Block Group."
     },
     "LONGITUDE": {
       "title": "Longitude",
-      "description": "Internal point longitude coordinate."
+      "description": "The interpolated center longitude coordinate of the Census Block Group."
     }
   }
 }

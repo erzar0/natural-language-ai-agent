@@ -80,27 +80,26 @@ METADATA_COLUMN_DESCRIPTIONS = {
     # For FIPS Codes
     "STATE": {
         "title": "State Abbreviation",
-        "description": "Two-letter postal abbreviation for the state.",
+        "description": "State Abbreviation.",
     },
     "STATE_FIPS": {
         "title": "State FIPS Code",
         "description": (
-            "Two-digit Federal Information Processing Standards code for the state."
+            "The state FIPS code that maps to the first 2 digits of a CBG."
         ),
     },
     "COUNTY_FIPS": {
         "title": "County FIPS Code",
-        "description": "Three-digit FIPS code identifying the county within the state.",
+        "description": "The county FIPS code that maps to the 3rd-5th digits of a CBG.",
     },
     "COUNTY": {
         "title": "County Name",
-        "description": "Name of the county.",
+        "description": "County Name.",
     },
     "CLASS_CODE": {
         "title": "Class Code",
         "description": (
-            "FIPS class code describing the type of entity "
-            "(e.g., H1 for active county)."
+            "Geographic Class Code representing types of geographies per Census documentation."
         ),
     },
     # For Geographic Data
@@ -110,19 +109,19 @@ METADATA_COLUMN_DESCRIPTIONS = {
     },
     "AMOUNT_LAND": {
         "title": "Land Area",
-        "description": "The area of land in square meters.",
+        "description": "The amount of land in the Census Block Group in square meters.",
     },
     "AMOUNT_WATER": {
         "title": "Water Area",
-        "description": "The area of water in square meters.",
+        "description": "The amount of water in the Census Block Group in square meters.",
     },
     "LATITUDE": {
         "title": "Latitude",
-        "description": "Internal point latitude coordinate.",
+        "description": "The interpolated center latitude coordinate of the Census Block Group.",
     },
     "LONGITUDE": {
         "title": "Longitude",
-        "description": "Internal point longitude coordinate.",
+        "description": "The interpolated center longitude coordinate of the Census Block Group.",
     },
     "GEOMETRY": {
         "title": "Geometry Polygon",

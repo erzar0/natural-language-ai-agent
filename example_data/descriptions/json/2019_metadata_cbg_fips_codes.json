@@ -8,23 +8,23 @@
   "columns": {
     "STATE": {
       "title": "State Abbreviation",
-      "description": "Two-letter postal abbreviation for the state."
+      "description": "State Abbreviation."
     },
     "STATE_FIPS": {
       "title": "State FIPS Code",
-      "description": "Two-digit Federal Information Processing Standards code for the state."
+      "description": "The state FIPS code that maps to the first 2 digits of a CBG."
     },
     "COUNTY_FIPS": {
       "title": "County FIPS Code",
-      "description": "Three-digit FIPS code identifying the county within the state."
+      "description": "The county FIPS code that maps to the 3rd-5th digits of a CBG."
     },
     "COUNTY": {
       "title": "County Name",
-      "description": "Name of the county."
+      "description": "County Name."
     },
     "CLASS_CODE": {
       "title": "Class Code",
-      "description": "FIPS class code describing the type of entity (e.g., H1 for active county)."
+      "description": "Geographic Class Code representing types of geographies per Census documentation."
     }
   }
 }

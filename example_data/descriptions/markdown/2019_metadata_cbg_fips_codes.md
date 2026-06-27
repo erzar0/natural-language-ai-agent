@@ -6,10 +6,10 @@
 
 ## Columns & Fields
 
-| Column Name   | Field Title        | Description                                                                 |
-| ------------- | ------------------ | --------------------------------------------------------------------------- |
-| `STATE`       | State Abbreviation | Two-letter postal abbreviation for the state.                               |
-| `STATE_FIPS`  | State FIPS Code    | Two-digit Federal Information Processing Standards code for the state.      |
-| `COUNTY_FIPS` | County FIPS Code   | Three-digit FIPS code identifying the county within the state.              |
-| `COUNTY`      | County Name        | Name of the county.                                                         |
-| `CLASS_CODE`  | Class Code         | FIPS class code describing the type of entity (e.g., H1 for active county). |
+| Column Name   | Field Title        | Description                                                                       |
+| ------------- | ------------------ | --------------------------------------------------------------------------------- |
+| `STATE`       | State Abbreviation | State Abbreviation.                                                               |
+| `STATE_FIPS`  | State FIPS Code    | The state FIPS code that maps to the first 2 digits of a CBG.                     |
+| `COUNTY_FIPS` | County FIPS Code   | The county FIPS code that maps to the 3rd-5th digits of a CBG.                    |
+| `COUNTY`      | County Name        | County Name.                                                                      |
+| `CLASS_CODE`  | Class Code         | Geographic Class Code representing types of geographies per Census documentation. |
