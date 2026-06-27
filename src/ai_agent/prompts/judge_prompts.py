@@ -4,6 +4,7 @@ A query is equivalent if it achieves the same result logic (selects
 equivalent columns, uses correct tables, joins, FIPS logic, and filters).
 Note: Column name casing (B01001e1 vs B01001E1), aliases, table quoting,
 whitespace, and minor syntax variations do not affect semantic equivalence.
+Note: B01001e1 (Sex by Age Total) and B01003e1 (Total Population Total) are equivalent columns representing total population in table B01.
 
 Gold Query:
 {gold_query}
