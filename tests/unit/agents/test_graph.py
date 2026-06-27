@@ -2,16 +2,21 @@
 
 from unittest.mock import patch
 
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import AIMessage, HumanMessage
 
 from ai_agent.agents.graph import (
     MAX_RETRIES,
     AgentState,
+    _question_with_context,
+    route_after_guardrail,
     route_after_query,
+    route_after_verification,
     stream_graph,
 )
+from ai_agent.agents.guardrail_agent import GuardrailDecision
 from ai_agent.agents.planner_agent import QueryPlan
 from ai_agent.agents.query_agent import QueryAgentResult
+from ai_agent.agents.verifier_agent import Verification
 from ai_agent.services.snowflake import SnowflakeService
 
 
@@ -50,10 +55,61 @@ def _make_result(success: bool = True) -> QueryAgentResult:
     )
 
 
-def test_route_success_goes_to_end() -> None:
-    """Successful result routes to END regardless of retry count."""
+def _make_verification(verified: bool = True) -> Verification:
+    return Verification(
+        verified=verified,
+        reason="Answer matches the question." if verified else "Wrong geography.",
+        issues=[] if verified else ["Filtered by state, not county."],
+    )
+
+
+def test_route_guardrail_allowed_goes_to_planner() -> None:
+    """An allowed question proceeds to the planner."""
+    state = _make_state(guardrail=GuardrailDecision(allowed=True))
+    assert route_after_guardrail(state) == "planner"
+
+
+def test_route_guardrail_blocked_goes_to_end() -> None:
+    """A blocked question short-circuits to END."""
+    state = _make_state(
+        guardrail=GuardrailDecision(
+            allowed=False, category="off_topic", refusal="Out of scope."
+        )
+    )
+    assert route_after_guardrail(state) == "__end__"
+
+
+def test_route_guardrail_missing_defaults_to_planner() -> None:
+    """A missing verdict fails open and proceeds to the planner."""
+    state = _make_state(guardrail=None)
+    assert route_after_guardrail(state) == "planner"
+
+
+def test_question_with_context_single_turn() -> None:
+    """A first question with no history is passed through unchanged."""
+    state = _make_state(messages=[HumanMessage(content="population of Texas?")])
+    assert _question_with_context(state) == "population of Texas?"
+
+
+def test_question_with_context_includes_prior_turns() -> None:
+    """A follow-up carries the prior exchange so references can be resolved."""
+    state = _make_state(
+        messages=[
+            HumanMessage(content="population of Texas in 2019?"),
+            AIMessage(content="29 million"),
+            HumanMessage(content="and for 2020?"),
+        ]
+    )
+    prompt = _question_with_context(state)
+    assert "population of Texas in 2019?" in prompt
+    assert "29 million" in prompt
+    assert "Current question: and for 2020?" in prompt
+
+
+def test_route_success_goes_to_verifier() -> None:
+    """A successful result is sent to the verifier for review."""
     state = _make_state(result=_make_result(success=True), retry_count=1)
-    assert route_after_query(state) == "__end__"
+    assert route_after_query(state) == "verifier"
 
 
 def test_route_failure_with_budget_goes_to_planner() -> None:
@@ -71,9 +127,35 @@ def test_route_failure_budget_exhausted_goes_to_end() -> None:
 
 
 def test_route_no_result_goes_to_end() -> None:
-    """No result (None) is treated as not-failed and routes to END."""
+    """No result (None) terminates rather than routing to the verifier."""
     state = _make_state(result=None, retry_count=0)
     assert route_after_query(state) == "__end__"
+
+
+def test_route_verified_goes_to_end() -> None:
+    """A verified answer terminates the graph."""
+    state = _make_state(verification=_make_verification(verified=True), retry_count=1)
+    assert route_after_verification(state) == "__end__"
+
+
+def test_route_rejected_with_budget_goes_to_planner() -> None:
+    """A rejected answer with retries remaining loops back to the planner."""
+    state = _make_state(verification=_make_verification(verified=False), retry_count=1)
+    assert route_after_verification(state) == "planner"
+
+
+def test_route_rejected_budget_exhausted_goes_to_end() -> None:
+    """A rejected answer with no retries left terminates rather than looping."""
+    state = _make_state(
+        verification=_make_verification(verified=False), retry_count=MAX_RETRIES + 1
+    )
+    assert route_after_verification(state) == "__end__"
+
+
+def test_route_no_verification_goes_to_end() -> None:
+    """Missing verification is treated as not-rejected and terminates."""
+    state = _make_state(verification=None, retry_count=0)
+    assert route_after_verification(state) == "__end__"
 
 
 def _fake_astream(chunks):

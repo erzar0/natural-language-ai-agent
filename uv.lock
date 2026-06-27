@@ -23,6 +23,7 @@ dependencies = [
     { name = "pydantic-settings" },
     { name = "python-dotenv" },
     { name = "rank-bm25" },
+    { name = "sentence-transformers" },
     { name = "snowflake-connector-python" },
     { name = "streamlit" },
     { name = "uvicorn", extra = ["standard"] },
@@ -32,13 +33,11 @@ dependencies = [
 dev = [
     { name = "matplotlib" },
     { name = "networkx" },
-    { name = "numpy" },
     { name = "pyrefly" },
     { name = "pytest" },
     { name = "pytest-asyncio" },
     { name = "pytest-cov" },
     { name = "ruff" },
-    { name = "sentence-transformers" },
 ]
 
 [package.metadata]
@@ -54,6 +53,7 @@ requires-dist = [
     { name = "pydantic-settings" },
     { name = "python-dotenv" },
     { name = "rank-bm25", specifier = ">=0.2.2" },
+    { name = "sentence-transformers", specifier = ">=3.0" },
     { name = "snowflake-connector-python", specifier = ">=4.6.0" },
     { name = "streamlit" },
     { name = "uvicorn", extras = ["standard"] },
@@ -63,13 +63,11 @@ requires-dist = [
 dev = [
     { name = "matplotlib", specifier = ">=3.11.0" },
     { name = "networkx", specifier = ">=3.6.1" },
-    { name = "numpy", specifier = ">=1.26" },
     { name = "pyrefly" },
     { name = "pytest" },
     { name = "pytest-asyncio" },
     { name = "pytest-cov" },
     { name = "ruff" },
-    { name = "sentence-transformers", specifier = ">=3.0" },
 ]
 
 [[package]]
