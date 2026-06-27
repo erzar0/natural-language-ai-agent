@@ -1,9 +1,9 @@
 from pathlib import Path
 
 import streamlit as st
+from langchain_core.messages import HumanMessage
 
-from ai_agent.agents.planner_agent import planner_agent
-from ai_agent.agents.query_agent import build_plan_message, query_agent
+from ai_agent.agents.graph import AgentState, run_graph
 from ai_agent.services.snowflake import SnowflakeService
 
 # Set page configurations
@@ -112,43 +112,36 @@ if page == "❄️ Census Agent Chat":
             {"role": "user", "content": user_prompt}
         )
 
-        # Generate response — two-agent pipeline
+        # Generate response — LangGraph planner → query pipeline
         with st.chat_message("assistant"):
             try:
                 with SnowflakeService() as service:
-                    # ── Step 1: Planning Agent ──────────────────────────────
-                    with st.spinner("🗺️ Planning which tables to query..."):
-                        plan_result = planner_agent.run_sync(
-                            user_prompt,
-                            deps=service,
-                            message_history=st.session_state.planner_history,
-                        )
-                    st.session_state.planner_history = plan_result.new_messages()
-                    query_plan = plan_result.data  # pyrefly: ignore
-
-                    plan_summary = (
-                        f"**Tables:** {', '.join(query_plan.target_tables)}  \n"
-                        f"**Columns:** {', '.join(query_plan.relevant_columns)}  \n"
-                        f"**Geographic filter:** {query_plan.geographic_filter or '—'}  \n"
-                        f"**Year:** {query_plan.year}  \n"
-                        f"**Aggregation:** {query_plan.aggregation_hint or '—'}"
+                    initial_state = AgentState(
+                        messages=[HumanMessage(content=user_prompt)],
+                        snowflake=service,
                     )
 
-                    with st.expander("🗺️ Query Plan", expanded=False):
-                        st.markdown(plan_summary)
+                    with st.spinner("🗺️ Planning & executing query..."):
+                        final_state = run_graph(initial_state)
 
-                    # ── Step 2: SQL Agent ───────────────────────────────────
-                    with st.spinner("⚙️ Generating and executing SQL query..."):
-                        plan_message = build_plan_message(query_plan)
-                        sql_result = query_agent.run_sync(
-                            plan_message,
-                            deps=service,
-                            message_history=st.session_state.query_history,
+                    query_plan = final_state.plan
+                    agent_data = final_state.result
+
+                    if query_plan:
+                        plan_summary = (
+                            f"**Tables:** {', '.join(query_plan.target_tables)}  \n"
+                            f"**Columns:** {', '.join(query_plan.relevant_columns)}  \n"
+                            f"**Geographic filter:**"
+                            f" {query_plan.geographic_filter or '—'}  \n"
+                            f"**Year:** {query_plan.year}  \n"
+                            f"**Aggregation:** {query_plan.aggregation_hint or '—'}"
                         )
-                    st.session_state.query_history = sql_result.new_messages()
+                        with st.expander("🗺️ Query Plan", expanded=False):
+                            st.markdown(plan_summary)
+                    else:
+                        plan_summary = None
 
-                    agent_data = sql_result.data  # pyrefly: ignore
-                    if agent_data.success:
+                    if agent_data and agent_data.success:
                         st.markdown(agent_data.explanation)
                         if agent_data.generated_sql:
                             with st.expander("🔍 View Generated SQL Query"):
@@ -164,7 +157,9 @@ if page == "❄️ Census Agent Chat":
                         )
                     else:
                         explanation = (
-                            agent_data.explanation or "Failed to resolve query."
+                            agent_data.explanation
+                            if agent_data
+                            else "Failed to resolve query."
                         )
                         st.error(explanation)
                         st.session_state.messages.append(
@@ -194,7 +189,7 @@ elif page == "📊 Database Schema & Index":
 
     with tab1:
         st.markdown("### Naming Convention Reference")
-        naming_path = Path("example_data/naming_convention.md")
+        naming_path = Path("docs/naming_convention.md")
         if naming_path.exists():
             with naming_path.open(encoding="utf-8") as f:
                 st.markdown(f.read())
@@ -203,7 +198,7 @@ elif page == "📊 Database Schema & Index":
 
     with tab2:
         st.markdown("### Tables & Justifications Reference")
-        just_path = Path("example_data/tables_justification.md")
+        just_path = Path("docs/tables_justification.md")
         if just_path.exists():
             with just_path.open(encoding="utf-8") as f:
                 st.markdown(f.read())

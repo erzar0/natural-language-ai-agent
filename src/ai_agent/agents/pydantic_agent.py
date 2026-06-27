@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field
-from pydantic_ai import Agent, RunContext
+from pydantic_ai import Agent
 
 from ai_agent.config import settings  # noqa: F401
 
@@ -17,20 +17,25 @@ class AgentResult(BaseModel):
     )
 
 
+from functools import lru_cache
+from pathlib import Path
+
+_PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
+
+
+@lru_cache(maxsize=1)
+def _load_pydantic_prompt() -> str:
+    """Load and cache the pydantic system prompt from disk."""
+    prompt_path = _PROMPTS_DIR / "pydantic_system_prompt.md"
+    return prompt_path.read_text(encoding="utf-8")
+
+
 # Initialize PydanticAI agent
 pydantic_agent = Agent(
-    "google:gemma-31b",
+    "google-cloud:gemini-flash-lite-latest",
     output_type=AgentResult,
-    system_prompt="You are a helpful assistant. You must return a structured response.",
+    system_prompt=_load_pydantic_prompt(),
 )
 
-
-@pydantic_agent.tool
-def get_user_status(_ctx: RunContext[object], user_id: str) -> str:
-    """Get the active status of a user.
-
-    Args:
-        _ctx: The context of the agent run.
-        user_id: The unique identifier of the user.
-    """
-    return f"User {user_id} is ACTIVE"
+# Register tools — must be imported after agent is defined
+from ai_agent.tools import pydantic_tools as _  # noqa: F401, E402

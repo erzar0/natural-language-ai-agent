@@ -1,5 +1,4 @@
 import sys
-from pathlib import Path
 
-# Redirect generated pycache files to a central .pycache directory
-sys.pycache_prefix = str(Path(__file__).resolve().parents[1] / ".pycache")
+# Redirect generated pycache files to /tmp so they never appear in the repo
+sys.pycache_prefix = "/tmp/ai_agent_cache/pycache"

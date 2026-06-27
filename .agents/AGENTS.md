@@ -23,23 +23,14 @@ This document defines coding styles, dependency rules, and architectural boundar
 
 ---
 
-## 🗄️ Database & Migrations (SQLAlchemy & PostGIS)
-- **Async Database Sessions:**
-  - Database access must use asynchronous engines (`postgresql+asyncpg`) and async session blocks.
-  - Use the session factory helper inside `src/ai_agent/db/engine.py`.
-- **Extensions:**
-  - Database models support `pgvector` (`Vector` column type) and PostGIS (`Geometry` column type).
-- **Migrations:**
-  - Use Alembic for all schema changes. The `env.py` file is async-compatible, pulling credentials dynamically from settings.
+## 🧪 Testing Guidelines
+- Use `pytest-asyncio` for async tests.
 
 ---
 
-## 🧪 Testing Guidelines
-- Use `pytest-asyncio` for async tests.
-- **Directory Structure:** The `tests/` tree must mirror `src/ai_agent/`. Place test files under `tests/unit/<module>/` or `tests/integration/<module>/` matching the source sub-package they cover (e.g., tests for `ai_agent.services.snowflake` live in `tests/unit/services/`). Root-level source modules (e.g., `config.py`) are tested directly under `tests/unit/`. Each new sub-directory requires an `__init__.py`.
-- **Testcontainers:**
-  - Database integration tests (`tests/test_db.py`) use `testcontainers` to launch Docker containers.
-  - Integration database tests must fail gracefully / skip if the local Docker daemon is not accessible (e.g., inside shebang or socket permissions environments).
+## 🎨 Code Style & Comments
+- **No Decorative Header Comments:** Do not use block/section header comments (e.g., lines of hyphens, hashes, or stars like `# ---`).
+- **Comments for Explanation Only:** Only write comments when explanation is genuinely required for non-self-explanatory code.
 
 ---
 

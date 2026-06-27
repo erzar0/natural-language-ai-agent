@@ -1,44 +1,190 @@
-from typing import Annotated, Any
+"""LangGraph state machine orchestrating the planner → query agent pipeline.
 
-from langchain_core.messages import AnyMessage
+The compiled :data:`graph` is the single entry point for the full two-agent
+pipeline.  Callers create an :class:`AgentState` with the user message and an
+open :class:`~ai_agent.services.snowflake.SnowflakeService` instance, then
+invoke the graph:
+
+.. code-block:: python
+
+    import asyncio
+    from langchain_core.messages import HumanMessage
+    from ai_agent.agents.graph import AgentState, graph
+    from ai_agent.services.snowflake import SnowflakeService
+
+    with SnowflakeService() as svc:
+        state = AgentState(
+            messages=[
+                HumanMessage(content="What is the poverty rate in Travis County?")
+            ],
+            snowflake=svc,
+        )
+        result = asyncio.run(graph.ainvoke(state))
+
+Graph topology
+--------------
+::
+
+    START → planner_node → query_node ─┬─ (success / retries exhausted) → END
+                          ▲            └─ (failure + retry available)  → planner_node
+
+- ``planner_node``: runs :data:`~ai_agent.agents.planner_agent.planner_agent`
+  and writes a :class:`~ai_agent.agents.planner_agent.QueryPlan` into state.
+- ``query_node``: runs :data:`~ai_agent.agents.query_agent.query_agent` using
+  the serialised plan and writes a
+  :class:`~ai_agent.agents.query_agent.QueryAgentResult` into state.
+- ``route_after_query``: if the query agent fails and fewer than
+  :data:`MAX_RETRIES` attempts have been made, the graph loops back to the
+  planner so it can revise its table/column selection.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import logging
+from typing import Annotated, Literal
+
+from langchain_core.messages import AnyMessage, HumanMessage
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.message import add_messages
 from pydantic import BaseModel, Field
 
+from ai_agent.agents.planner_agent import QueryPlan, planner_agent
+from ai_agent.agents.query_agent import (
+    QueryAgentResult,
+    build_plan_message,
+    query_agent,
+)
+from ai_agent.services.snowflake import SnowflakeService
+
+logger = logging.getLogger(__name__)
+
+MAX_RETRIES = 1
+
+
 
 class AgentState(BaseModel):
+    """Shared state passed between every node in the graph.
+
+    LangGraph merges node return dicts into this model after each step.
+    The ``messages`` field uses :func:`~langgraph.graph.message.add_messages`
+    as its reducer so new messages are appended rather than replaced.
+    """
+
     messages: Annotated[list[AnyMessage], add_messages] = Field(default_factory=list)
-    context: dict = Field(default_factory=dict)
+    """Full conversation history, including human and assistant turns."""
+
+    snowflake: SnowflakeService = Field(...)
+    """Live Snowflake connection injected by the caller before invocation."""
+
+    plan: QueryPlan | None = Field(default=None)
+    """Structured query plan produced by the planner agent."""
+
+    result: QueryAgentResult | None = Field(default=None)
+    """Final answer produced by the SQL query agent."""
+
+    retry_count: int = Field(default=0)
+    """Number of planner→query cycles attempted so far."""
+
+    model_config = {"arbitrary_types_allowed": True}
 
 
-def call_model(_state: Any) -> dict[str, Any]:
-    """Agent node that generates a response."""
-    # This is a skeleton node. In a real app, you would run the LLM here.
-    return {
-        "messages": [
-            {
-                "role": "assistant",
-                "content": "Hello! I am a skeleton LangGraph agent.",
-            }
-        ]
-    }
+
+async def planner_node(state: AgentState) -> dict:
+    """Run the planner agent and return an updated ``plan``.
+
+    Extracts the latest human message from the conversation history and uses
+    it as the natural-language question for :data:`planner_agent`.
+    """
+    # Find the most recent human message to use as the question
+    user_question = str(
+        next(
+            (
+                m.content
+                for m in reversed(state.messages)
+                if isinstance(m, HumanMessage)
+            ),
+            "",
+        )
+    )
+    logger.info("Planner node — question: %.120s", user_question)
+
+    run = await planner_agent.run(user_question, deps=state.snowflake)
+    plan: QueryPlan = run.output  # pyrefly: ignore
+    logger.info(
+        "Planner node — produced plan: tables=%s", plan.target_tables
+    )
+    return {"plan": plan}
 
 
-def should_continue(_state: Any) -> str:
-    """Conditional router node."""
-    # Simple router that terminates immediately in the skeleton
-    return "end"
+async def query_node(state: AgentState) -> dict:
+    """Run the SQL query agent and return an updated ``result``.
+
+    Serialises the current :attr:`AgentState.plan` into a structured prompt
+    string via :func:`~ai_agent.agents.query_agent.build_plan_message` and
+    passes it to :data:`query_agent`.
+    """
+    assert state.plan is not None, (
+        "query_node called before planner_node produced a plan"
+    )
+    plan_message = build_plan_message(state.plan)
+    logger.info("Query node — executing plan for goal: %.120s", state.plan.goal)
+
+    run = await query_agent.run(plan_message, deps=state.snowflake)
+    result: QueryAgentResult = run.output  # pyrefly: ignore
+    logger.info(
+        "Query node — success=%s retries_used=%d", result.success, state.retry_count
+    )
+    return {"result": result, "retry_count": state.retry_count + 1}
 
 
-# Build the state graph
-workflow = StateGraph(AgentState)
 
-# Add nodes
-workflow.add_node("agent", call_model)  # pyrefly: ignore
+def route_after_query(
+    state: AgentState,
+) -> Literal["planner", "__end__"]:
+    """Decide whether to retry via the planner or terminate.
 
-# Define edges
-workflow.add_edge(START, "agent")
-workflow.add_edge("agent", END)
+    Returns ``"planner"`` when the query agent reported failure and the retry
+    budget has not been exhausted; otherwise returns ``END`` (``"__end__"``).
+    """
+    failed = state.result is not None and not state.result.success
+    budget_remaining = state.retry_count <= MAX_RETRIES
 
-# Compile graph
-graph = workflow.compile()
+    if failed and budget_remaining:
+        logger.info(
+            "Query failed — routing back to planner (attempt %d/%d)",
+            state.retry_count,
+            MAX_RETRIES,
+        )
+        return "planner"
+
+    return END  # pyrefly: ignore
+
+
+_builder = StateGraph(AgentState)
+
+_builder.add_node("planner", planner_node)
+_builder.add_node("query", query_node)
+
+_builder.add_edge(START, "planner")
+_builder.add_edge("planner", "query")
+_builder.add_conditional_edges(
+    "query",
+    route_after_query,
+    {"planner": "planner", END: END},
+)
+
+graph = _builder.compile()
+"""Compiled LangGraph graph.  Import and invoke this object directly."""
+
+
+
+def run_graph(state: AgentState) -> AgentState:
+    """Synchronous wrapper around :func:`graph.ainvoke`.
+
+    Suitable for use in Streamlit callbacks and CLI scripts that run in a
+    synchronous context.  Uses :func:`asyncio.run` so it must not be called
+    from within an already-running event loop.
+    """
+    raw: dict = asyncio.run(graph.ainvoke(state))  # pyrefly: ignore
+    return AgentState.model_validate(raw)

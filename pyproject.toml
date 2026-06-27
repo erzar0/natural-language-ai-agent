@@ -36,6 +36,7 @@ dev = [
 [tool.ruff]
 line-length = 88
 target-version = "py314"
+cache-dir = "/tmp/ai_agent_cache/ruff"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "N", "UP", "B", "A", "C4", "T20", "RET", "SIM", "ARG", "PTH", "ERA", "PL", "RUF"]
@@ -47,6 +48,8 @@ ignore = []
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 testpaths = ["tests/unit", "tests/integration"]
+cache_dir = "/tmp/ai_agent_cache/pytest"
+addopts = "--import-mode=importlib"
 
 [tool.pyrefly]
 project-includes = [

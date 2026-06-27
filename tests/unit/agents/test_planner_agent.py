@@ -5,13 +5,14 @@ from unittest.mock import AsyncMock, MagicMock
 import pytest
 from pydantic_ai import RunContext
 
-from ai_agent.agents.planner_agent import (
+from ai_agent.agents.planner_agent import QueryPlan
+from ai_agent.agents.query_agent import build_plan_message
+from ai_agent.services.snowflake import SnowflakeService
+from ai_agent.tools.planner_tools import (
     search_column_descriptions,
     search_fips_codes,
 )
-from ai_agent.agents.query_agent import build_plan_message, execute_sql
-from ai_agent.agents.planner_agent import QueryPlan
-from ai_agent.services.snowflake import SnowflakeService
+from ai_agent.tools.query_tools import execute_sql
 
 
 def _make_ctx() -> RunContext[SnowflakeService]:
@@ -32,7 +33,14 @@ async def test_search_column_descriptions_success() -> None:
     ctx = _make_ctx()
     ctx.deps.aexecute_query = AsyncMock(
         return_value=(
-            ["TABLE_ID", "TABLE_TITLE", "FIELD_LEVEL_1", "FIELD_LEVEL_2", "FIELD_LEVEL_3", "FIELD_LEVEL_4"],
+            [
+                "TABLE_ID",
+                "TABLE_TITLE",
+                "FIELD_LEVEL_1",
+                "FIELD_LEVEL_2",
+                "FIELD_LEVEL_3",
+                "FIELD_LEVEL_4",
+            ],
             [("B17001", "Poverty Status by Sex", "Estimate", "Total:", None, None)],
         )
     )

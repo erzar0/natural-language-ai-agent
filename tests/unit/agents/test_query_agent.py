@@ -5,8 +5,8 @@ from unittest.mock import AsyncMock, MagicMock
 import pytest
 from pydantic_ai import RunContext
 
-from ai_agent.agents.query_agent import execute_sql
 from ai_agent.services.snowflake import SnowflakeService
+from ai_agent.tools.query_tools import execute_sql
 
 
 @pytest.mark.asyncio

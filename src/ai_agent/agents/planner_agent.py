@@ -23,16 +23,12 @@ from functools import lru_cache
 from pathlib import Path
 
 from pydantic import BaseModel, Field
-from pydantic_ai import Agent, RunContext
+from pydantic_ai import Agent
 
-from ai_agent.sql import metadata as metadata_queries
 from ai_agent.services.snowflake import SnowflakeService
+from ai_agent.sql import metadata as metadata_queries  # noqa: F401
 
 logger = logging.getLogger(__name__)
-
-# ---------------------------------------------------------------------------
-# Prompt loading — cached at module level
-# ---------------------------------------------------------------------------
 
 _PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
 
@@ -44,14 +40,10 @@ def _load_planner_prompt() -> str:
     Uses ``functools.lru_cache`` so the file is read exactly once per
     process lifetime regardless of how many agent invocations occur.
     """
-    prompt_path = _PROMPTS_DIR / "planner_system_prompt.txt"
+    prompt_path = _PROMPTS_DIR / "planner_system_prompt.md"
     logger.info("Loading planner system prompt from %s", prompt_path)
     return prompt_path.read_text(encoding="utf-8")
 
-
-# ---------------------------------------------------------------------------
-# Output schema
-# ---------------------------------------------------------------------------
 
 
 class QueryPlan(BaseModel):
@@ -86,7 +78,7 @@ class QueryPlan(BaseModel):
     )
     year: int = Field(
         default=2019,
-        description="The ACS vintage year to target (2016–2020).",
+        description="The ACS vintage year to target (2016-2020).",
     )
     aggregation_hint: str | None = Field(
         default=None,
@@ -104,80 +96,12 @@ class QueryPlan(BaseModel):
     )
 
 
-# ---------------------------------------------------------------------------
-# Agent initialisation — prompt loaded from cache
-# ---------------------------------------------------------------------------
-
 planner_agent: Agent[SnowflakeService, QueryPlan] = Agent(
-    "google:gemma-31b",
+    "google-cloud:gemini-flash-lite-latest",
     deps_type=SnowflakeService,
     output_type=QueryPlan,
     system_prompt=_load_planner_prompt(),
 )
 
-# ---------------------------------------------------------------------------
-# Tools
-# ---------------------------------------------------------------------------
-
-
-@planner_agent.tool
-async def search_column_descriptions(
-    ctx: RunContext[SnowflakeService], year: int, search_term: str
-) -> str:
-    """Search the Census metadata for table/column descriptions by keyword.
-
-    Args:
-        ctx: RunContext carrying the SnowflakeService.
-        year: The ACS vintage year (e.g. 2019).
-        search_term: Keyword to search for (e.g. 'poverty', 'income', 'race').
-    """
-    service: SnowflakeService = ctx.deps
-    sql = metadata_queries.search_column_descriptions(
-        database=service.database,
-        schema=service.schema_name,
-        year=year,
-        search_term=search_term,
-    )
-    try:
-        _, rows = await service.aexecute_query(sql)
-        if not rows:
-            return f"No metadata found matching '{search_term}' for year {year}."
-        lines = []
-        for r in rows:
-            table_id, title, f1, f2, f3, f4 = r
-            levels = [x for x in (f1, f2, f3, f4) if x]
-            lines.append(f"TableID: {table_id} | Title: {title} | Levels: {levels}")
-        return "\n".join(lines)
-    except Exception as e:
-        return f"Error searching metadata: {e}"
-
-
-@planner_agent.tool
-async def search_fips_codes(
-    ctx: RunContext[SnowflakeService], year: int, location: str
-) -> str:
-    """Look up state and county FIPS codes for a given location name.
-
-    Args:
-        ctx: RunContext carrying the SnowflakeService.
-        year: The ACS vintage year (e.g. 2019).
-        location: Partial name of a state or county (e.g. 'Alabama', 'Colbert').
-    """
-    service: SnowflakeService = ctx.deps
-    sql = metadata_queries.search_fips_codes(
-        database=service.database,
-        schema=service.schema_name,
-        year=year,
-        location=location,
-    )
-    try:
-        _, rows = await service.aexecute_query(sql)
-        if not rows:
-            return f"No FIPS codes found for location '{location}'."
-        lines = [
-            f"State: {state} (FIPS {sfips}) | County: {county} (FIPS {cfips})"
-            for state, sfips, cfips, county in rows
-        ]
-        return "\n".join(lines)
-    except Exception as e:
-        return f"Error searching FIPS codes: {e}"
+# Register tools — must be imported after agent is defined
+from ai_agent.tools import planner_tools as _  # noqa: F401, E402

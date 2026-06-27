@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is the total population of Colbert County, Alabama in 2019?",
+    "query": "SELECT SUM(t.\"B01001e1\") as total_population FROM \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_CBG_B01\" t JOIN \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_METADATA_CBG_FIPS_CODES\" f ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'",
+    "result": {
+      "columns": [
+        "TOTAL_POPULATION"
+      ],
+      "rows": [
+        [
+          54771
+        ]
+      ]
+    },
+    "explanation": "The total population of Colbert County, Alabama in 2019 was 54771."
+  },
+  {
+    "question": "What is the median household income in Travis County, Texas in 2019?",
+    "query": "SELECT AVG(t.\"B19013e1\") as avg_median_income FROM \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_CBG_B19\" t JOIN \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_METADATA_CBG_FIPS_CODES\" f ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'",
+    "result": {
+      "columns": [
+        "AVG_MEDIAN_INCOME"
+      ],
+      "rows": [
+        [
+          84826.388298
+        ]
+      ]
+    },
+    "explanation": "The average median household income across block groups in Travis County, Texas in 2019 was $84,826.39."
+  },
+  {
+    "question": "How many households speak Spanish in Colbert County, Alabama in 2019?",
+    "query": "SELECT SUM(t.\"C16002e3\") as spanish_speaking_households FROM \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_CBG_C16\" t JOIN \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_METADATA_CBG_FIPS_CODES\" f ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS WHERE f.STATE = 'AL' AND f.COUNTY = 'Colbert County'",
+    "result": {
+      "columns": [
+        "SPANISH_SPEAKING_HOUSEHOLDS"
+      ],
+      "rows": [
+        [
+          453
+        ]
+      ]
+    },
+    "explanation": "There were 453 Spanish-speaking households in Colbert County, Alabama in 2019."
+  },
+  {
+    "question": "What is the total number of households receiving SNAP (Food Stamps) in Travis County, Texas in 2019?",
+    "query": "SELECT SUM(t.\"B22010e2\") as snap_households FROM \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_CBG_B22\" t JOIN \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_METADATA_CBG_FIPS_CODES\" f ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'",
+    "result": {
+      "columns": [
+        "SNAP_HOUSEHOLDS"
+      ],
+      "rows": [
+        [
+          33869
+        ]
+      ]
+    },
+    "explanation": "The total number of households receiving SNAP in Travis County, Texas in 2019 was 33869."
+  },
+  {
+    "question": "What percentage of workers commute to work by public transportation in Travis County, Texas in 2019?",
+    "query": "SELECT (SUM(t.\"B08301e10\") / SUM(t.\"B08301e1\")) * 100 as public_transit_pct FROM \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_CBG_B08\" t JOIN \"US_OPEN_CENSUS_DATA__NEIGHBORHOOD_INSIGHTS__FREE_DATASET\".\"PUBLIC\".\"2019_METADATA_CBG_FIPS_CODES\" f ON SUBSTRING(t.CENSUS_BLOCK_GROUP, 1, 2) = f.STATE_FIPS AND SUBSTRING(t.CENSUS_BLOCK_GROUP, 3, 3) = f.COUNTY_FIPS WHERE f.STATE = 'TX' AND f.COUNTY = 'Travis County'",
+    "result": {
+      "columns": [
+        "PUBLIC_TRANSIT_PCT"
+      ],
+      "rows": [
+        [
+          2.8826
+        ]
+      ]
+    },
+    "explanation": "The percentage of workers commuting by public transportation in Travis County, Texas in 2019 was 2.88%."
+  }
+]
