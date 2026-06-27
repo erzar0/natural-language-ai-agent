@@ -12,9 +12,13 @@ Demographic base metrics representing population characteristics. These serve as
 *   **Tables**: `2019_CBG_B01`, `2020_CBG_B01`
 *   **Justification**: Baseline distribution across age cohorts (e.g., under 5 years, school-age, elderly) and gender. Key for public health planning, school system sizing, and marketing analyses.
 
-### Race and Ethnicity (`B02`, `B03`)
-*   **Tables**: `2019_CBG_B02`, `2019_CBG_B03`, `2020_CBG_B02`, `2020_CBG_B03`
-*   **Justification**: Racial composition and Hispanic/Latino origin breakdown. Critical for equity analysis, civil rights compliance, and neighborhood diversity studies.
+### Race (`B02`)
+*   **Tables**: `2019_CBG_B02`, `2020_CBG_B02`
+*   **Justification**: Racial composition of the total population. Critical for equity analysis, civil rights compliance, and neighborhood diversity studies.
+
+### Hispanic Or Latino Origin By Race (`B03`)
+*   **Tables**: `2019_CBG_B03`, `2020_CBG_B03`
+*   **Justification**: Hispanic or Latino origin breakdown of the total population. Key for demographics, civil rights compliance, and cultural studies.
 
 ---
 
@@ -22,17 +26,33 @@ Demographic base metrics representing population characteristics. These serve as
 
 Measures of financial capacity, labor contribution, and public assistance dependency.
 
-### Household Economics & Poverty (`B17`, `B19`, `B20`, `B21`)
-*   **Tables**: `2019_CBG_B17`, `2019_CBG_B19`, `2019_CBG_B20`, `2019_CBG_B21`, `2020_CBG_B17`, `2020_CBG_B19`, `2020_CBG_B20`, `2020_CBG_B21`
-*   **Justification**: Household income bands, individual earnings, veteran status, and poverty levels. Core metrics used to direct social aid and study regional inequality.
+### Poverty Status (`B17`)
+*   **Tables**: `2019_CBG_B17`, `2020_CBG_B17`
+*   **Justification**: Families and individuals living below the poverty level. Critical for identifying high-need neighborhoods and allocating public assistance.
+
+### Household Income (`B19`)
+*   **Tables**: `2019_CBG_B19`, `2020_CBG_B19`
+*   **Justification**: Household income bands and median income. A primary economic indicator for market research, housing affordability, and neighborhood wealth.
+
+### Earnings (`B20`)
+*   **Tables**: `2019_CBG_B20`, `2020_CBG_B20`
+*   **Justification**: Individual earnings by sex. Useful for gender pay gap analysis, occupational studies, and localized economic modeling.
+
+### Veteran Status (`B21`)
+*   **Tables**: `2019_CBG_B21`, `2020_CBG_B21`
+*   **Justification**: Veteran status of the civilian population by age and sex. Vital for designing veterans' health, housing, and integration programs.
 
 ### Nutritional Assistance / SNAP (`B22`)
 *   **Tables**: `2019_CBG_B22`, `2020_CBG_B22`
 *   **Justification**: Households receiving food assistance. A primary indicator for nutritional security and welfare dependency levels.
 
-### Labor Force & Employment Class (`B23`, `B24`)
-*   **Tables**: `2019_CBG_B23`, `2019_CBG_B24`, `2020_CBG_B23`, `2020_CBG_B24`
-*   **Justification**: Labor participation rates, employment levels, and classes of work (private sector, government, self-employed). Essential for economic vitality diagnostics.
+### Own Children & Employment Status (`B23`)
+*   **Tables**: `2019_CBG_B23`, `2020_CBG_B23`
+*   **Justification**: Labor participation and employment status of mothers with own children under 18 years. Crucial for child care planning and maternal labor studies.
+
+### Class of Worker (`B24`)
+*   **Tables**: `2019_CBG_B24`, `2020_CBG_B24`
+*   **Justification**: Distribution of workers across private, public, and self-employed sectors. Essential for economic vitality diagnostics.
 
 ---
 
@@ -40,13 +60,25 @@ Measures of financial capacity, labor contribution, and public assistance depend
 
 Metrics representing family units, marriage, education, and language communication capacity.
 
-### Household & Family Units (`B09`, `B11`, `B12`)
-*   **Tables**: `2019_CBG_B09`, `2019_CBG_B11`, `2019_CBG_B12`, `2020_CBG_B09`, `2020_CBG_B11`, `2020_CBG_B12`
-*   **Justification**: Grouped to model household compositions (living alone, single parents, married couples), marital status, and presence of children. Key to analyzing child care needs and household stability.
+### Own Children & Family Type (`B09`)
+*   **Tables**: `2019_CBG_B09`, `2020_CBG_B09`
+*   **Justification**: Family type and age breakdown of children. Essential for school enrollment planning, child care programs, and family structure research.
 
-### Education & Attainment (`B14`, `B15`)
-*   **Tables**: `2019_CBG_B14`, `2019_CBG_B15`, `2020_CBG_B14`, `2020_CBG_B15`
-*   **Justification**: School enrollment rates (nursery through graduate level) and highest educational attainment. Primary indicators for long-term regional labor capabilities.
+### Household Type (`B11`)
+*   **Tables**: `2019_CBG_B11`, `2020_CBG_B11`
+*   **Justification**: Household compositions, including living alone and multi-generational units. Key to analyzing housing needs and social isolation.
+
+### Marital Status (`B12`)
+*   **Tables**: `2019_CBG_B12`, `2020_CBG_B12`
+*   **Justification**: Marital status by age and sex. Helpful for sociological research, family support systems, and household formation planning.
+
+### School Enrollment (`B14`)
+*   **Tables**: `2019_CBG_B14`, `2020_CBG_B14`
+*   **Justification**: School enrollment rates from nursery through graduate level. Essential for educational resource allocation and school district planning.
+
+### Educational Attainment (`B15`)
+*   **Tables**: `2019_CBG_B15`, `2020_CBG_B15`
+*   **Justification**: Highest level of education attained. A leading metric for assessing regional workforce quality and labor capability.
 
 ### Language & English Proficiency (`B16`)
 *   **Tables**: `2019_CBG_B16`, `2020_CBG_B16`
@@ -62,9 +94,13 @@ Metrics detailing physical shelters, digital connectivity, and healthcare securi
 *   **Tables**: `2019_CBG_B25`, `2020_CBG_B25`
 *   **Justification**: Density, vacancy, owner-to-renter ratio, and home valuations/rents. Invaluable for studying housing affordability and development trends.
 
-### Digital & Health Infrastructure (`B27`, `B28`)
-*   **Tables**: `2019_CBG_B27`, `2019_CBG_B28`, `2020_CBG_B27`, `2020_CBG_B28`
-*   **Justification**: Health insurance coverage and household technology ownership (computers, internet). Used to study access barriers and the digital divide.
+### Health Insurance Coverage (`B27`)
+*   **Tables**: `2019_CBG_B27`, `2020_CBG_B27`
+*   **Justification**: Health insurance coverage rates by type. Important for health policy planning, assessing coverage gaps, and planning community healthcare.
+
+### Computers and Internet in Household (`B28`)
+*   **Tables**: `2019_CBG_B28`, `2020_CBG_B28`
+*   **Justification**: Technology ownership in households, highlighting the digital divide. Critical for digital equity initiatives and educational access.
 
 ---
 
@@ -76,9 +112,13 @@ Boundary shapes, migration, commuting patterns, and political divisions.
 *   **Tables**: `2019_CBG_GEOMETRY`, `2019_CBG_GEOMETRY_WKT`, `2020_CBG_GEOMETRY_WKT`
 *   **Justification**: Geographic polygons and Well-Known Text (WKT) shapes representing CBG boundaries, supporting GIS mapping and spatial proximity analysis.
 
-### Mobility & Commuting Flow (`B07`, `B08`)
-*   **Tables**: `2019_CBG_B07`, `2019_CBG_B08`, `2020_CBG_B07`, `2020_CBG_B08`
-*   **Justification**: Year-over-year moving statistics and worker commuting means/travel times. Helps trace population flows and transport planning.
+### Geographical Mobility (`B07`)
+*   **Tables**: `2019_CBG_B07`, `2020_CBG_B07`
+*   **Justification**: Year-over-year moving and migration patterns. Helps trace population shifts, demographic dynamics, and urban growth.
+
+### Commuting & Place of Work (`B08`)
+*   **Tables**: `2019_CBG_B08`, `2020_CBG_B08`
+*   **Justification**: Workers' means of transportation and place of work. Crucial for transportation planning, public transit design, and traffic congestion analysis.
 
 ### Legislative Redistricting (`REDISTRICTING`)
 *   **Tables**: `2020_REDISTRICTING_CBG_DATA`

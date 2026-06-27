@@ -20,6 +20,8 @@ dependencies = [
     "pydantic-settings",
     "python-dotenv",
     "snowflake-connector-python>=4.6.0",
+    "matplotlib>=3.11.0",
+    "networkx>=3.6.1",
 ]
 
 [dependency-groups]

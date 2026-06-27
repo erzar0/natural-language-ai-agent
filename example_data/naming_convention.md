@@ -65,3 +65,31 @@ $$\text{[Table Prefix (e.g., P001)] + [Sequence ID (4 digits)]}$$
 - **`0008`**: Field index 8.
 - **Meaning**: The count of individuals who identified with a single race category categorized as **"Some Other Race alone"** (not identifying as White, Black, Asian, Native American, or Pacific Islander alone).
 
+---
+
+## 5. Interpreting MTFCC in the Geometry Dataset
+
+This section explains the MAF/TIGER Feature Class Code (MTFCC) used in the spatial/geometry tables.
+
+### Definition
+*   **MTFCC (MAF/TIGER Feature Class Code):** A 5-digit code defined by the US Census Bureau to classify and describe geographic objects or features.
+
+### Usage in this Dataset
+In the geometry tables (e.g., `2019_CBG_GEOMETRY`), the `MTFCC` column is set to:
+*   **`G5030`**: The standard census classification code designating a **Census Block Group** boundary.
+
+---
+
+## 6. Table Prefix Differences: Base (B) vs. Collapsed (C) Tables
+
+American Community Survey (ACS) tables are prefixed with either `B` or `C`, which indicate the level of demographic detail provided:
+*   **Base Tables (`B` Prefix, e.g., `2019_CBG_B01`)**: These are standard, detailed tables containing highly granular demographic categories (e.g., age breakdowns grouped into 40+ specific cohorts).
+*   **Collapsed Tables (`C` Prefix, e.g., `2019_CBG_C02`)**: These are simplified/collapsed versions of base tables. They aggregate categories into broader groups (e.g., race groups collapsed to fewer main categories) to make the data easier to query and analyze, or to protect privacy in less populated areas.
+
+---
+
+## 7. Understanding Geometry Formats: Native Geometry vs. Well-Known Text (WKT)
+
+The spatial boundaries of the Census Block Groups are stored in two formats to accommodate different GIS tools:
+*   **Native Geometry Tables (e.g., `2019_CBG_GEOMETRY`)**: The boundary shapes are stored in Snowflake's native geospatial binary format under the `GEOMETRY` column, allowing direct geospatial database queries and indexing.
+*   **Well-Known Text Tables (e.g., `2019_CBG_GEOMETRY_WKT`)**: The boundaries are stored as human-readable markup strings (WKT format, e.g., `MULTIPOLYGON (((-87.70 34.76, ...)))`) under the `GEOMETRY` column, making it easy to export or load boundaries into applications that do not natively support database-level geometry objects.
