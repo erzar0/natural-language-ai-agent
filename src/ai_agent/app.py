@@ -116,7 +116,7 @@ if page == "❄️ Census Agent Chat":
                     # Save model history
                     st.session_state.pydantic_ai_history = result.new_messages()
 
-                    agent_data = result.data
+                    agent_data = result.data  # pyrefly: ignore
                     if agent_data.success:
                         st.markdown(agent_data.explanation)
                         if agent_data.generated_sql:
