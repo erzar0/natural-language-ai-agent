@@ -42,7 +42,7 @@ def search_column_descriptions(
     if not results:
         return f"No columns found matching '{search_term}' for year {year}."
     lines = [
-        f'Table: {r["table"]} | Column: {r["column"]} | {r["description"]}'
+        f"Table: {r['table']} | Column: {r['column']} | {r['description']}"
         for r in results
     ]
     return "\n".join(lines)

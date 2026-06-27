@@ -91,6 +91,7 @@ logger = logging.getLogger(__name__)
 
 MAX_RETRIES = Constants.MAX_RETRIES
 
+
 class AgentState(BaseModel):
     """Shared state passed between every node in the graph.
 
@@ -121,7 +122,6 @@ class AgentState(BaseModel):
     """Number of planner→query cycles attempted so far."""
 
     model_config = {"arbitrary_types_allowed": True}
-
 
 
 HISTORY_TURNS = Constants.HISTORY_TURNS
@@ -206,9 +206,7 @@ async def planner_node(state: AgentState) -> dict:
         model=Constants.AGENT_MODEL,
     )
     plan: QueryPlan = run.output  # pyrefly: ignore
-    logger.info(
-        "Planner node — produced plan: tables=%s", plan.target_tables
-    )
+    logger.info("Planner node — produced plan: tables=%s", plan.target_tables)
     return {"plan": plan}
 
 
@@ -353,7 +351,6 @@ _builder.add_conditional_edges(
 
 graph = _builder.compile()
 """Compiled LangGraph graph.  Import and invoke this object directly."""
-
 
 
 class _LoopContainer:

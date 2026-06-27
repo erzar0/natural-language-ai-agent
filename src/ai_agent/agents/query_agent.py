@@ -26,9 +26,7 @@ MAX_PRINTED_ROWS = Constants.MAX_PRINTED_ROWS
 class QueryAgentResult(BaseModel):
     """Result model containing the agent's textual answer and query info."""
 
-    success: bool = Field(
-        description="Whether the query was answered successfully."
-    )
+    success: bool = Field(description="Whether the query was answered successfully.")
     explanation: str = Field(
         description="Textual explanation/grounded answer for the user."
     )
