@@ -143,26 +143,62 @@ def _latest_question(state: AgentState) -> str:
 
 
 def _question_with_context(state: AgentState) -> str:
-    """Build the planner prompt: the current question plus recent prior turns.
+    """Build the planner prompt with question, prior turns, and retry context.
 
-    Prior turns let the planner resolve follow-ups that refer back to earlier
-    questions (e.g. "…and for 2020?"). Only the current question is included
-    when there is no earlier history.
+    If state.retry_count > 0, we append information about the previous failed attempt
+    so the planner can perform corrective reasoning.
     """
     question = _latest_question(state)
     prior = state.messages[:-1][-HISTORY_TURNS:]
-    if not prior:
+
+    if not prior and state.retry_count == 0:
         return question
 
-    lines = []
-    for m in prior:
-        role = "User" if isinstance(m, HumanMessage) else "Assistant"
-        lines.append(f"{role}: {str(m.content).strip()}")
-    history = "\n".join(lines)
-    return (
-        "Conversation so far (for context — resolve any references in the current "
-        f"question against it):\n{history}\n\nCurrent question: {question}"
-    )
+    prompt_parts = []
+    if prior:
+        lines = []
+        for m in prior:
+            role = "User" if isinstance(m, HumanMessage) else "Assistant"
+            lines.append(f"{role}: {str(m.content).strip()}")
+        history = "\n".join(lines)
+        prompt_parts.append(
+            "Conversation so far (for context — resolve any references in the current "
+            f"question against it):\n{history}"
+        )
+
+    prompt_parts.append(f"Current question: {question}")
+
+    # Add retry / self-correction context if we are on a retry loop
+    if state.retry_count > 0 and state.plan is not None:
+        retry_context = [
+            "\n⚠️ PREVIOUS ATTEMPT FAILED. "
+            "Please revise your query plan based on this feedback:"
+        ]
+        retry_context.append(f"- Previous Plan Goal: {state.plan.goal}")
+        retry_context.append(
+            f"- Target Tables proposed: {', '.join(state.plan.target_tables)}"
+        )
+        retry_context.append(
+            f"- Relevant Columns proposed: {', '.join(state.plan.relevant_columns)}"
+        )
+
+        if state.result is not None:
+            if not state.result.success:
+                retry_context.append(f"- Generated SQL: {state.result.generated_sql}")
+                retry_context.append(
+                    f"- Snowflake Execution Error: {state.result.error_message}"
+                )
+            else:
+                retry_context.append(f"- Generated SQL: {state.result.generated_sql}")
+                retry_context.append(f"- Executed Answer: {state.result.explanation}")
+                if state.verification is not None and not state.verification.verified:
+                    retry_context.append(
+                        f"- Verifier Rejection Reason: {state.verification.reason}"
+                    )
+
+        prompt_parts.append("\n".join(retry_context))
+
+    return "\n\n".join(prompt_parts)
 
 
 async def guardrail_node(state: AgentState) -> dict:

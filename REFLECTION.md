@@ -23,10 +23,14 @@ are easier to reason about, test, and improve in isolation.
 
 **LangGraph for orchestration + self-correction.** The graph is `guardrail → planner →
 query → verifier` with two conditional **retry edges** back to the planner — one when
-execution *fails*, and one when the verifier judges a successful answer to be *wrong*.
-This gives the system bounded self-correction without risking infinite loops, and crucially
-guards against the most dangerous failure mode: SQL that runs cleanly but answers the wrong
-question. A Pydantic `BaseModel` state schema keeps the whole pipeline typed.
+execution *fails* (e.g. Snowflake syntax or permission error), and one when the verifier
+judges a successful answer to be *wrong* (factual/scoped issues). 
+
+Crucially, **retries are corrective rather than fresh restarts**. On retry attempts,
+the graph threads previous execution plans, generated SQL, Snowflake execution errors,
+and verifier feedback/rejections back into the planner's prompt. This allows the planner
+agent to perform directed, self-correcting adjustments instead of blindly regenerating the
+plan. A Pydantic `BaseModel` state schema keeps the whole pipeline typed.
 
 **Guardrails as defence in depth, not a single prompt line.** Safety is enforced at two
 independent layers: an input-guardrail agent that blocks off-topic / inappropriate /
@@ -71,11 +75,6 @@ live in the image. Scale-to-zero keeps a demo cheap.
   passed as formatted text, though; I'd move to LangGraph checkpointing so conversations
   survive restarts and the whole graph (not just the planner) sees structured history,
   and add summarization so long threads don't blow the context window.
-- **Richer self-correction.** Today the retry budget is 1 and the retry loop is coarse:
-  the verifier produces concrete `issues`, but those aren't yet fed back into the planner
-  prompt, so the retry is a fresh attempt rather than a corrective one. I'd thread the
-  Snowflake error and the verifier's issues into the retry so the planner/query agents fix
-  the specific problem instead of rolling the dice again.
 - **Caching & SQL validation.** Add a query/result cache for repeated questions, and a
   dry-run / EXPLAIN validation pass before executing generated SQL.
 - **Result visualization.** For multi-row answers (e.g. per-state breakdowns), render
