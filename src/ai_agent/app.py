@@ -367,6 +367,13 @@ if "messages" not in st.session_state:
 
 _AVATARS = {"user": "🧑", "assistant": "🏛️"}
 
+
+def _submit(prompt: str) -> None:
+    """Persist a user turn and rerun so the answer is generated on a clean pass."""
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    st.rerun()
+
+
 # Replay chat history
 for msg in st.session_state.messages:
     with st.chat_message(msg["role"], avatar=_AVATARS.get(msg["role"])):
@@ -398,44 +405,38 @@ if not st.session_state.messages:
             "👥 What is the total population of Colbert County, Alabama in 2019?",
             use_container_width=True,
         ):
-            st.session_state.temp_prompt = (
-                "What is the total population of Colbert County, Alabama in 2019?"
-            )
-            st.rerun()
+            _submit("What is the total population of Colbert County, Alabama in 2019?")
         if st.button(
             "📈 What percentage of households use public transit in Travis County in 2019?",
             use_container_width=True,
         ):
-            st.session_state.temp_prompt = "What percentage of households use public transit in Travis County, Texas in 2019?"
-            st.rerun()
+            _submit(
+                "What percentage of households use public transit in "
+                "Travis County, Texas in 2019?"
+            )
     with col2:
         if st.button(
             "💰 What is the median household income in Travis County, Texas in 2019?",
             use_container_width=True,
         ):
-            st.session_state.temp_prompt = (
+            _submit(
                 "What is the median household income in Travis County, Texas in 2019?"
             )
-            st.rerun()
         if st.button(
             "🏘️ What is the median housing value in Autauga County, Alabama in 2019?",
             use_container_width=True,
         ):
-            st.session_state.temp_prompt = (
+            _submit(
                 "What is the median housing value in Autauga County, Alabama in 2019?"
             )
-            st.rerun()
 
-user_input = st.chat_input("Ask about US Census data…")
-user_prompt = user_input
-if "temp_prompt" in st.session_state:
-    user_prompt = st.session_state.pop("temp_prompt")
+if user_input := st.chat_input("Ask about US Census data…"):
+    _submit(user_input)
 
-if user_prompt:
-    with st.chat_message("user", avatar=_AVATARS["user"]):
-        st.markdown(user_prompt)
-    st.session_state.messages.append({"role": "user", "content": user_prompt})
-
+# Generate a reply whenever the latest turn is an unanswered user message.
+# Decoupling capture (above) from generation makes the flow rerun-safe and
+# self-healing: an interrupted generation simply regenerates on the next pass.
+if st.session_state.messages and st.session_state.messages[-1]["role"] == "user":
     with st.chat_message("assistant", avatar=_AVATARS["assistant"]):
         t_start = time.perf_counter()
 
