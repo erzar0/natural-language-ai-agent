@@ -145,6 +145,15 @@ st.html(f"""
         background: transparent !important;
     }}
 
+    /* Center and constrain the main content column */
+    [data-testid="stMainBlockContainer"], .block-container {{
+        max-width: 880px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding-top: 3rem !important;
+        padding-bottom: 7rem !important;
+    }}
+
     p, span, h1, h2, h3, div {{
         font-family: 'Outfit', sans-serif !important;
     }}
@@ -346,9 +355,11 @@ st.markdown(
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+_AVATARS = {"user": "🧑", "assistant": "🏛️"}
+
 # Replay chat history
 for msg in st.session_state.messages:
-    with st.chat_message(msg["role"]):
+    with st.chat_message(msg["role"], avatar=_AVATARS.get(msg["role"])):
         if msg["role"] == "assistant":
             if msg.get("thinking"):
                 with st.expander("🧠 Thinking process", expanded=False):
@@ -411,11 +422,11 @@ if "temp_prompt" in st.session_state:
     user_prompt = st.session_state.pop("temp_prompt")
 
 if user_prompt:
-    with st.chat_message("user"):
+    with st.chat_message("user", avatar=_AVATARS["user"]):
         st.markdown(user_prompt)
     st.session_state.messages.append({"role": "user", "content": user_prompt})
 
-    with st.chat_message("assistant"):
+    with st.chat_message("assistant", avatar=_AVATARS["assistant"]):
         t_start = time.perf_counter()
 
         steps_html_parts: list[str] = []
