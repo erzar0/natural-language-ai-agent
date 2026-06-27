@@ -13,11 +13,13 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 # Copy dependency specifications and lockfile
 COPY pyproject.toml uv.lock ./
 
-# Install python dependencies without the dev group, but with optional extras
-RUN uv sync --no-dev --no-install-project --all-extras
+# Install python dependencies without the dev group or optional extras
+RUN uv sync --no-dev --no-install-project
 
-# Copy application source code
+# Copy application source code, docs, and precalculated local embeddings
 COPY src/ ./src
+COPY docs/ ./docs
+COPY embeddings/ ./embeddings
 COPY README.md ./
 
 # Expose port and run Streamlit

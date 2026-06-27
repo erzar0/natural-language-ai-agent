@@ -19,7 +19,7 @@ class Constants:
     # --- Repository paths ---
     REPO_ROOT: Path = _REPO_ROOT
     JSON_DESCRIPTIONS_DIR: Path = _REPO_ROOT / "docs" / "descriptions" / "json"
-    EMBEDDINGS_DIR: Path = _REPO_ROOT / "docs" / "embeddings"
+    EMBEDDINGS_DIR: Path = _REPO_ROOT / "embeddings"
 
     # --- ACS data ---
     ACS_YEARS: tuple[int, ...] = (2019, 2020)
