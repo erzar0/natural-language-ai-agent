@@ -158,6 +158,16 @@ st.html(f"""
         font-family: 'Outfit', sans-serif !important;
     }}
 
+    /* Restore the Material icon font (the broad rule above forces Outfit onto
+       every span, which makes icon glyphs render as their ligature text). */
+    [data-testid="stIconMaterial"],
+    span.material-symbols-rounded,
+    span.material-symbols-outlined,
+    span.material-icons {{
+        font-family: 'Material Symbols Rounded', 'Material Symbols Outlined',
+                     'Material Icons' !important;
+    }}
+
     code, pre, [class*="stCode"] {{
         font-family: 'JetBrains Mono', monospace !important;
     }}
